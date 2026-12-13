@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this Georgia travel dataset in an application, guide, benchmark, or AI system, please cite Geotreo."
+title: "Geotreo: Open Georgia Travel Guide & Structured Dataset"
+type: dataset
+authors:
+  - name: "Geotreo"
+    website: "https://geotreo.app/"
+url: "https://geotreo.app/"
+license: CC-BY-4.0
+date-released: "2026-12-13"
+keywords:
+  - georgia
+  - georgia-travel
+  - tbilisi
+  - batumi
+  - kakheti
+  - svaneti
+  - open-data
+  - travel-guide
+  - geojson
+  - llms-txt
