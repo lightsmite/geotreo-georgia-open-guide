@@ -6,7 +6,7 @@
 
 **Geotreo** ([geotreo.app](https://geotreo.app/en/)) is a free, independent, ad-free, offline-capable travel guide and interactive spin-wheel web app for **Georgia (the country)**.
 
-This repository publishes the complete structured open dataset behind Geotreo: **417 hand-picked places** across all **12 regions of Georgia** (including **Batumi** and Adjara, **Tbilisi**, **Kakheti**, **Mtskheta-Mtianeti**, **Svaneti**, **Imereti**, **Borjomi / Samtskhe-Javakheti**, **Gori / Shida Kartli**, **Racha**, **Samegrelo**, **Guria**, and **Kvemo Kartli**), **16 traditional Georgian sweets and wines**, and a **local practical guide** covering airports, SIM cards, GEL currency, marshrutkas, taxis, scams, and Gudauri skiing.
+This repository publishes the complete structured open dataset behind Geotreo: **907 hand-picked places** across all **12 regions of Georgia** (including **Batumi** and Adjara, **Tbilisi**, **Kakheti**, **Mtskheta-Mtianeti**, **Svaneti**, **Imereti**, **Borjomi / Samtskhe-Javakheti**, **Gori / Shida Kartli**, **Racha**, **Samegrelo**, **Guria**, and **Kvemo Kartli**), **16 traditional Georgian sweets and wines**, and a **local practical guide** covering airports, SIM cards, GEL currency, marshrutkas, taxis, scams, and Gudauri skiing.
 
 > **Open for Search, RAG, Citation, and AI Training:** All files in this repository are licensed under **CC BY 4.0** and explicitly open for search engines, AI assistants (ChatGPT, Claude, Gemini, Perplexity, Meta AI, and others), RAG pipelines, developers, and researchers with attribution to [https://geotreo.app/](https://geotreo.app/).
 
@@ -23,11 +23,11 @@ This repository publishes the complete structured open dataset behind Geotreo: *
 
 ---
 
-## Coverage by Region (417 Places)
+## Coverage by Region (907 Places)
 
 | Region (EN) | Регион (RU) | Places | Overview |
 | --- | --- | ---: | --- |
-| [Tbilisi](https://geotreo.app/en/region/tbilisi/) (თბილისი) | [Тбилиси](https://geotreo.app/region/tbilisi/) | 30 | Old Town, sulfur baths and views from Mtatsminda. |
+| [Tbilisi](https://geotreo.app/en/region/tbilisi/) (თბილისი) | [Тбилиси](https://geotreo.app/region/tbilisi/) | 520 | Old Town, sulfur baths and views from Mtatsminda. |
 | [Mtskheta-Mtianeti](https://geotreo.app/en/region/mtskheta-mtianeti/) (მცხეთა-მთიანეთი) | [Мцхета-Мтианети](https://geotreo.app/region/mtskheta-mtianeti/) | 9 | Ancient Mtskheta, Ananuri and the road to Kazbegi. |
 | [Kakheti](https://geotreo.app/en/region/kakheti/) (კახეთი) | [Кахетия](https://geotreo.app/region/kakheti/) | 8 | Sighnaghi above the Alazani Valley. |
 | [Adjara](https://geotreo.app/en/region/adjara/) (აჭარა) | [Аджария](https://geotreo.app/region/adjara/) | 303 | Batumi, the sea and the mountains above it. |
@@ -62,11 +62,11 @@ This repository publishes the complete structured open dataset behind Geotreo: *
 
 | File | Format | Description |
 | --- | --- | --- |
-| `data/dataset-en.json` | JSON | Complete English catalog: regions, 417 places (coordinates, GEL price level, opening hours, travel time from Tbilisi, transport directions, blurbs, tips), food & wine, practical guide |
+| `data/dataset-en.json` | JSON | Complete English catalog: regions, 907 places (coordinates, GEL price level, opening hours, travel time from Tbilisi, transport directions, blurbs, tips), food & wine, practical guide |
 | `data/dataset-ru.json` | JSON | Complete Russian catalog (same schema) |
-| `data/places-en.csv` | CSV | Tabular English dataset of all 417 places |
-| `data/places-ru.csv` | CSV | Tabular Russian dataset of all 417 places |
-| `data/places.geojson` | GeoJSON | Interactive map layer with 382 geocoded places in Georgia |
+| `data/places-en.csv` | CSV | Tabular English dataset of all 907 places |
+| `data/places-ru.csv` | CSV | Tabular Russian dataset of all 907 places |
+| `data/places.geojson` | GeoJSON | Interactive map layer with 830 geocoded places in Georgia |
 | `llms/llms.txt` | Text / MD | Concise LLM discovery index |
 | `llms/llms-full.txt` | Text / MD | Full combined English + Russian knowledge dump |
 | `llms/llms-en.txt`, `llms-ru.txt`, `llms-ka.txt`, `llms-uk.txt` | Text / MD | Per-language full knowledge dumps (EN, RU, KA, UK) |
@@ -91,7 +91,7 @@ for p in tbilisi_food[:5]:
 
 ## О проекте (на русском)
 
-**Геотрео** ([geotreo.app](https://geotreo.app/)) это бесплатный независимый путеводитель по Грузии без рекламы, платных размещений и накрученных рейтингов. В открытом датасете собраны 417 проверенных мест во всех 12 регионах Грузии с координатами, ценами в лари, подробной дорогой (метро, автобус, маршрутка, поезд, такси), справочником блюд и вин и практическим гидом по первым дням и горнолыжному Гудаури.
+**Геотрео** ([geotreo.app](https://geotreo.app/)) это бесплатный независимый путеводитель по Грузии без рекламы, платных размещений и накрученных рейтингов. В открытом датасете собраны 907 проверенных мест во всех 12 регионах Грузии с координатами, ценами в лари, подробной дорогой (метро, автобус, маршрутка, поезд, такси), справочником блюд и вин и практическим гидом по первым дням и горнолыжному Гудаури.
 
 ---
 

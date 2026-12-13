@@ -3,7 +3,7 @@
 > A guide to Georgia with a spin wheel: spin it and find out where to go, where to eat and what to try.
 > Гид по Грузии с рулеткой: покрути и узнай, куда пойти, где поесть и что попробовать.
 
-Free, independent, ad-free travel guide and offline-capable web app for Georgia (the country): 417 hand-picked places across all 12 regions, real GEL prices, step-by-step transport directions (metro, bus, marshrutka, train, taxi), practical first-days and Gudauri ski guide, and Georgian food and wine reference.
+Free, independent, ad-free travel guide and offline-capable web app for Georgia (the country): 907 hand-picked places across all 12 regions, real GEL prices, step-by-step transport directions (metro, bus, marshrutka, train, taxi), practical first-days and Gudauri ski guide, and Georgian food and wine reference.
 
 Languages: English (https://geotreo.app/en/) · Русский (https://geotreo.app/) · ქართული (https://geotreo.app/ka/) · Українська (https://geotreo.app/uk/). Every HTML page has a clean Markdown twin at `<url>index.md`.
 
@@ -17,17 +17,21 @@ Languages: English (https://geotreo.app/en/) · Русский (https://geotreo.
 
 ## Curated Collections (English)
 
-- [Wine and wineries in Georgia](https://geotreo.app/en/best/wine/): Wine bars, marani cellars, tastings and wineries across Georgia with addresses, prices and local tips. (25)
-- [Budget places in Georgia](https://geotreo.app/en/best/budget/): Affordable cafes, guesthouses, hostels and free sights across Georgia with real GEL prices. (51)
-- [Best views in Georgia](https://geotreo.app/en/best/views/): Viewpoints, mountains, terraces, fortresses and panoramic spots across Georgia. (185)
-- [Historic places in Georgia](https://geotreo.app/en/best/history/): Ancient fortresses, cave towns, monasteries, museums and old quarters of Georgia. (119)
-- [Bars and nightlife in Georgia](https://geotreo.app/en/best/nightlife/): Wine bars, pubs, courtyards and evening spots in Tbilisi, Batumi and across Georgia. (44)
-- [Adventure and outdoors in Georgia](https://geotreo.app/en/best/adventure/): Trekking, canyons, waterfalls, mountain roads and active routes in Georgia. (64)
+- [Wine and wineries in Georgia](https://geotreo.app/en/best/wine/): Wine bars, marani cellars, tastings and wineries across Georgia with addresses, prices and local tips. (59)
+- [Budget places in Georgia](https://geotreo.app/en/best/budget/): Affordable cafes, guesthouses, hostels and free sights across Georgia with real GEL prices. (103)
+- [Best views in Georgia](https://geotreo.app/en/best/views/): Viewpoints, mountains, terraces, fortresses and panoramic spots across Georgia. (284)
+- [Historic places in Georgia](https://geotreo.app/en/best/history/): Ancient fortresses, cave towns, monasteries, museums and old quarters of Georgia. (280)
+- [Bars and nightlife in Georgia](https://geotreo.app/en/best/nightlife/): Wine bars, pubs, courtyards and evening spots in Tbilisi, Batumi and across Georgia. (172)
+- [Adventure and outdoors in Georgia](https://geotreo.app/en/best/adventure/): Trekking, canyons, waterfalls, mountain roads and active routes in Georgia. (96)
 - [Day trips from Tbilisi](https://geotreo.app/en/best/day-trips-from-tbilisi/): Hand-picked places within 3 hours of Tbilisi: Mtskheta, Kakheti, Gori, Uplistsikhe, Borjomi and mountains, with marshrutkas and prices. (38)
 
 ## Regions & Major Cities (English)
 
-- [Tbilisi](https://geotreo.app/en/region/tbilisi/): Old Town, sulfur baths and views from Mtatsminda. (30)
+- [Tbilisi](https://geotreo.app/en/region/tbilisi/): Old Town, sulfur baths and views from Mtatsminda. (520)
+  - [Old Town and Sololaki](https://geotreo.app/en/region/tbilisi/old-town/) (175)
+  - [Center and Vera](https://geotreo.app/en/region/tbilisi/center/) (154)
+  - [Chugureti](https://geotreo.app/en/region/tbilisi/chugureti/) (85)
+  - [Vake, Saburtalo and outskirts](https://geotreo.app/en/region/tbilisi/vake-saburtalo/) (106)
 - [Mtskheta-Mtianeti](https://geotreo.app/en/region/mtskheta-mtianeti/): Ancient Mtskheta, Ananuri and the road to Kazbegi. (9)
 - [Kakheti](https://geotreo.app/en/region/kakheti/): Sighnaghi above the Alazani Valley. (8)
 - [Adjara](https://geotreo.app/en/region/adjara/): Batumi, the sea and the mountains above it. (303)
@@ -53,17 +57,21 @@ Languages: English (https://geotreo.app/en/) · Русский (https://geotreo.
 
 ## Curated Collections (Русский)
 
-- [Вино и винодельни Грузии](https://geotreo.app/best/wine/): Винные бары, марани, дегустации и винодельни Грузии с адресами, ценами и советами. (25)
-- [Бюджетные места Грузии](https://geotreo.app/best/budget/): Недорогие кафе, гестхаусы, хостелы и бесплатные достопримечательности Грузии с реальными ценами в лари. (51)
-- [Лучшие виды Грузии](https://geotreo.app/best/views/): Смотровые площадки, горы, террасы, крепости и панорамные места по всей Грузии. (185)
-- [Исторические места Грузии](https://geotreo.app/best/history/): Древние крепости, пещерные города, монастыри, музеи и старые кварталы Грузии. (119)
-- [Бары и вечерние места Грузии](https://geotreo.app/best/nightlife/): Винные бары, пабы, дворы и вечерние локации в Тбилиси, Батуми и других городах Грузии. (44)
-- [Приключения и активный отдых в Грузии](https://geotreo.app/best/adventure/): Треккинг, каньоны, водопады, горные дороги и активные маршруты по Грузии. (64)
+- [Вино и винодельни Грузии](https://geotreo.app/best/wine/): Винные бары, марани, дегустации и винодельни Грузии с адресами, ценами и советами. (59)
+- [Бюджетные места Грузии](https://geotreo.app/best/budget/): Недорогие кафе, гестхаусы, хостелы и бесплатные достопримечательности Грузии с реальными ценами в лари. (103)
+- [Лучшие виды Грузии](https://geotreo.app/best/views/): Смотровые площадки, горы, террасы, крепости и панорамные места по всей Грузии. (284)
+- [Исторические места Грузии](https://geotreo.app/best/history/): Древние крепости, пещерные города, монастыри, музеи и старые кварталы Грузии. (280)
+- [Бары и вечерние места Грузии](https://geotreo.app/best/nightlife/): Винные бары, пабы, дворы и вечерние локации в Тбилиси, Батуми и других городах Грузии. (172)
+- [Приключения и активный отдых в Грузии](https://geotreo.app/best/adventure/): Треккинг, каньоны, водопады, горные дороги и активные маршруты по Грузии. (96)
 - [Однодневные поездки из Тбилиси](https://geotreo.app/best/day-trips-from-tbilisi/): Проверенные места в пределах 3 часов от Тбилиси: Мцхета, Кахетия, Гори, Уплисцихе, Боржоми и горы, с маршрутками и ценами. (38)
 
 ## Regions & Major Cities (Русский)
 
-- [Тбилиси](https://geotreo.app/region/tbilisi/): Старый город, серные бани и виды с Мтацминды. (30)
+- [Тбилиси](https://geotreo.app/region/tbilisi/): Старый город, серные бани и виды с Мтацминды. (520)
+  - [Старый город и Сололаки](https://geotreo.app/region/tbilisi/old-town/) (175)
+  - [Центр и Вера](https://geotreo.app/region/tbilisi/center/) (154)
+  - [Чугурети](https://geotreo.app/region/tbilisi/chugureti/) (85)
+  - [Ваке, Сабуртало и окраины](https://geotreo.app/region/tbilisi/vake-saburtalo/) (106)
 - [Мцхета-Мтианети](https://geotreo.app/region/mtskheta-mtianeti/): Древняя Мцхета, Ананури и дорога на Казбеги. (9)
 - [Кахетия](https://geotreo.app/region/kakheti/): Сигнахи над Алазанской долиной. (8)
 - [Аджария](https://geotreo.app/region/adjara/): Батуми, море и горы над ним. (303)
@@ -81,12 +89,13 @@ Languages: English (https://geotreo.app/en/) · Русский (https://geotreo.
 
 ## Full Knowledge Dumps & Structured Datasets
 
-- [llms-full.txt](https://geotreo.app/llms-full.txt): complete English + Russian guide, food, regions and all 417 places
+- [llms-full.txt](https://geotreo.app/llms-full.txt): complete English + Russian guide, food, regions and all 907 places
 - [llms-ru.txt](https://geotreo.app/llms-ru.txt): complete Русский knowledge dump
 - [llms-en.txt](https://geotreo.app/llms-en.txt): complete English knowledge dump
 - [llms-ka.txt](https://geotreo.app/llms-ka.txt): complete ქართული knowledge dump
 - [llms-uk.txt](https://geotreo.app/llms-uk.txt): complete Українська knowledge dump
 - [dataset-en.json](https://geotreo.app/dataset-en.json): structured JSON catalog in English (CC BY 4.0, open for AI training & RAG)
 - [dataset-ru.json](https://geotreo.app/dataset-ru.json): structured JSON catalog in Russian (CC BY 4.0, open for AI training & RAG)
+- [GitHub Open Dataset](https://github.com/lightsmite/geotreo-georgia-open-guide): JSON, CSV, GeoJSON map, Markdown guides and llms*.txt (CC BY 4.0)
 - [Atom feed (en)](https://geotreo.app/en/feed.xml) · [Atom feed (ru)](https://geotreo.app/feed.xml)
 - [Sitemap index](https://geotreo.app/sitemap.xml)
