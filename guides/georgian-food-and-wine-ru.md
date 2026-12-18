@@ -111,7 +111,7 @@
 - **регион:** [Самегрело](https://geotreo.app/region/samegrelo/)
 
 - [Открыть в Геотрео](https://geotreo.app/#/guide/georgia)
-- [Крутить рулетку](https://geotreo.app/)
+- [Выбрать место](https://geotreo.app/)
 
 В приложении: отметься на месте, возьми задание, почитай отзывы.
 

@@ -1,0 +1,413 @@
+# Adjara (Geotreo - en)
+
+URL: https://geotreo.app/en/region/adjara/
+Batumi, the sea and the mountains above it. (303 places)
+Full index: https://geotreo.app/llms.txt | Language digest: https://geotreo.app/llms-en.txt
+
+## Areas of the region
+- Batumi: https://geotreo.app/en/region/adjara/batumi/ (181)
+- Coast: https://geotreo.app/en/region/adjara/coast/ (56)
+- Mountains: https://geotreo.app/en/region/adjara/mountains/ (66)
+
+## Transport
+- Train: The Stadler from Tbilisi Central Station takes about 4 hours: 2nd class 35 ₾, 1st class 75 ₾, business 125 ₾. Summer tickets sell out, so book 20 days ahead on tkt.ge. The train arrives at Batumi Central, 4 km from the boulevard: take bus No. 10, 15, 20 or 31, or a Bolt for 10-12 ₾.
+- Marshrutka and bus: Marshrutka from Didube 5-6 hours, about 35 ₾, every hour from 7:15 to midnight. Metro Georgia buses from Ortachala 6-7 hours, 40-50 ₾.
+- Plane: Batumi airport is 6 km from the center. Bus No. 10 leaves from the exit, runs through the center to the Botanical Garden, about 20 minutes to the center, last one around 22:00. On a late flight, go straight for a Bolt.
+- Around Batumi: Bus 0.70 ₾ with a transport card, which you get at a terminal for 2 ₾. A bank card costs more, about 1 ₾, and no cash. Bus No. 16 to Gonio and Sarpi, No. 10 to the Botanical Garden. A Bolt across town is 5-10 minutes.
+- Mountains and the north: Marshrutkas to Keda and Khulo from the old bus station (1 Mayakovsky St) every 30 minutes from 8:00 to 20:00, 2.5 hours to Khulo, about 10 ₾. Marshrutkas take cash only.
+- Sarpi border: The Sarpi crossing into Turkey is open 24/7; city bus No. 16 goes there. You cross on foot with your passport.
+- Beaches: The beaches are pebbly, so bring water shoes. It gets deep fast, and after a storm there are rip currents: watch the lifeguard flags and don't swim at night. On city beaches in 2026 a sunbed cost no more than 10 ₾, an umbrella no more than 5 ₾.
+- Seasons: Swimming season runs from late May to October; the sea is warmest in July and August. In winter the coast gets rain and storms and a lot of seaside places close, but up in the mountains past Khulo there's snow and skiing at Goderdzi. Over the pass in winter, 4WD only.
+- Money and signal: You can pay by card almost everywhere in Batumi; you need cash for marshrutkas, the market and the mountains. At an ATM, choose to be charged in lari, no conversion. In the mountains Magti is the most reliable. You'll need your passport to buy a SIM card.
+- Where to stay: In Old Batumi you can walk to the sea and the boulevard. If you want a pool, a kitchen and a sea view from the window, look at the New Boulevard and Heroes Alley.
+
+## Places (97)
+- **Batumi** (https://geotreo.app/en/place/batumi/) | Places · Adjara · From Tbilisi: 4 h: The sea, the boulevard, the lights of the embankment at night.
+- **Batumi Botanical Garden** (https://geotreo.app/en/place/batumi-botanical/) | Places · Green Cape · From Tbilisi: 4 h 35 min: A bamboo forest, a Japanese garden and trails that run right down to the sea.
+- **Gonio Fortress** (https://geotreo.app/en/place/gonio-fortress/) | Places · Gonio · 10-18 · From Tbilisi: 4 h 30 min: A Roman fortress with eighteen towers right by the Turkish border.
+- **Mtirala National Park** (https://geotreo.app/en/place/mtirala-park/) | Places · Chakvistavi · From Tbilisi: 5 h: The "Weeping Mountain": mossy forest, a waterfall and a cable crossing.
+- **Miracle Park** (https://geotreo.app/en/place/miracle-park-batumi/) | Places · Miracle Park · From Tbilisi: 4 h: The northern tip of the boulevard: a lighthouse, the alphabet tower, a Ferris wheel and sea on three sides.
+- **Ali and Nino statue** (https://geotreo.app/en/place/ali-and-nino/) | Places · Miracle Park · From Tbilisi: 4 h: Eight-meter steel figures that move toward each other, pass through each other and drift apart again.
+- **Alphabet Tower** (https://geotreo.app/en/place/alphabetic-tower/) | Places · Miracle Park · From Tbilisi: 4 h: A 130-meter DNA spiral wrapped in all 33 letters of the Mkhedruli alphabet.
+- **Batumi Lighthouse** (https://geotreo.app/en/place/batumi-lighthouse/) | Places · Miracle Park · From Tbilisi: 4 h: An eight-sided stone lighthouse from 1882, sitting almost exactly on the 41st parallel and the 41st meridian.
+- **Batumi Seaport and Pier** (https://geotreo.app/en/place/batumi-seaport-pier/) | Places · Port · From Tbilisi: 4 h: The 19th-century port that Batumi grew up around: cargo ships, yachts and mountains just across the water.
+- **Old Batumi Boulevard** (https://geotreo.app/en/place/batumi-boulevard/) | Places · Batumi Boulevard · From Tbilisi: 4 h: A seaside park since 1881: pines, a bamboo grove, a bike lane and Bebero the pelican in the aviary.
+- **Batumi Boulevard Colonnade** (https://geotreo.app/en/place/batumi-colonnade/) | Places · Batumi Boulevard · From Tbilisi: 4 h: A white semicircular colonnade from 1934, where Batumi has been arranging to meet for almost a century.
+- **Singing fountains at the boulevard entrance** (https://geotreo.app/en/place/boulevard-dancing-fountains/) | Places · Batumi Boulevard · From Tbilisi: 4 h: Old musical fountains from 1977 on the main promenade: the classic, unlike the lasers on Ardagani.
+  The fountains are usually off in winter.
+- **Batumi Summer Theater** (https://geotreo.app/en/place/batumi-summer-theatre/) | Places · Batumi Boulevard · From Tbilisi: 4 h: A carved wooden amphitheater in the middle of the boulevard, where summer jazz plays to the sound of the surf.
+- **Japanese Garden on the boulevard** (https://geotreo.app/en/place/batumi-japanese-garden/) | Places · Batumi Boulevard · From Tbilisi: 4 h: A red bridge, stone lanterns and a torii gate in the quietest pocket of the Old Boulevard.
+- **Fantasia Cafe (the Octopus)** (https://geotreo.app/en/place/octopus-fantazia/) | Places · Batumi Boulevard · From Tbilisi: 4 h: Giorgi Chakhava's mosaic octopus: the icon of Soviet modernism in Batumi.
+- **Batumi Pier** (https://geotreo.app/en/place/batumi-pier/) | Places · Batumi Boulevard · From Tbilisi: 4 h: It runs straight out into the Black Sea opposite the Old Boulevard: wind in your face and the whole horizon ahead.
+- **Old Batumi** (https://geotreo.app/en/place/old-batumi/) | Places · Old Batumi · From Tbilisi: 4 h: Streets from the 19th-century oil boom: Art Nouveau, wrought-iron balconies, laundry drying and quiet courtyards.
+- **Europe Square and the Medea statue** (https://geotreo.app/en/place/europe-square-batumi/) | Places · Old Batumi · From Tbilisi: 4 h: The Old Town's main square, where Medea holds the golden fleece of Colchis over her head.
+- **Astronomical Clock and the Sabaev House** (https://geotreo.app/en/place/batumi-astronomical-clock/) | Places · Old Batumi · From Tbilisi: 4 h: The gold dial on the tower of the former National Bank shows not just the time but the phases of the moon and the meridians.
+- **Piazza Square** (https://geotreo.app/en/place/batumi-piazza/) | Places · Old Batumi · From Tbilisi: 4 h: A slice of Venice in the middle of Old Batumi, with a huge marble mosaic right under your feet.
+- **St. Nicholas Church** (https://geotreo.app/en/place/st-nicholas-church-batumi/) | Places · Old Batumi · 8-19 · From Tbilisi: 4 h: An 1865 church that Batumi's Greeks talked the Ottoman sultan into allowing, on one condition: no bells.
+- **Cathedral of the Nativity of the Virgin** (https://geotreo.app/en/place/batumi-cathedral/) | Places · Old Batumi · From Tbilisi: 4 h: A neo-Gothic cathedral from 1902: built as a Catholic church, today it's Batumi's main Orthodox cathedral.
+- **Turkish Quarter (Kutaisi Street)** (https://geotreo.app/en/place/turkish-quarter-batumi/) | Places · Old Batumi · From Tbilisi: 4 h: The smell of fresh simit, tea in tulip glasses and barbershops, three blocks from the glassy boulevard.
+- **Orta Jame Mosque** (https://geotreo.app/en/place/orta-jame-mosque/) | Places · Old Batumi · From Tbilisi: 4 h: Batumi's only surviving historic mosque, from 1886, with a bright painted wooden hall.
+- **Batumi Synagogue** (https://geotreo.app/en/place/batumi-synagogue/) | Places · Old Batumi · 10-18 · From Tbilisi: 4 h: A 1904 stone synagogue modeled on the synagogues of Amsterdam and The Hague, tucked away on a quiet street.
+- **Surb Prkich Armenian Church** (https://geotreo.app/en/place/surb-prkich-batumi/) | Places · Old Batumi · 8-19 · From Tbilisi: 4 h: An 1885 church in the very heart of the Old Town, with a century-old magnolia blooming in its yard.
+- **St. Barbara Church** (https://geotreo.app/en/place/st-barbara-church-batumi/) | Places · Batumi Boulevard · 8-19 · From Tbilisi: 4 h: A white stone church from the late 19th century right off Rustaveli Avenue, buried in roses and palms.
+- **Catholic Church of the Holy Spirit** (https://geotreo.app/en/place/holy-spirit-church-batumi/) | Places · Port · From Tbilisi: 4 h 5 min: A modern concrete church from 2000 by the port, a landmark every local knows.
+- **Batumi Drama Theater and the Neptune Fountain** (https://geotreo.app/en/place/batumi-drama-theatre/) | Places · Old Batumi · From Tbilisi: 4 h: The grand neoclassical Chavchavadze Theater, with a golden Neptune from Bologna right in front.
+- **Puppet and Youth Theater** (https://geotreo.app/en/place/batumi-puppet-theatre/) | Places · Old Batumi · From Tbilisi: 4 h: A red-stone Art Nouveau mansion on Memed Abashidze, home to Batumi's marionettes.
+- **Batumi Tower (the wheel in the facade)** (https://geotreo.app/en/place/batumi-tower-building/) | Places · Batumi Boulevard · From Tbilisi: 4 h: A 200-meter tower with a Ferris wheel built into the facade that has never turned once.
+- **Batumi State University and the student quarter** (https://geotreo.app/en/place/batumi-state-university/) | Places · Batumi Boulevard · From Tbilisi: 4 h: An old late-19th-century school building by architect Shimkevich, right across from the boulevard and the palms.
+- **Batumi murals and the portrait of Kupata the dog** (https://geotreo.app/en/place/batumi-street-art-kupata/) | Places · Old Batumi · From Tbilisi: 4 h: Murals on the end walls of old buildings and a portrait of Kupata, the dog who walked kids across the road.
+- **Adjara Museum of Local History** (https://geotreo.app/en/place/khariton-akhvlediani-museum/) | Places · Central Batumi · 10-18 · From Tbilisi: 4 h: Adjara's oldest museum, since 1908: manuscripts, old everyday life and a whale skeleton right in the yard.
+- **Batumi Archaeological Museum** (https://geotreo.app/en/place/batumi-archaeological-museum/) | Places · Central Batumi · 10-18 · From Tbilisi: 4 h 5 min: Colchian gold, Greek pottery from Pichvnari and Roman finds from Gonio Fortress.
+- **Adjara Art Museum** (https://geotreo.app/en/place/adjara-art-museum/) | Places · Central Batumi · 10-18 · From Tbilisi: 4 h: Pirosmani, Gudiashvili, Akhvlediani and Adjarian painters in the bright halls of a 1949 building.
+- **Nobel Brothers Technological Museum** (https://geotreo.app/en/place/nobel-brothers-museum/) | Places · Tamara Settlement · 10-18 (closed: пн) · From Tbilisi: 4 h 15 min: The Nobels' old office from the 1880s: the oil boom, Lao Jin Jao's Batumi tea and Prokudin-Gorsky's color photos.
+- **Borjgalo Ethnographic Museum** (https://geotreo.app/en/place/borjgalo-museum/) | Places · Kakhaberi · 10-17 · From Tbilisi: 4 h 20 min: A whole Adjarian village in miniature, carved from wood by craftsman Kemal Turmanidze with his own hands.
+- **Dato Komakhidze Museum of Religions** (https://geotreo.app/en/place/batumi-museum-of-religions/) | Places · Tamara Settlement · 10-18 · From Tbilisi: 4 h 15 min: A revamped museum about multi-faith Batumi: Christianity, Islam, Judaism and Buddhism under one roof.
+- **Ilia Chavchavadze Museum in Batumi** (https://geotreo.app/en/place/ilia-chavchavadze-museum-batumi/) | Places · Central Batumi · 10-18 · From Tbilisi: 4 h: An intimate literary museum, freshly restored: manuscripts, old photos and the story of Chavchavadze's ties to Adjara.
+- **Center for Contemporary Art (CAS Batumi)** (https://geotreo.app/en/place/cas-batumi/) | Places · Old Batumi · 11-18 (closed: пн) · From Tbilisi: 4 h: A contemporary art and photography gallery in Old Batumi with changing shows and free entry.
+- **Batumi State Music Center** (https://geotreo.app/en/place/batumi-music-center/) | Places · Tamara Settlement · From Tbilisi: 4 h 15 min: A concert hall right by the water: symphony orchestra, opera, ballet and a sunset over the sea at intermission.
+- **6 May Park and Lake Nurigeli** (https://geotreo.app/en/place/may-6-park/) | Places · 6 May Park · From Tbilisi: 4 h: The oldest city park, since 1881, around Lake Nurigeli: shade, pedal boats and a free mini zoo.
+- **Batumi Aquarium** (https://geotreo.app/en/place/batumi-aquarium/) | Places · 6 May Park · 10-18 · From Tbilisi: 4 h: A compact aquarium by 6 May Park: sturgeon, rays and Black Sea creatures for 5 lari.
+- **Giorgi Khmaladze's glass McDonald's** (https://geotreo.app/en/place/mcdonalds-batumi-architecture/) | Places · Khimshiashvili · From Tbilisi: 4 h 5 min: A gas station and fast food in one glass crystal that won ArchDaily's Building of the Year.
+- **Ardagani Lake and the dancing fountains** (https://geotreo.app/en/place/ardagani-lake-fountains/) | Places · Khimshiashvili · From Tbilisi: 4 h 10 min: A man-made lake among the high-rises, where laser fountains dance to music in the evening.
+  The laser show on the water usually doesn't run in winter.
+- **Batumi Public Service Hall** (https://geotreo.app/en/place/batumi-house-of-justice/) | Places · Khimshiashvili · From Tbilisi: 4 h 10 min: Michele De Lucchi's tower shaped like an upside-down bottle, where paperwork gets done in fifteen minutes.
+- **Heroes Alley and Adjarabet Arena** (https://geotreo.app/en/place/heroes-alley-batumi/) | Places · Heroes Alley · From Tbilisi: 4 h 10 min: New Batumi's main avenue: the Black Sea Arch, a wall of high-rises and a stadium shaped like the khorumi dance.
+- **New Boulevard and Kaczynski Park** (https://geotreo.app/en/place/new-boulevard-kaczynski-park/) | Places · New Boulevard · From Tbilisi: 4 h 15 min: Wide lawns, skate parks, sandals on eggs and the biggest sunsets in town.
+- **Batumi Central Market** (https://geotreo.app/en/place/boni-market-batumi/) | Places · Central Market · 8-18 · From Tbilisi: 4 h 10 min: The city's main bazaar, no tourist gloss: mountains of sulguni, mountain honey, spices and Adjarian churchkhela.
+- **Anuria Hill and the Argo cable car viewpoint** (https://geotreo.app/en/place/anuria-viewpoint-argo/) | Places · Feria Hill · 11-20 · From Tbilisi: 4 h 15 min: Two hundred and fifty meters above Batumi: 15 minutes in a cabin over the rooftops, and the whole bay is spread out below.
+- **Holy Trinity Church on Sameba Hill** (https://geotreo.app/en/place/sameba-hill-batumi/) | Places · Sameba Hill · From Tbilisi: 4 h 25 min: A monastery at almost 400 meters: the widest panorama of Batumi, higher and quieter than the Argo cable car.
+- **Tamar Fortress (Tamaris Tsikhe)** (https://geotreo.app/en/place/tamar-fortress-batumi/) | Places · Tamara Settlement · From Tbilisi: 4 h 15 min: A hill above the mouth of the Korolistskali, where the Byzantine fortress of Losorion stood and the oldest Batumi began.
+- **Plane spotting at Batumi airport** (https://geotreo.app/en/place/batumi-airport-spotting/) | Places · Adlia · From Tbilisi: 4 h 20 min: The mountains block any approach from land, so jets come in straight off the sea, twenty meters over your head.
+- **Chorokhi River Delta (Gonio road)** (https://geotreo.app/en/place/chorokhi-delta/) | Places · Gonio road · From Tbilisi: 4 h 25 min: A spot on the road to Gonio where the muddy mountain Chorokhi flows into the sea and draws hundreds of migrating birds.
+  The big bird migrations are in spring and fall; after heavy rain the banks wash out.
+- **Gonio Cross** (https://geotreo.app/en/place/gonio-cross/) | Places · Gonio · From Tbilisi: 4 h 30 min: A huge cross on the ridge above Gonio: the whole coast, the Chorokhi and the lights of Batumi spread out below.
+- **St. Andrew the First-Called Waterfall and monument** (https://geotreo.app/en/place/st-andrew-waterfall/) | Places · Sarpi · From Tbilisi: 4 h 35 min: A bronze apostle and a waterfall that tumbles off the cliff right by the highway before Sarpi.
+- **Sarpi border crossing (J. Mayer H. architecture)** (https://geotreo.app/en/place/sarpi-border-tower/) | Places · Sarpi · From Tbilisi: 4 h 40 min: A snow-white wave of a tower by Berlin studio J. Mayer H., hanging right over the surf.
+- **Laz Ethnographic Museum** (https://geotreo.app/en/place/laz-ethnographic-museum/) | Places · Sarpi · 10-18 · From Tbilisi: 4 h 40 min: A small Laz museum in Sarpi: old seafaring life and paintings by Hasan Helimish.
+- **Ruins of Lao Jin Jao's house** (https://geotreo.app/en/place/lao-jin-jao-house/) | Places · Chakvi · From Tbilisi: 3 h 45 min: The ruins of the house of the Chinese tea master who set up the tea business in Chakvi in the late 19th century.
+- **Petra Fortress** (https://geotreo.app/en/place/petra-fortress/) | Places · Tsikhisdziri · From Tbilisi: 3 h 40 min: A 6th-century Byzantine citadel on a sheer cape, built on Justinian's orders.
+- **Tsikhisdziri Banana Grove** (https://geotreo.app/en/place/tsikhisdziri-banana-grove/) | Places · Tsikhisdziri · From Tbilisi: 3 h 40 min: A trail through banana palms that runs right down to the sea.
+- **Kobuleti Museum** (https://geotreo.app/en/place/kobuleti-museum/) | Places · Kobuleti · 10-18 (closed: пн) · From Tbilisi: 3 h 40 min: A neat local history museum in central Kobuleti: Colchian archaeology and old photos of the resort.
+- **Kobuleti Central Park** (https://geotreo.app/en/place/kobuleti-central-park/) | Places · Kobuleti · From Tbilisi: 3 h 40 min: A seaside pine park with a Soviet fountain where mosaic fish swim.
+- **Makhuntseti Waterfall** (https://geotreo.app/en/place/makhuntseti-waterfall/) | Places · Makhuntseti · From Tbilisi: 4 h 45 min: Fifty meters of icy water drop into a stone bowl right by the road to Keda.
+  Open year-round, but in winter and after heavy rain the rocks ice up and get slick.
+- **Queen Tamar Bridge in Makhuntseti** (https://geotreo.app/en/place/makhuntseti-tamar-bridge/) | Places · Makhuntseti · From Tbilisi: 4 h 40 min: A 12th-century stone arch hanging over the Ajaristskali, without a single railing.
+  Open year-round, but in winter the stone arch can ice over.
+- **Dandalo Arch Bridge** (https://geotreo.app/en/place/dandalo-bridge/) | Places · Dandalo · From Tbilisi: 5 h 5 min: A medieval stone arch in the rocks above the river, with far fewer people than Makhuntseti.
+  The road is open year-round; in winter the switchbacks past Keda can be icy.
+- **St. George's Church in Zvare** (https://geotreo.app/en/place/zvare-church/) | Places · Zvare · From Tbilisi: 5 h: A small St. George's church on a rock ledge above the valley.
+  Open year-round; in winter the approach through the gorge can be foggy with slick asphalt.
+- **Merisi Waterfall** (https://geotreo.app/en/place/merisi-waterfall/) | Places · Merisi · From Tbilisi: 5 h 20 min: A quiet cascade in the green Merisi gorge that few people make it to.
+  In winter the switchbacks to Merisi can be snowy and slippery; you need winter tires.
+- **Tsivasula Fortress** (https://geotreo.app/en/place/tsivasula-fortress/) | Places · Keda · From Tbilisi: 4 h 50 min: Medieval ruins on a high rock above the meeting of two rivers, where almost nobody goes.
+  In winter and after heavy rain the forest trail to the rock is very slippery.
+- **Keda History Museum** (https://geotreo.app/en/place/keda-history-museum/) | Places · Keda · 10-18 (closed: пн) · From Tbilisi: 4 h 50 min: Keda's local history museum: free entry and half an hour on the whole gorge.
+  Only one directory lists opening hours: call before you go.
+- **Akho wooden mosque** (https://geotreo.app/en/place/akho-mosque/) | Places · Keda · From Tbilisi: 5 h 20 min: Adjara's oldest surviving mosque: 1818 and carved wood by a Laz master.
+  In winter the road up to Akho village can be snowed in.
+- **Kaviani Fortress** (https://geotreo.app/en/place/kaviani-fortress/) | Places · Shuakhevi · From Tbilisi: 5 h 15 min: Stone walls on a ridge above where the Chvanistskali meets the Ajaristskali.
+  In winter the trail to the ruins is slippery and often snowy.
+- **Khabelashvili wooden bridge** (https://geotreo.app/en/place/khabelashvili-bridge/) | Places · Shuakhevi · From Tbilisi: 5 h 45 min: A wooden beam bridge in the forest of the Chvana gorge: hardly any like it are left.
+  In winter the road into the upper Chvana gorge is snowed over and slippery.
+- **Furtio Arch Bridge** (https://geotreo.app/en/place/furtio-bridge/) | Places · Shuakhevi · From Tbilisi: 5 h 45 min: A slender stone arch at the turnoff into the Skhalta gorge: the gateway to Upper Adjara.
+  The road is open year-round, but in winter there's snow and ice on the bridge and the approaches.
+- **Selim Khimshiashvili Museum** (https://geotreo.app/en/place/selim-khimshiashvili-museum/) | Places · Shuakhevi · From Tbilisi: 5 h 45 min: Old photos, weapons and the story of the ruler of Upper Adjara in the quiet village of Nigazeuli.
+  In winter the climb to Nigazeuli often ices over, and the museum keeps shorter hours.
+- **Chirukhi Plateau and zipline** (https://geotreo.app/en/place/chirukhi-plateau/) | Places · Chirukhi · 10-18 · From Tbilisi: 7 h: Summer shepherd huts at 2,100 meters and a 1,789-meter double zipline above the clouds.
+  The plateau and zipline are open July to September only: the rest of the year snow closes the road.
+- **Jvarimindori alpine plateau** (https://geotreo.app/en/place/jvarimindori/) | Places · Shuakhevi · From Tbilisi: 7 h 15 min: A crossroads of mountain trails between Adjara and Guria: fog, meadows and four new mountain huts.
+  From November to May the plateau is under snow and the dirt roads are impassable.
+- **Khulo-Tago cable car** (https://geotreo.app/en/place/khulo-tago-cable-car/) | Places · Khulo · From Tbilisi: 6 h 15 min: The 1985 cable car over the Khulo gorge has been idle for three years, but the station and the view are still there.
+  The cable car has been closed since 2024; in winter the road to Tago is 4x4 only.
+- **Skhalta Monastery** (https://geotreo.app/en/place/skhalta-monastery/) | Places · Skhalta · From Tbilisi: 6 h 10 min: A 13th-century church in the Skhalta gorge, with fragments of frescoes surviving under the vaults.
+  Open year-round, but in winter there's snow in the Skhalta gorge and the road is slippery.
+- **Sherif Khimshiashvili House Museum** (https://geotreo.app/en/place/sherif-khimshiashvili-museum/) | Places · Skhalta · From Tbilisi: 6 h 10 min: The house museum of the ruler of Upper Adjara, five minutes from Skhalta church.
+  In winter the road to Skhalta is snowy and the museum's hours are unreliable.
+- **Khikhani Fortress** (https://geotreo.app/en/place/khikhani-fortress/) | Places · Khikhani · From Tbilisi: 7 h 40 min: An impregnable 10th-13th-century fortress on a sheer ridge at 2,236 meters by the Turkish border.
+  The climb and the road are open June to October only; you need your passport for the border permit.
+- **Ghorjomi wooden mosque** (https://geotreo.app/en/place/ghorjomi-mosque/) | Places · Khulo · From Tbilisi: 6 h 55 min: Georgia's largest wooden mosque: 1902, five domes and paintings by Laz masters.
+  In winter Ghorjomi village gets deep snow, 4x4 only.
+- **Didachara wooden mosque** (https://geotreo.app/en/place/didachara-mosque/) | Places · Khulo · From Tbilisi: 6 h 45 min: Didachara's old wooden mosque was moved to Satsikhuri and is now a listed monument.
+  In winter the road above Khulo has deep snow and ice; you need a 4x4 with chains.
+- **Goderdzi resort and pass** (https://geotreo.app/en/place/goderdzi-resort/) | Places · Goderdzi · From Tbilisi: 7 h 15 min: A 2,025-meter pass: the Zanka gondola, freeride in winter and alpine meadows in summer.
+  From the Batumi side the resort is reachable in winter too, but with winter tires; the pass to Akhaltsikhe is closed from about mid-December to late April.
+- **Goderdzi Alpine Botanical Garden** (https://geotreo.app/en/place/goderdzi-alpine-garden/) | Places · Goderdzi · From Tbilisi: 7 h 30 min: An alpine garden at almost 2,000 meters, where everything that sleeps under the snow in winter blooms in summer.
+  The garden is open roughly mid-May to mid-October; in winter it's under snow.
+- **Beshumi alpine resort** (https://geotreo.app/en/place/beshumi-resort/) | Places · Beshumi · From Tbilisi: 7 h 35 min: Hundreds of wooden summer houses in a conifer forest near 2,000 meters, where all of Adjara escapes the heat.
+  Beshumi comes alive June to September; from fall to spring the houses are shut and everything is under snow.
+- **Green Lake (Mtsvane Tba)** (https://geotreo.app/en/place/green-lake-goderdzi/) | Places · Goderdzi · From Tbilisi: 7 h 50 min: A malachite-colored lake at 2,058 meters, ringed by fir forest and meadows.
+  Go from the second half of June until the first snow; in winter you can't get to the lake.
+- **Machakhela National Park** (https://geotreo.app/en/place/machakhela-national-park/) | Places · Machakhela · From Tbilisi: 4 h 45 min: Colchian forest, a gorge of gunsmiths and a double waterfall an hour from Batumi.
+  The active season is May to October; in winter the valley road is open, but the trails are muddy or snowy.
+- **Machakhela Ethnographic Museum** (https://geotreo.app/en/place/machakhela-museum/) | Places · Machakhela · 10-18 (closed: сб, вс) · From Tbilisi: 5 h 5 min: A museum in Zeda Chkhutuneti that keeps the flintlock rifles the gorge was famous for.
+  Directories disagree on the hours: call ahead.
+- **Queen Tamar Bridge in Tskhemlara** (https://geotreo.app/en/place/tskhemlara-bridge/) | Places · Machakhela · From Tbilisi: 4 h 50 min: A medieval stone arch over the turquoise Machakhela, with no crowds and no souvenir stalls.
+  Open year-round; in rain and in winter the stone arch is slippery.
+- **Mirveti waterfall and bridge** (https://geotreo.app/en/place/mirveti-waterfall/) | Places · Mirveti · From Tbilisi: 4 h 35 min: A waterfall and a stone arch bridge in Mirveti village, 35 minutes from Batumi.
+  Open year-round, but after rain and in winter the trail through the boxwood forest gets soggy.
+- **Gvara Fortress** (https://geotreo.app/en/place/gvara-fortress/) | Places · Machakhela · From Tbilisi: 4 h 30 min: Fortress ruins on a rock right where the Machakhela flows into the Chorokhi.
+  Open year-round; after heavy rain the stony climb is slippery.
+- **Kintrishi National Park** (https://geotreo.app/en/place/kintrishi-national-park/) | Places · Kintrishi · From Tbilisi: 5 h 30 min: UNESCO-listed relict Colchian forests: ancient yews, a gorge and trails up to 2,500 meters.
+  The lower part is accessible May to October; in winter and early spring the upper trails are buried in snow.
+- **Tskhemvani Arch Bridge** (https://geotreo.app/en/place/tskhemvani-bridge/) | Places · Kintrishi · From Tbilisi: 5 h 20 min: A stone arch bridge in thick forest at the entrance to Kintrishi National Park.
+  After heavy rain the road above Chakhati washes out, and there may be snow in winter.
+- **Tbikeli Lake** (https://geotreo.app/en/place/tbikeli-lake/) | Places · Kintrishi · From Tbilisi: 6 h 30 min: A high mountain lake deep in Kintrishi, home to the Anatolian newt.
+  The trail to Tbikeli Lake is open June to October only: the rest of the year there's deep snow and fog.
+- **Khinotsminda Monastery ruins** (https://geotreo.app/en/place/khinotsminda-monastery/) | Places · Kintrishi · From Tbilisi: 6 h: Carved stones among mossy trees: the heart of the church still stands in this abandoned village.
+  From November to April the dirt road to Khino washes out or gets snowed in.
+
+## Activities (41)
+- **Ferris wheel in Miracle Park** (https://geotreo.app/en/place/batumi-ferris-wheel/) | Activities (activity) · Miracle Park · 10 ₾ · From Tbilisi: 4 h: Fifty-five meters above the shore: from the top you see the ships at anchor and the whole boulevard.
+- **Batumi Dolphinarium** (https://geotreo.app/en/place/batumi-dolphinarium/) | Activities (activity) · 6 May Park · 30 ₾ · 10-18 · From Tbilisi: 4 h: Open-air bottlenose dolphins by 6 May Park, and the show goes on in any weather, even in a downpour.
+- **Beach by Miracle Park and the lighthouse** (https://geotreo.app/en/place/miracle-park-beach/) | Activities (beach) · Miracle Park · free, sunbed up to 10 ₾ · From Tbilisi: 4 h: A pebbly cape five minutes from Old Batumi: it gets deep fast, and ships pass by on their way into port.
+  Swimming season runs June to late September; don't go in during a storm.
+- **Batumi Central Beach (by the Colonnade)** (https://geotreo.app/en/place/batumi-central-beach/) | Activities (beach) · Batumi Boulevard · free, sunbed up to 10 ₾ · From Tbilisi: 4 h: The liveliest stretch of shore in town, from the Colonnade to 6 May Park: showers, lifeguards and bars right by the water.
+  In July and August it gets crowded from noon; water shoes help on the big pebbles.
+- **Beach by Ardagani Lake (Khimshiashvili)** (https://geotreo.app/en/place/ardagani-beach/) | Activities (beach) · Khimshiashvili · free, sunbed up to 10 ₾ · From Tbilisi: 4 h 10 min: A wide strip of pebbles across from the Khimshiashvili high-rises: the sea by day, the fountains a few steps away at night.
+  Swimming season June to September, bring shoes for the pebbles.
+- **New Boulevard Beach (by Kaczynski Park)** (https://geotreo.app/en/place/new-boulevard-beach/) | Activities (beach) · New Boulevard · free, sunbed up to 10 ₾ · From Tbilisi: 4 h 15 min: A roomy pebble strip along Kaczynski Park: less crowding, cleaner water and a wide-open sunset.
+  The open shore bakes fast in the sun, and in big waves getting out over the pebbles is tough.
+- **Martvili Canyon and Prometheus Cave from Batumi** (https://geotreo.app/en/place/tour-martvili-prometheus/) | Activities (tour) · Batumi · 170-190 ₾ + tickets · From Tbilisi: 4 h: A long day out to a turquoise canyon and lit-up stalactites, for when you've had enough of the beach.
+  Seasons and departure days vary by operator: when booking, ask if the group goes on your date.
+- **Walking tour of Old Batumi** (https://geotreo.app/en/place/tour-batumi-old-town-walk/) | Activities (tour) · Old Batumi · 25-40 ₾ or free · From Tbilisi: 4 h: 19th-century courtyards, the Piazza, Medea and the port: an hour and a half, and the city starts telling its own stories.
+- **Sunset sail on a yacht** (https://geotreo.app/en/place/batumi-sunset-yacht-charter/) | Activities (activity) · Batumi · about 45 ₾ in a group · From Tbilisi: 4 h: A sail, a glass of wine and the waterfront lights coming on right before your eyes.
+  Trips are rescheduled in big waves; sailing charters barely run in winter.
+- **Go-karting at Batumi Karting Club** (https://geotreo.app/en/place/batumi-karting-club/) | Activities (activity) · New Boulevard · 40-80 ₾ for 10 min · 11-20 (winter 10-20) · From Tbilisi: 4 h 15 min: An outdoor track by Batumi airport: ten minutes of full throttle, and you're already arguing about the best lap.
+- **Adjarian khachapuri masterclass in Batumi** (https://geotreo.app/en/place/batumi-khachapuri-masterclass/) | Activities (activity) · Old Batumi · on request · From Tbilisi: 4 h: You roll out the boat yourself, mix sulguni with Imeretian cheese and eat it hot with wine.
+- **Batumi Summer Festival (season opening)** (https://geotreo.app/en/place/event-batumi-summer-festival/) | Activities (event) · Miracle Park · free · From Tbilisi: 4 h: The official start of summer by the Alphabet Tower: open-air stages, DJs, beach lounges and food courts.
+- **Black Sea Jazz Festival** (https://geotreo.app/en/place/event-black-sea-jazz/) | Activities (event) · Batumi · ticketed · From Tbilisi: 4 h: The big summer music weekend on the Black Sea: jazz, soul, funk and international headliners since 2007.
+- **Night Serenades International Festival** (https://geotreo.app/en/place/event-night-serenades/) | Activities (event) · Batumi · ticketed · From Tbilisi: 4 h: Chamber and classical music from Liana Isakadze's festival in Batumi's restored drama theater.
+- **Batumoba (Batumi City Day)** (https://geotreo.app/en/place/event-batumoba/) | Activities (event) · Old Batumi · free · From Tbilisi: 4 h: Flowers in the streets, costume parades, street theater, a fair and evening concerts all over the center.
+- **BIAFF film festival (Batumi Art-House Film Festival)** (https://geotreo.app/en/place/event-biaff-batumi/) | Activities (event) · Batumi · ticketed · From Tbilisi: 4 h: A week of independent and auteur cinema from around the world, documentaries and open Q&As with directors.
+- **TOFUZI animation festival** (https://geotreo.app/en/place/event-tofuzi-animation/) | Activities (event) · Batumi · check with the festival · From Tbilisi: 4 h: An international festival of auteur animation: short films from around the world and workshops for kids and adults.
+- **New Year's Village on Europe Square** (https://geotreo.app/en/place/event-batumi-new-year-village/) | Activities (event) · Old Batumi · free · From Tbilisi: 4 h: The main Christmas tree under the palms, a food court with a fair, and concerts: New Year's on Europe Square.
+- **Gonio Beach** (https://geotreo.app/en/place/gonio-beach/) | Activities (beach) · Gonio · free · From Tbilisi: 4 h 25 min: A long pebble beach half an hour from Batumi, with Roman walls at your back.
+  Swimming June to September; in winter the beach is empty.
+- **Kvariati Beach** (https://geotreo.app/en/place/kvariati-beach/) | Activities (beach) · Kvariati · free · From Tbilisi: 4 h 30 min: Deep, clear sea, with green slopes rising like a wall right behind the pebble shore.
+  The cafes and rentals on the shore open in summer.
+- **Sarpi Beach** (https://geotreo.app/en/place/sarpi-beach/) | Activities (beach) · Sarpi · free · From Tbilisi: 4 h 35 min: The clearest water on the whole coast, and rocks right by the Turkish border.
+  Swimming season June to September; in winter the waves crash straight onto the rocks.
+- **Makhinjauri Beach** (https://geotreo.app/en/place/makhinjauri-beach/) | Activities (beach) · Makhinjauri · free · From Tbilisi: 3 h 55 min: A calm pebble beach six kilometers from Batumi: no crowds, but a view of the city towers.
+  Swimming season June to September; in winter it's nice for a walk along the shore.
+- **Green Cape Beach** (https://geotreo.app/en/place/mtsvane-kontskhi-beach/) | Activities (beach) · Green Cape · free · From Tbilisi: 4 h 25 min: A pebble cove right below the Botanical Garden cliffs: take a swim, then duck into the shade of the magnolias.
+  Swimming season June to September, but it's lovely for a walk any month.
+- **Chakvi Beach** (https://geotreo.app/en/place/chakvi-beach/) | Activities (beach) · Chakvi · free · From Tbilisi: 3 h 50 min: Chakvi's long pebble beach, where you'll find room for your towel even in August.
+  Swimming season June to September.
+- **Tsikhisdziri Beach** (https://geotreo.app/en/place/tsikhisdziri-beach/) | Activities (beach) · Tsikhisdziri · free · From Tbilisi: 3 h 40 min: Wild pebble coves below the Petra cliff: deep blue water and zero crowds.
+  Swimming season June to September; in winter the waves wash over the narrow strip of pebbles.
+- **Kobuleti Beach** (https://geotreo.app/en/place/kobuleti-beach/) | Activities (beach) · Kobuleti · free · From Tbilisi: 3 h 40 min: Ten kilometers of fine pebbles and sand along a strip of pines: there's always room.
+  Swimming season June to September; the pine promenade is lovely year-round.
+- **Kobuleti Reserve and Ispani II bog** (https://geotreo.app/en/place/kobuleti-ispani-reserve/) | Activities (trail) · Kobuleti · rental 2 ₾ · From Tbilisi: 3 h 35 min: A living UNESCO-listed peat bog that you cross on bog skis.
+  Sundews are visible May to October; the best months for birds are April and October.
+- **Tandem paragliding over Gonio** (https://geotreo.app/en/place/gonio-paragliding/) | Activities (activity) · Gonio · on request · From Tbilisi: 4 h 25 min: Take off from the green ridge above Gonio: the fortress below your feet and the whole Black Sea ahead.
+  Flights depend on wind and rain; there are few flying days in winter.
+- **SUP trip to the Tsikhisdziri cliffs** (https://geotreo.app/en/place/tsikhisdziri-sup-kayak/) | Activities (activity) · Tsikhisdziri · from 160 ₾ · From Tbilisi: 3 h 35 min: Five kilometers on a board past Petra Fortress, a stone arch, a waterfall and a banana grove.
+  Only in warm, calm weather with no waves.
+- **Fall raptor migration (Batumi Raptor Count)** (https://geotreo.app/en/place/event-batumi-raptor-festival/) | Activities (event) · Sakhalvasho and Shuamta · free · From Tbilisi: 3 h 45 min: Over a million birds of prey overhead in one fall: one of the biggest migration corridors on the planet.
+- **Mountain Adjara: Makhuntseti, Queen Tamar Bridge and wine** (https://geotreo.app/en/place/tour-mountain-adjara/) | Activities (tour) · Keda · 90-170 ₾ · From Tbilisi: 4 h 55 min: A fifty-meter waterfall, a 12th-century stone bridge with no railings and a glass of local Chkhaveri on the way back.
+- **Machakhela Gorge and an Adjarian feast** (https://geotreo.app/en/place/tour-machakhela-supra/) | Activities (tour) · Machakhela · 180-330 ₾ · From Tbilisi: 4 h 50 min: Gvara Fortress, a stone bridge and lunch with a family who start singing and dancing after the second glass.
+- **Upper Adjara: Khulo, Tago and Green Lake** (https://geotreo.app/en/place/tour-upper-adjara-green-lake/) | Activities (tour) · Khulo · from 380 ₾ per person · From Tbilisi: 7 h: A jeep up the switchbacks from Khulo to Tago, Khikhani Fortress and a 2,000-meter pass, with an emerald lake in the firs beyond it.
+  With the first snow the Goderdzi Pass closes until summer.
+- **Rafting the Ajaristskali in Makhuntseti** (https://geotreo.app/en/place/adjaristsqali-rafting/) | Activities (activity) · Makhuntseti · 200-300 ₾ · From Tbilisi: 4 h 55 min: Four or six kilometers down a mountain river, with the green walls of the gorge above you.
+- **Mtirala by ATV, buggy or on horseback** (https://geotreo.app/en/place/mtirala-atv-quad/) | Activities (activity) · Chakvistavi · tour 40-80 ₾ + ride · From Tbilisi: 5 h: Forest tracks, river crossings and spray at the edge of the national park, and you pick the ride: horse, ATV or buggy.
+- **Freeride and cat skiing in Goderdzi** (https://geotreo.app/en/place/goderdzi-catskiing/) | Activities (activity) · Goderdzi · from 6,500 ₾ per week · From Tbilisi: 7 h 15 min: A snowcat takes you up to the fir glades above the Goderdzi Pass, and on the way down it's nothing but untouched powder.
+  Cat skiing only runs in the depths of a snowy winter, January to March.
+- **Zipline over the Ajaristskali in Makhuntseti** (https://geotreo.app/en/place/makhuntseti-zipline/) | Activities (activity) · Keda · 80 ₾ · 10-19 (winter 10-18) · From Tbilisi: 4 h 55 min: Half a kilometer over the river, from the Makhuntseti waterfall right to Queen Tamar's arch bridge.
+- **Zipline and rope park in Mtirala** (https://geotreo.app/en/place/mtirala-zipline-rope-park/) | Activities (activity) · Chakvistavi · 15-20 ₾ · From Tbilisi: 5 h: Two hundred and twenty meters of cable through the Colchian forest canopy and a 17-obstacle rope park.
+- **Tsivtskaro trail in Mtirala (16 km, moderate)** (https://geotreo.app/en/place/trail-mtirala-tsivtskaro/) | Activities (trail) · Chakvistavi · free · From Tbilisi: 5 h: Sixteen kilometers deep into the Colchian forest, with a night in a forest hut at kilometer 9.
+  From November to April the upper part of the trail has snow and damp cold.
+- **Mtavarangelozi summit trail in Machakhela (9 km, moderate)** (https://geotreo.app/en/place/trail-machakhela-mtavarangelozi/) | Activities (trail) · Machakhela · free · From Tbilisi: 4 h 50 min: Nine kilometers up from Sindieti: from the top you can see the Machakhela gorge, Batumi and the sea all at once.
+  After rain the slope is very slippery, and there's snow in winter.
+- **Kokoleti trail in Machakhela (15 km, moderate)** (https://geotreo.app/en/place/trail-machakhela-kokoleti/) | Activities (trail) · Machakhela · free · From Tbilisi: 5 h 30 min: Fifteen kilometers of Colchian forest from the visitor center through Kokoleti village right to the Turkish border.
+  From November to April the road to Kokoleti is snowed in.
+
+## Food (79)
+- **Retro** (https://geotreo.app/en/place/retro-batumi/) | Food · Batumi · ₾ · From Tbilisi: 4 h: Batumi's oldest khachapuri place: the boats are baked to order, right in front of you.
+- **Heart of Batumi** (https://geotreo.app/en/place/heart-of-batumi/) | Food · Old Batumi · ₾₾ · From Tbilisi: 4 h: A small cafe in Old Batumi with Georgian and Ukrainian food.
+- **Adjarian Wine House** (https://geotreo.app/en/place/adjarian-wine-house/) | Food · Ajaristskali · ₾₾₾ · From Tbilisi: 4 h 25 min: A winery on the ruins of an 18th-century cellar, pouring Chkhaveri with an Adjarian spread.
+- **Laguna** (https://geotreo.app/en/place/laguna-batumi/) | Food · Central Batumi · ₾ · 09-23 · From Tbilisi: 4 h: A khachapuri place with a short menu that people come to for one thing: the boat with smoked sulguni.
+- **Acharuli Khachapuri House** (https://geotreo.app/en/place/acharuli-khachapuri-house/) | Food · Central Batumi · ₾ · 09-23 · From Tbilisi: 4 h: A wood-fired oven and two kinds of boat: thin dough or fluffy.
+- **Ajarian House** (https://geotreo.app/en/place/adjarian-house-batumi/) | Food · New Boulevard · ₾₾ · 10-23 · From Tbilisi: 4 h 5 min: A stone-and-wood house by the sea, with models of old Adjarian houses in the yard and borano on the table.
+- **Cafe Adjara (Old House)** (https://geotreo.app/en/place/cafe-adjara-batumi/) | Food · Old Batumi · ₾₾ · 11-24 · From Tbilisi: 4 h: An old Batumi house with stone and brick walls, Adjarian food and meat over the coals.
+- **Tavaduri** (https://geotreo.app/en/place/tavaduri-batumi/) | Food · Central Batumi · ₾₾ · 09-23 · From Tbilisi: 4 h: Three floors, live music in the evenings and generous khinkali cheaper than the city average.
+- **Pirosmani** (https://geotreo.app/en/place/pirosmani-batumi/) | Food · Central Batumi · ₾₾ · 09-24 · From Tbilisi: 4 h: A cozy Georgian dining room with live music at dinner, and real choices for vegetarians.
+- **Shemoikhede Genatsvale** (https://geotreo.app/en/place/shemoikhede-genatsvale-batumi/) | Food · Old Batumi · ₾ · 10-24 · From Tbilisi: 4 h: A dukhan in the Old Town hung with antique utensils, where the boat is the size of a pillow.
+- **Machakhela (Samikitno)** (https://geotreo.app/en/place/machakhela-batumi/) | Food · Port · ₾ · 11-23 · From Tbilisi: 4 h: A simple Georgian canteen by the port: no decor, but fast, filling and cheap.
+- **Sazandari** (https://geotreo.app/en/place/sazandari-batumi/) | Food · Central Batumi · ₾ · 12-01 · From Tbilisi: 4 h: Dim light, big wooden tables and Adjarian food done seriously, not for tourists.
+- **Kiziki** (https://geotreo.app/en/place/kiziki-batumi/) | Food · Central Batumi · ₾ · 10-22 · From Tbilisi: 4 h: A wooden dining room with private nooks for groups, and khinkali with meat, cheese or mushrooms.
+- **Khinklis Gemo+** (https://geotreo.app/en/place/khinklis-gemo-batumi/) | Food · Central Batumi · ₾ · 09-24 · From Tbilisi: 4 h: A khinkali place on Pushkin St that serves chirbuli, Adjarian eggs with walnuts, in the morning.
+- **Leuville** (https://geotreo.app/en/place/leuville-batumi/) | Food · Old Batumi · ₾₾ · From Tbilisi: 4 h: A khachapuri place in Old Batumi where the Adjarian boat comes hollowed out or with four cheeses.
+- **Foodhall Borani** (https://geotreo.app/en/place/foodhall-borani-batumi/) | Food · Central Batumi · ₾ · 09-22 · From Tbilisi: 4 h: A food hall that bakes the Adjarian boat with beef, with mushrooms and with five cheeses.
+- **Mephaitone** (https://geotreo.app/en/place/mephaitone-batumi/) | Food · Central Batumi · ₾₾ · 11-01 · From Tbilisi: 4 h: A Georgian restaurant with a big veranda, live music every evening and kebab served with sulguni.
+- **Cafe Daphna** (https://geotreo.app/en/place/daphna-batumi/) | Food · Old Batumi · ₾₾ · 11-02 · From Tbilisi: 4 h: Batumi's Daphna, with hand-pleated khinkali and kubdari, serving until 6:00 on Fridays and Saturdays.
+- **Supra 24/7 (Sufra)** (https://geotreo.app/en/place/supra-24-batumi/) | Food · Central Batumi · ₾₾ · 00-24 · From Tbilisi: 4 h: A Georgian restaurant that never closes: people order khinkali here at 4:00.
+- **Mzeo's Kitchen** (https://geotreo.app/en/place/mzeos-kitchen-batumi/) | Food · Khimshiashvili · ₾ · From Tbilisi: 4 h 5 min: A sasadilo near the New Boulevard where people go for kharcho, borscht and lobio with pickles.
+- **Terrassa Askaneli** (https://geotreo.app/en/place/terrassa-askaneli/) | Food · Batumi Boulevard · ₾₾₾ · 11-24 · From Tbilisi: 4 h: The Askaneli wine house restaurant: three rooms, live music and tastings of their wine.
+- **Pelion** (https://geotreo.app/en/place/pelion-batumi/) | Food · Batumi Boulevard · ₾₾₾ · From Tbilisi: 4 h: The Hilton's Georgian restaurant, where bread comes to the table straight from the oven.
+- **Grand Grill** (https://geotreo.app/en/place/grand-grill-batumi/) | Food · New Boulevard · ₾₾₾ · 10-24 · From Tbilisi: 4 h 5 min: Fish and Turkish food right above Ardagani Lake, with a view of the dancing fountains.
+- **Veranda Acropol** (https://geotreo.app/en/place/veranda-acropoli/) | Food · New Boulevard · ₾₾ · From Tbilisi: 4 h 5 min: An open veranda right by the sea: Georgian and Mediterranean food to the sound of the surf.
+- **Bern** (https://geotreo.app/en/place/bern-batumi/) | Food · Old Batumi · ₾₾ · 10-24 · From Tbilisi: 4 h: Brick walls, a glass veranda on Rustaveli and coffee brewed in hot sand.
+- **Medea** (https://geotreo.app/en/place/medea-batumi/) | Food · Batumi Boulevard · ₾₾ · From Tbilisi: 4 h: A Georgian restaurant in the revamped dining room of the Radisson Blu, a hundred meters from the sea.
+- **BK** (https://geotreo.app/en/place/bk-restaurant-batumi/) | Food · Old Batumi · ₾₾₾ · 10-01 · From Tbilisi: 4 h: Two floors in a former bookstore, serving everything from pizza to seafood.
+- **Munich** (https://geotreo.app/en/place/munich-batumi/) | Food · Old Batumi · ₾₾ · From Tbilisi: 4 h: A retro dining room in a 19th-century house by the old port, serving fish and seafood in sauces.
+- **Privet iz Batuma** (https://geotreo.app/en/place/privet-iz-batuma/) | Food · Old Batumi · ₾₾ · 10-24 · From Tbilisi: 4 h: Wooden walls, old photos of the city and schnitzel like at a Soviet resort.
+- **Fanfan** (https://geotreo.app/en/place/fanfan-batumi/) | Food · Batumi Boulevard · ₾₾ · 12-01 · From Tbilisi: 4 h: An eccentric grandma's living room in a 1905 house: mussels, cocktails and jazz in the evenings.
+- **Aromi Italiani** (https://geotreo.app/en/place/aromi-italiani-batumi/) | Food · Old Batumi · ₾₾ · 09-24 · From Tbilisi: 4 h: The Italian corner of Old Batumi: pizza, fresh pasta and breakfast until 16:00.
+- **Spice Garden** (https://geotreo.app/en/place/spice-garden-batumi/) | Food · Miracle Park · ₾₾ · 12-24 · From Tbilisi: 4 h: Halal Indian and Pakistani food behind the Porta tower: curry, biryani and tandoor.
+- **Istanbul** (https://geotreo.app/en/place/istanbul-restaurant-batumi/) | Food · Old Batumi · ₾ · 09-02 · From Tbilisi: 4 h: A Turkish canteen in the Turkish Quarter, where locals linger over tea until 2:00.
+- **Atmosphere (Alphabet Tower)** (https://geotreo.app/en/place/atmosphere-alphabet-tower/) | Food · Miracle Park · ₾₾₾ · 11-24 · From Tbilisi: 4 h: A revolving dining room in the Alphabet Tower: over an hour of dinner, the sea, the mountains and the city drift past.
+- **Panorama Batumi** (https://geotreo.app/en/place/panorama-batumi/) | Food · New Boulevard · ₾₾₾ · 11-01 · From Tbilisi: 4 h 5 min: The 31st floor of Orbi Sea Towers, with floors above for fish, wine and a bar on an open terrace.
+- **Batumi Fish Market** (https://geotreo.app/en/place/batumi-fish-market/) | Food · Fish Market · ₾ · 10-21 · From Tbilisi: 4 h 5 min: Stalls of Black Sea fish by the port: pick your red mullet, and a cafe next door fries it on the spot.
+- **Blue Wave** (https://geotreo.app/en/place/blue-wave-batumi/) | Food · Fish Market · ₾₾ · 09-24 · From Tbilisi: 4 h 5 min: Dining rooms right over the water by the fish market: bring your own fish and they'll fry it.
+- **Fishlandia** (https://geotreo.app/en/place/fishlandia-batumi/) | Food · Fish Market · ₾₾ · 10-22 · From Tbilisi: 4 h 5 min: A sea-view veranda behind the fish market: bring a bag from the stall, get a skillet back.
+- **Calligraphy** (https://geotreo.app/en/place/calligraphy-seafood-batumi/) | Food · Fish Market · ₾₾ · From Tbilisi: 4 h 5 min: A fish restaurant behind the market stalls: sea bass, grilled shrimp and a glass of white.
+- **Pontos** (https://geotreo.app/en/place/pontos-batumi/) | Food · Fish Market · ₾₾ · 10-22 · From Tbilisi: 4 h 5 min: A fish restaurant by the fish market: red mullet, garfish and gray mullet, the Black Sea classics.
+- **Golden Fish** (https://geotreo.app/en/place/golden-fish-batumi/) | Food · Tamara Settlement · ₾₾ · 11-24 · From Tbilisi: 4 h 15 min: A fish restaurant with a sea-view terrace five minutes from the station: one last trout before the train.
+- **Dona Bakeshop & Cafe** (https://geotreo.app/en/place/dona-bakeshop-batumi/) | Food · Central Batumi · ₾ · 09-22 · From Tbilisi: 4 h: A long case of cakes, truffles and macarons at prices that won't make you sad.
+- **Freeduchio** (https://geotreo.app/en/place/freeduchio-batumi/) | Food · Central Batumi · ₾₾ · 09-19 · From Tbilisi: 4 h: A bright cafe with paintings on the walls and breakfast all day: syrniki, Turkish breakfast, chebureki.
+- **Urban Roastery** (https://geotreo.app/en/place/urban-roastery-batumi/) | Food · Central Batumi · ₾₾ · From Tbilisi: 4 h: A coffee shop roasting its own small batches, with a quiet room that's good for meetings and work.
+- **Rhino Coffee** (https://geotreo.app/en/place/rhino-coffee-batumi/) | Food · Central Batumi · ₾ · 09-21 · From Tbilisi: 4 h: A coffee shop with a "no laptops" sticker on the door: people come here to talk.
+- **Nova Coffee Bar** (https://geotreo.app/en/place/nova-coffee-batumi/) | Food · Old Batumi · ₾ · 08-23 · From Tbilisi: 4 h: A specialty coffee bar with nitro, cold brew and filter that opens at 8:00.
+- **Hedonist Coffee & Breakfast** (https://geotreo.app/en/place/hedonist-batumi/) | Food · Old Batumi · ₾₾ · 09-21 · From Tbilisi: 4 h: Breakfast and house-roasted coffee in Old Batumi, a couple of minutes from the Piazza.
+- **Coffeetopia** (https://geotreo.app/en/place/coffeetopia-batumi/) | Food · Old Batumi · ₾ · 09-24 · From Tbilisi: 4 h: One of Batumi's oldest coffee shops, with cows in the decor and cakes in the case.
+- **Chocolatte Coffee-Room** (https://geotreo.app/en/place/chocolatte-batumi/) | Food · Old Batumi · ₾₾ · 08-16 (closed: вт) · From Tbilisi: 4 h: A tiny breakfast cafe: pancakes, cheesecake and good coffee.
+- **Sakura** (https://geotreo.app/en/place/sakura-batumi/) | Food · Central Batumi · ₾ · 09-22 · From Tbilisi: 4 h: A French pastry shop: mousse cakes with mango, passion fruit and pistachio.
+- **Luca Polare** (https://geotreo.app/en/place/luca-polare-batumi/) | Food · Old Batumi · ₾ · From Tbilisi: 4 h: A Georgian gelateria with dozens of flavors of natural ice cream.
+- **Provence** (https://geotreo.app/en/place/provence-batumi/) | Food · Central Batumi · ₾₾ · 09-01 · From Tbilisi: 4 h: A cafe by the Art Museum where you pick breakfast by country: French with a croissant, Mediterranean or English.
+- **Manufactory 1993** (https://geotreo.app/en/place/manufactory-1993-batumi/) | Food · Central Batumi · ₾₾ · From Tbilisi: 4 h: A cafe with the motto "pies and wine": breakfasts, borscht and wines from Georgian wineries.
+- **Kultura** (https://geotreo.app/en/place/kultura-batumi/) | Food · Old Batumi · ₾₾ · From Tbilisi: 4 h: A cafe by the Piazza where vegan tom yum, shawarma and tofu wok sit on the menu next to the salmon.
+- **8000 Vintages** (https://geotreo.app/en/place/8000-vintages-batumi/) | Food · Port · ₾₾ · 11-01 · From Tbilisi: 4 h: The Batumi branch of the 8000 Vintages wine library: hundreds of bottles from small wineries.
+- **Popeye Craft Bar** (https://geotreo.app/en/place/popeye-craft-bar-batumi/) | Food · Old Batumi · ₾ · 14-01 · From Tbilisi: 4 h: Old Batumi's craft bar, with more than thirty-five homemade infusions.
+- **Sami Ludi** (https://geotreo.app/en/place/sami-ludi-batumi/) | Food · Old Batumi · ₾₾ · 17-02 · From Tbilisi: 4 h: "Sami ludi" means "three beers": a pub with Georgian craft on tap and burgers.
+- **HopHut Craft Beer Bar** (https://geotreo.app/en/place/hophut-batumi/) | Food · Old Batumi · ₾₾ · From Tbilisi: 4 h: A beer bar with a long list: Georgian craft on tap and Belgian in bottles.
+- **Meow Bar** (https://geotreo.app/en/place/meow-bar-batumi/) | Food · Old Batumi · ₾₾ · 18-03 · From Tbilisi: 4 h: A cocktail bar with a hand-drawn menu, board games and its signature "Einstein".
+- **Adgili** (https://geotreo.app/en/place/adgili-bar-batumi/) | Food · Old Batumi · ₾₾ · 22-06 · From Tbilisi: 4 h: A noir-style bar that opens at 22:00 and stays open until dawn.
+- **Umami at Clouds** (https://geotreo.app/en/place/umami-clouds-batumi/) | Food · Batumi Boulevard · ₾₾₾ · From Tbilisi: 4 h: The 19th floor of the Radisson Blu: Asian food, cocktails and the whole Black Sea at your feet.
+- **Nephele Sky Bar** (https://geotreo.app/en/place/nephele-sky-bar-batumi/) | Food · Batumi Boulevard · ₾₾₾ · From Tbilisi: 4 h: The Hilton's rooftop bar, known as the "window on Adjara": mountains, city and sea all at once.
+- **360 Sky Bar** (https://geotreo.app/en/place/360-sky-bar-batumi/) | Food · Batumi Boulevard · ₾₾₾ · From Tbilisi: 4 h: The 20th floor of the Sheraton: grill, cocktails and a full 360-degree view.
+- **Mono Hall Batumi** (https://geotreo.app/en/place/mono-hall-batumi/) | Food · Batumi Boulevard · ₾₾ · From Tbilisi: 4 h: A summer concert hall by the boulevard that brings in Mgzavrebi, Tarja Turunen and Vini Vici.
+  Concerts in summer, check the schedule.
+- **ELLY Restaurant** (https://geotreo.app/en/place/elly-gonio/) | Food · Gonio · ₾₾ · 9-01 · From Tbilisi: 4 h 25 min: A family restaurant on the highway in Gonio that feeds you at breakfast and after midnight.
+- **Capola** (https://geotreo.app/en/place/capola-gonio/) | Food · Gonio · ₾ · 9-22 · From Tbilisi: 4 h 28 min: A cafe right on the coast road, with khinkali and fish hiding behind a modern facade.
+- **Chkeri** (https://geotreo.app/en/place/chkeri-kvariati/) | Food · Kvariati · ₾₾ · 9-01 · From Tbilisi: 4 h 30 min: A restaurant in Kvariati where the portions are bigger than next door, for the same bill.
+- **Aleko** (https://geotreo.app/en/place/aleko-sarpi/) | Food · Sarpi · ₾ · From Tbilisi: 4 h 40 min: The last cafe before Turkey, where people come off Sarpi beach for a hot meal.
+- **Megrul-Lazuri** (https://geotreo.app/en/place/megrul-lazuri/) | Food · Makhinjauri · ₾₾ · 10-24 · From Tbilisi: 3 h 55 min: A Megrelian and Laz restaurant in Makhinjauri: a green courtyard and live music.
+- **Botanico Cafe** (https://geotreo.app/en/place/botanico-cafe/) | Food · Green Cape · ₾₾ · 12-24 · From Tbilisi: 4 h 25 min: A terrace by the walls of the Botanical Garden, with lunch and a sea view waiting after your walk.
+- **Smile of the Past (Tsarsulis Ghimili)** (https://geotreo.app/en/place/smile-of-the-past-chakvi/) | Food · Chakvi · ₾ · From Tbilisi: 3 h 50 min: Five tables on Queen Tamar St and home cooking without the beach markup.
+- **Afra** (https://geotreo.app/en/place/afra-kobuleti/) | Food · Kobuleti · ₾₾ · 10-23 · From Tbilisi: 3 h 40 min: A restaurant on Kobuleti's main avenue that grills meat over an open fire.
+- **Shua Kalaki** (https://geotreo.app/en/place/shua-kalaki-kobuleti/) | Food · Kobuleti · ₾₾ · From Tbilisi: 3 h 40 min: A cafe in central Kobuleti where locals grab a fast, filling, cheap meal.
+- **Taraghana** (https://geotreo.app/en/place/taraghana-kobuleti/) | Food · Kobuleti · ₾₾ · 12-23 · From Tbilisi: 3 h 40 min: A fish restaurant by the river on the edge of Kobuleti, where you pick your own fish.
+  Open May to October.
+- **Cafe Bar Mari** (https://geotreo.app/en/place/cafe-bar-mari-kobuleti/) | Food · Kobuleti · ₾₾ · From Tbilisi: 3 h 40 min: An open terrace right above the sea in Kobuleti: lunch, coffee or sunset with wine.
+  The terrace is open-air: in winter and bad weather, check whether they're open.
+- **LIVI Coffee & Bar** (https://geotreo.app/en/place/livi-coffee-bar-kobuleti/) | Food · Kobuleti · ₾₾ · 10-22 · From Tbilisi: 3 h 40 min: A coffee shop said to make the best coffee in Kobuleti, where the desserts go first.
+- **Shervashidze Wine Cellar** (https://geotreo.app/en/place/shervashidze-wine-cellar/) | Food · Keda · ₾₾ · From Tbilisi: 4 h 45 min: A family marani in Pirveli Maisi: Chkhaveri, Tsolikouri and Dirbula from oak barrels.
+  They host year-round, but in winter only if you call ahead.
+- **KTW wine salon in Keda** (https://geotreo.app/en/place/keda-winery-ktw/) | Food · Keda · ₾₾ · 10-18 · From Tbilisi: 4 h 50 min: The KTW winery right in Keda: a shop, a cafe and a winery tour.
+- **ABX Restaurant** (https://geotreo.app/en/place/restaurant-abx-khulo/) | Food · Khulo · ₾ · From Tbilisi: 6 h 15 min: An Adjarian restaurant in Khulo with a hot lunch waiting after the long drive.
+  In winter the road into Khulo can have snow and ice.
+
+## Stay (86)
+- **Piazza Boutique Hotel** (https://geotreo.app/en/place/piazza-boutique-batumi/) | Stay (Boutique hotel) · Old Batumi · From Tbilisi: 4 h: You sleep right in the clock tower, with Old Batumi under your windows.
+- **Eco House Merisi** (https://geotreo.app/en/place/eco-house-merisi/) | Stay (Eco cottages) · Keda · From Tbilisi: 5 h 20 min: Cottages in the Keda mountains with hot tubs and a swing over the slope.
+- **Back2Me Hostel** (https://geotreo.app/en/place/back2me-hostel-batumi/) | Stay (Hostel and rooms) · Port · ₾ · From Tbilisi: 4 h 10 min: For backpackers who want the port next door: curtains on the bunks and seven minutes to Ali and Nino.
+- **Porta Hostel** (https://geotreo.app/en/place/porta-hostel-batumi/) | Stay (Hostel and rooms) · Port · ₾ · From Tbilisi: 4 h 10 min: For social backpackers who came to meet people: its own bar, a common lounge and a kitchen.
+- **Hostel 47** (https://geotreo.app/en/place/hostel-47-batumi/) | Stay (Hostel) · 6 May Park · ₾ · From Tbilisi: 4 h 15 min: For solo backpackers who like it clean and quiet: a homey hostel with a little garden near the park.
+- **Hostel Voyage** (https://geotreo.app/en/place/hostel-voyage-batumi/) | Stay (Hostel and rooms) · 6 May Park · ₾ · From Tbilisi: 4 h 15 min: For backpackers or a group of friends: a simple kitchen, bike rental and a ten-minute walk to the sea.
+- **Karvi Hostel & Suites** (https://geotreo.app/en/place/karvi-hostel-batumi/) | Stay (Hostel and rooms) · Central Batumi · ₾ · From Tbilisi: 4 h 15 min: For a budget workation or backpackers: besides the bunks, there are private suites with a kitchenette and a washer.
+- **Batumi Globus Hostel** (https://geotreo.app/en/place/batumi-globus-hostel/) | Stay (Hostel) · Old Batumi · ₾ · From Tbilisi: 4 h 10 min: For backpackers on a tight budget: an old, reliable hostel right in the center, no frills.
+- **Old Street Guesthouse** (https://geotreo.app/en/place/old-street-guesthouse/) | Stay (Guesthouse) · Old Batumi · ₾ · From Tbilisi: 4 h 15 min: For families or couples after a homey Batumi: Zubalashvili St, rooms with balconies and a hundred meters to the Piazza.
+- **Gurami Guest House 1** (https://geotreo.app/en/place/gurami-guesthouse/) | Stay (Guesthouse) · Central Batumi · ₾ · From Tbilisi: 4 h 15 min: For families or backpackers who'd rather have real Georgian hospitality than a front desk: a quiet dead end and a shared terrace.
+- **Guesthouse Family** (https://geotreo.app/en/place/guesthouse-family-batumi/) | Stay (Guesthouse) · New Boulevard · ₾ · From Tbilisi: 4 h 25 min: For families with a car or before an early flight: a garden with a terrace, parking and a kilometer to the airport.
+- **Boutique Hotel 32** (https://geotreo.app/en/place/boutique-hotel-32/) | Stay (Small hotel) · Port · ₾ · From Tbilisi: 4 h 10 min: For families or couples on a sensible budget: twenty-odd rooms by the port, breakfast included.
+- **Hotel N16** (https://geotreo.app/en/place/hotel-n16-batumi/) | Stay (Small hotel) · Old Batumi · ₾ · From Tbilisi: 4 h 15 min: For couples or a short workation without overpaying: three minutes to the sea, a balcony and a fair price in the center.
+- **Hotel Brighton** (https://geotreo.app/en/place/hotel-brighton-batumi/) | Stay (Small hotel) · Old Batumi · ₾ · From Tbilisi: 4 h 15 min: For couples who want to stay in Old Batumi at guesthouse prices: an intimate hotel with its own terrace.
+- **Black Sea Star** (https://geotreo.app/en/place/black-sea-star-batumi/) | Stay (Small hotel) · Old Batumi · ₾ · From Tbilisi: 4 h 15 min: For couples or a calm workation: an intimate hotel on an old street with work desks and a terrace.
+- **Daisi Sunset Hotel** (https://geotreo.app/en/place/daisi-sunset-batumi/) | Stay (Small hotel) · Central Batumi · ₾ · From Tbilisi: 4 h 15 min: For families or a budget workation: simple, clean rooms near the park, some with a kitchenette.
+- **Orbi City Official** (https://geotreo.app/en/place/orbi-city-batumi/) | Stay (Aparthotel) · Heroes Alley · ₾ · From Tbilisi: 4 h 15 min: For when you want a high-floor balcony over the sea at guesthouse prices, or a cheap studio for a workation.
+- **Orbi Beach Tower** (https://geotreo.app/en/place/orbi-beach-tower/) | Stay (Aparthotel) · New Boulevard · ₾ · From Tbilisi: 4 h 20 min: For anyone after a sea view and the quiet of the New Boulevard: right on the seafront, studios with kitchens.
+- **Hotel Monarch** (https://geotreo.app/en/place/hotel-monarch-batumi/) | Stay (Boutique hotel) · Old Batumi · ₾₾ · From Tbilisi: 4 h 15 min: For couples after a nice weekend: an intimate hotel in Old Batumi with Louis, a jazz bar with live music, upstairs.
+- **Hotel London 1889** (https://geotreo.app/en/place/hotel-london-1889/) | Stay (Boutique hotel) · Old Batumi · ₾₾ · From Tbilisi: 4 h 15 min: For couples who love old facades: a restored historic mansion a few steps from the boulevard.
+- **Boutique Hotel O. Galogre** (https://geotreo.app/en/place/o-galogre-batumi/) | Stay (Boutique hotel) · Old Batumi · ₾₾ · From Tbilisi: 4 h 15 min: For couples or families in the very heart of the Old Town: windows onto St. Nicholas Church and a summer rooftop terrace.
+- **Hotel Old Town** (https://geotreo.app/en/place/hotel-old-town-batumi/) | Stay (Small hotel) · Old Batumi · ₾₾ · From Tbilisi: 4 h 10 min: For families with a car or couples: free parking of its own in cramped Old Batumi and a rooftop terrace.
+- **Tapis Rouge Design Boutique Hotel** (https://geotreo.app/en/place/tapis-rouge-batumi/) | Stay (Boutique hotel) · Old Boulevard · ₾₾ · From Tbilisi: 4 h 15 min: For couples who want bold design right at the entrance to the Old Boulevard: thirteen rooms, three minutes to Europe Square.
+- **Boulevard Hotel Batumi** (https://geotreo.app/en/place/boulevard-hotel-batumi/) | Stay (Small hotel) · Old Boulevard · ₾₾ · From Tbilisi: 4 h 15 min: For couples or families tired of towers: a low-rise, calm hotel right by the greenery of the Old Boulevard.
+- **Hotel Intourist Palace** (https://geotreo.app/en/place/intourist-palace-batumi/) | Stay (Hotel) · Old Boulevard · ₾₾ · From Tbilisi: 4 h 15 min: For couples or families who want old-school resort grandeur: a historic 1939 building a few steps from the sea.
+- **The Admiral Hotel** (https://geotreo.app/en/place/admiral-hotel-batumi/) | Stay (Boutique hotel) · Port · ₾₾ · From Tbilisi: 4 h 10 min: For couples who want the port outside the window: nautical style, ships at anchor and Old Batumi five minutes away.
+- **JRW Welmond Hotel** (https://geotreo.app/en/place/jrw-welmond-batumi/) | Stay (Hotel) · Port · ₾₾ · From Tbilisi: 4 h 10 min: For families or the rainy season: a spa with an indoor pool and sauna on Shavsheti St, not far from the port.
+- **Hotel Sputnik Batumi** (https://geotreo.app/en/place/hotel-sputnik-batumi/) | Stay (Hotel) · Hill above the port · ₾₾ · From Tbilisi: 4 h 15 min: For couples and anyone after a panorama of sea and city: a green garden with a pool on a hill, away from the street noise.
+- **Hotel Chao** (https://geotreo.app/en/place/hotel-chao-batumi/) | Stay (Small hotel) · 6 May Park · ₾₾ · From Tbilisi: 4 h 15 min: For families or couples in a lively city neighborhood: a cozy hotel with a terrace five minutes from the dolphinarium.
+- **Best Western Premier Batumi** (https://geotreo.app/en/place/best-western-premier-batumi/) | Stay (Hotel) · Central Batumi · ₾₾ · From Tbilisi: 4 h 15 min: For a workation or a business trip: predictable chain standards, an indoor pool and a spa with a sauna.
+- **ibis Styles Batumi** (https://geotreo.app/en/place/ibis-styles-batumi/) | Stay (Hotel) · New Boulevard · ₾₾ · From Tbilisi: 4 h 20 min: For families with kids or a workation: a bright chain hotel with a free kids' club, a summer pool and free parking.
+- **La Quinta by Wyndham Batumi** (https://geotreo.app/en/place/la-quinta-batumi/) | Stay (Hotel) · New Boulevard · ₾₾ · From Tbilisi: 4 h 25 min: For a workation or a calm trip for two: a new chain hotel with a Finnish sauna and a gym.
+- **Steps Batumi Hotel & Suites** (https://geotreo.app/en/place/steps-batumi/) | Stay (Aparthotel) · New Boulevard · ₾₾ · From Tbilisi: 4 h 20 min: For a workation or a long family stay: kitchens and washers in the suites, a summer pool, spa and sauna under one roof.
+- **White Sails Residential Hotel** (https://geotreo.app/en/place/white-sails-batumi/) | Stay (Aparthotel) · New Boulevard · ₾₾ · From Tbilisi: 4 h 20 min: For families with kids who want a gated yard: a 27-meter outdoor pool, a kids' pool, a playground and apartments with kitchens.
+- **Batumi View Luxury Apartments** (https://geotreo.app/en/place/batumi-view-apart/) | Stay (Aparthotel) · New Boulevard · ₾₾ · From Tbilisi: 4 h 25 min: For anyone who wants a sea view straight from bed, and for a workation: apartments on the New Boulevard.
+- **Hotel 19** (https://geotreo.app/en/place/hotel-19-batumi/) | Stay (Aparthotel) · Heroes Alley · ₾₾ · From Tbilisi: 4 h 15 min: For couples and anyone who wants a guaranteed sea view from the 19th floor without the private-studio lottery.
+- **New Wave Hotel** (https://geotreo.app/en/place/new-wave-batumi/) | Stay (Hotel) · Heroes Alley · ₾₾ · From Tbilisi: 4 h 15 min: For families or a workation in the new district: indoor and outdoor pools, a spa and quiet, far from the night bars.
+- **Hilton Batumi** (https://geotreo.app/en/place/hilton-batumi/) | Stay (Hotel) · 6 May Park · ₾₾₾ · From Tbilisi: 4 h 15 min: For families, or anyone after a sea view and sunset from the 20th floor: 6 May Park and the boulevard right below your window.
+- **Sheraton Batumi Hotel** (https://geotreo.app/en/place/sheraton-batumi/) | Stay (Hotel) · Old Boulevard · ₾₾₾ · From Tbilisi: 4 h 15 min: For families or couples after the classic resort in the center: indoor and summer outdoor pools, a spa with a hammam and the beach across the park.
+- **Radisson Blu Hotel Batumi** (https://geotreo.app/en/place/radisson-blu-batumi/) | Stay (Hotel) · Old Boulevard · ₾₾₾ · From Tbilisi: 4 h 10 min: For a sea panorama and a workation: a glass tower by the Old Boulevard, with the Umami at Clouds bar on the 19th floor.
+- **Le Meridien Batumi** (https://geotreo.app/en/place/le-meridien-batumi/) | Stay (Design hotel) · Old Boulevard · ₾₾₾ · From Tbilisi: 4 h 10 min: For couples and anyone after a sea view: you stay in the 200-meter Batumi Tower, with a Ferris wheel built into its facade.
+- **Rooms Hotel Batumi** (https://geotreo.app/en/place/rooms-batumi/) | Stay (Design hotel) · Port · ₾₾₾ · From Tbilisi: 4 h 10 min: For couples and a workation: the coast's top design hotel, with a rooftop pool.
+- **Hotel Indigo Batumi Old Town** (https://geotreo.app/en/place/hotel-indigo-batumi/) | Stay (Boutique hotel) · Old Batumi · ₾₾₾ · From Tbilisi: 4 h 15 min: For couples who love old architecture: you stay in the former National Bank, under the astronomical clock on Europe Square.
+- **Wyndham Batumi** (https://geotreo.app/en/place/wyndham-batumi/) | Stay (Hotel) · Old Batumi · ₾₾₾ · From Tbilisi: 4 h 15 min: For couples or groups after nightlife in the center: step out the door and you're on Europe Square.
+- **Courtyard by Marriott Batumi** (https://geotreo.app/en/place/courtyard-marriott-batumi/) | Stay (Hotel) · Heroes Alley · ₾₾₾ · From Tbilisi: 4 h 15 min: For a workation: the lower floors of the Alliance Palace tower with Marriott service, a spa and an indoor pool with a sea view.
+- **Ramada Plaza by Wyndham Batumi** (https://geotreo.app/en/place/ramada-plaza-batumi/) | Stay (Hotel) · Heroes Alley · ₾₾₾ · From Tbilisi: 4 h 15 min: For families or a comfortable workation: spacious rooms in a high-rise by Heroes Alley, an indoor pool and a spa.
+- **Colosseum Marina Hotel** (https://geotreo.app/en/place/colosseum-marina-batumi/) | Stay (Resort hotel) · New Boulevard · ₾₾₾ · From Tbilisi: 4 h 20 min: For families and anyone after a sea view: right on the seafront, with indoor, summer outdoor and kids' pools.
+- **The Grand Gloria Hotel** (https://geotreo.app/en/place/grand-gloria-batumi/) | Stay (Resort hotel) · New Boulevard · ₾₾₾ · From Tbilisi: 4 h 20 min: For families or couples who want a seafront view: panoramic windows, outdoor and indoor pools and a big spa.
+- **Euphoria Hotel Batumi** (https://geotreo.app/en/place/euphoria-batumi/) | Stay (Resort hotel) · New Boulevard · ₾₾₾ · From Tbilisi: 4 h 20 min: For families after the resort experience on the New Boulevard: spacious rooms, pools, a spa and Metro City nearby.
+- **Gonio Inn** (https://geotreo.app/en/place/gonio-inn/) | Stay (Hotel) · Gonio · From Tbilisi: 4 h 25 min: A seafront hotel in Gonio with its own beach, a garden and the sea right past the gate.
+  Seasonal hotel: closed in winter; check opening dates on gonioinn.ge.
+- **Mgzavrebi Gonio** (https://geotreo.app/en/place/mgzavrebi-gonio/) | Stay (Aparthotel) · Gonio · From Tbilisi: 4 h 25 min: A seaside aparthotel whose indoor pool saves the day when the summer one is closed.
+- **Era Palace Gonio** (https://geotreo.app/en/place/era-palace-gonio/) | Stay (Hotel) · Gonio · From Tbilisi: 4 h 25 min: A hotel right on the beach where Gonio meets Kvariati, with a summer pool.
+- **Litz Resort** (https://geotreo.app/en/place/litz-resort-kvariati/) | Stay (Resort hotel) · Kvariati · From Tbilisi: 4 h 35 min: Five stars at 370 meters above Kvariati: the sea, the mountains and the clouds right below your balcony.
+- **Sunset Kvariati** (https://geotreo.app/en/place/sunset-kvariati/) | Stay (Aparthotel) · Kvariati · From Tbilisi: 4 h 30 min: Apartments by Kvariati beach with sea-facing balconies and a kitchen for a long stay.
+- **Hotel Neptun** (https://geotreo.app/en/place/hotel-neptun-kvariati/) | Stay (Hotel) · Kvariati · From Tbilisi: 4 h 30 min: A seaside hotel in Kvariati where the kids' pool saves little feet from the pebbles in summer.
+- **Hotel Cameo** (https://geotreo.app/en/place/hotel-cameo-kvariati/) | Stay (Hotel) · Kvariati · From Tbilisi: 4 h 30 min: A hotel by Kvariati beach with an indoor pool and a sauna for any month.
+- **Otakhebi** (https://geotreo.app/en/place/otakhebi-sarpi/) | Stay (Boutique hotel) · Sarpi · From Tbilisi: 4 h 40 min: A boutique hotel in Sarpi with an unusual interior and a pool above the sea.
+- **Konstantin House** (https://geotreo.app/en/place/konstantin-house-sarpi/) | Stay (Guesthouse) · Sarpi · From Tbilisi: 4 h 40 min: A family guesthouse in Sarpi with a sea-view terrace and a grill in the garden.
+- **Mziuri Gardens** (https://geotreo.app/en/place/mziuri-gardens/) | Stay (Aparthotel) · Makhinjauri · From Tbilisi: 3 h 55 min: Apartments on a green Makhinjauri hillside, 15 minutes from central Batumi.
+- **River Boutique Hotel** (https://geotreo.app/en/place/river-boutique-makhinjauri/) | Stay (Boutique hotel) · Makhinjauri · From Tbilisi: 4 h: An intimate 13-room hotel in the greenery of Makhinjauri, with a pool and a spa.
+- **Green Garden Makhinjauri** (https://geotreo.app/en/place/green-garden-makhinjauri/) | Stay (Guesthouse) · Makhinjauri · From Tbilisi: 3 h 58 min: A family guesthouse in a garden, 150 meters from the sea in Makhinjauri.
+- **Green Cape Botanico** (https://geotreo.app/en/place/green-cape-botanico/) | Stay (Aparthotel) · Green Cape · From Tbilisi: 4 h 25 min: Apartments by the Botanical Garden with a rooftop pool and a view of the beach.
+- **Capo Verde Hotel** (https://geotreo.app/en/place/capo-verde-batumi/) | Stay (Boutique hotel) · Green Cape · From Tbilisi: 4 h 25 min: A hotel on the Green Cape hillside with an outdoor pool and the beach a few steps away.
+  The hotel is closed October 15 to March 1.
+- **Dreamland Oasis** (https://geotreo.app/en/place/dreamland-oasis-chakvi/) | Stay (Resort hotel) · Chakvi · From Tbilisi: 3 h 50 min: A huge resort on the Chakvi shore: its own beach, a water park and bowling.
+- **Palma Hotel Chakvi** (https://geotreo.app/en/place/palma-hotel-chakvi/) | Stay (Hotel) · Chakvi · From Tbilisi: 3 h 50 min: A small hotel twenty meters from the sea in Chakvi, with its own patch of beach.
+- **Castello Mare Hotel & Wellness Resort** (https://geotreo.app/en/place/castello-mare/) | Stay (Spa hotel) · Tsikhisdziri · From Tbilisi: 3 h 40 min: A spa hotel on the Tsikhisdziri cliff: seawater pools and the storm on the other side of the glass.
+- **Georgia Palace Hotel & Spa** (https://geotreo.app/en/place/georgia-palace-kobuleti/) | Stay (Spa hotel) · Kobuleti · From Tbilisi: 3 h 40 min: A five-star Kobuleti resort by the pines: spa, tennis and two pools.
+- **Chateau Kvirike** (https://geotreo.app/en/place/chateau-kvirike/) | Stay (Boutique hotel and winery) · Kobuleti · From Tbilisi: 3 h 45 min: An estate in the hills behind Kobuleti: its own winery, a vintage car collection and a pool.
+- **Hotel Nobilis Hall** (https://geotreo.app/en/place/nobilis-hall-kobuleti/) | Stay (Hotel) · Kobuleti · From Tbilisi: 3 h 35 min: Four stars in quiet north Kobuleti: a summer pool and two minutes to the beach.
+- **Chveni Ezo Boutique Hotel** (https://geotreo.app/en/place/chveni-ezo-kobuleti/) | Stay (Boutique hotel) · Kobuleti · From Tbilisi: 3 h 40 min: A family boutique hotel with a pool, a couple of minutes from Kobuleti beach.
+- **Chateau Iveri** (https://geotreo.app/en/place/chateau-iveri/) | Stay (Boutique hotel and winery) · Keda · From Tbilisi: 5 h 10 min: A winery in Varjanisi with just seven rooms, where dinner comes with their own wine.
+- **Chateau Maxuntseti** (https://geotreo.app/en/place/chateau-makhuntseti/) | Stay (Cottages) · Makhuntseti · From Tbilisi: 4 h 45 min: Two houses in Zeda Makhuntseti with a rooftop pool: you wake up before the tour groups.
+  The rooftop pool is summer only.
+- **GreenWood Cottages Merisi** (https://geotreo.app/en/place/greenwood-merisi/) | Stay (Eco cottages) · Merisi · From Tbilisi: 5 h 20 min: Four cottages in the Merisi gorge, each with its own hot tub.
+  Open year-round; in winter the switchbacks to Merisi can have snow and ice.
+- **Hill Inn** (https://geotreo.app/en/place/hill-inn-dandalo/) | Stay (Eco cottages) · Dandalo · From Tbilisi: 5 h 10 min: Six cabins above the Dandalo gorge with a spa and a summer pool.
+  Open year-round; in winter the drive up the hill can be slippery.
+- **Guest House Zebo** (https://geotreo.app/en/place/guesthouse-zebo-gobroneti/) | Stay (Guesthouse) · Gobroneti · From Tbilisi: 5 h 25 min: A family home in mountain Gobroneti that has been hosting guests since 2008.
+  Best April to October; in winter the road to Gobroneti is snowed over, so call ahead before coming.
+- **Machakhela Inn, Winery & Resort** (https://geotreo.app/en/place/machakhela-inn/) | Stay (Hotel and winery) · Machakhela · From Tbilisi: 4 h 35 min: A hotel with its own winery at the start of the Machakhela valley: a tasting room and a pool.
+  Open year-round; the pool from March 10 to October 31.
+- **Villa Machakhela** (https://geotreo.app/en/place/villa-machakhela/) | Stay (Villa) · Machakhela · From Tbilisi: 5 h: A villa in the Machakhela mountains 35 km from Batumi, with a hot tub and a view of the slopes.
+  Open year-round; in winter the mountain roads up to Chkhutuneti can be slippery.
+- **Glamping Machakhela** (https://geotreo.app/en/place/glamping-machakhela/) | Stay (Glamping) · Machakhela · From Tbilisi: 5 h: Tents in Chikuneti with air conditioning, a kitchen and their own bathroom, surrounded by the Machakhela forest.
+  In winter, check with the hosts whether they're open.
+- **Mtirala House** (https://geotreo.app/en/place/mtirala-house/) | Stay (Guesthouse) · Mtirala · From Tbilisi: 4 h 50 min: A family guesthouse in Khala village by Mtirala, so you can be first at the Tsablnari waterfall.
+  It rains in Mtirala all year; from November to March, check with the hosts whether the house is open and heated.
+- **Kintrishi tourist hut** (https://geotreo.app/en/place/kintrishi-tourist-shelter/) | Stay (Mountain hut) · Kintrishi · From Tbilisi: 5 h 20 min: The national park's wooden hut by the Tskhemvani bridge: a bunk for 15 ₾ and the forest right outside the door.
+  The hut is meant for the warm hiking season (May-October); in winter it's cold in the mountains and the roads drift over.
+- **Nika Hotel and Club** (https://geotreo.app/en/place/nika-hotel-shuakhevi/) | Stay (Country hotel) · Shuakhevi · From Tbilisi: 5 h 30 min: Four cabins with balconies in Chanchkhalo village and a summer pool with a mountain view.
+  The pool is summer only; in winter there may be snow on the way up to the village.
+- **Hotel Khulo Inn** (https://geotreo.app/en/place/hotel-khulo-inn/) | Stay (Small hotel) · Khulo · From Tbilisi: 6 h 15 min: Family rooms with mountain-view balconies in Khulo, rated "exceptional" by guests.
+  Open year-round; Khulo gets heavy snow in winter, so check the road.
+- **Glamping Tago** (https://geotreo.app/en/place/glamping-tago/) | Stay (Glamping) · Tago · From Tbilisi: 6 h 55 min: Tents on a hill above Tago, a yurt restaurant with a stove, and a sauna with a cold plunge.
+  The cable car has been closed since 2024; check the camp's season on glampingtago.ge.
+- **Ambassadori Goderdzi Hotel** (https://geotreo.app/en/place/ambassadori-goderdzi/) | Stay (Ski hotel) · Goderdzi · From Tbilisi: 7 h 15 min: Ski-in/ski-out by the Goderdzi gondola: indoor pool, sauna and hammam.
+  From the Batumi side the resort is reachable in winter too, but with winter tires; the pass to Akhaltsikhe is closed from about mid-December to late April.
+- **Ire Palace Goderdzi** (https://geotreo.app/en/place/ire-palace-goderdzi/) | Stay (Hotel) · Goderdzi · From Tbilisi: 7 h 15 min: A big 80-room hotel on the Goderdzi Pass with two restaurants.
+  From the Batumi side the resort is reachable in winter too, but with winter tires; the pass to Akhaltsikhe is closed from about mid-December to late April.
+- **Goderdzi Tkupebi cottages** (https://geotreo.app/en/place/goderdzi-tkupebi/) | Stay (Cottages) · Goderdzi · From Tbilisi: 7 h 15 min: Two-bedroom chalets from 2022 with a sauna, a couple of minutes from central Goderdzi.
+  From the Batumi side the resort is reachable in winter too, but with winter tires; the pass to Akhaltsikhe is closed from about mid-December to late April.

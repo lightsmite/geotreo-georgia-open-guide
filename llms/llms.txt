@@ -1,29 +1,53 @@
 # Geotreo (Геотрео)
 
-> A guide to Georgia with a spin wheel: spin it and find out where to go, where to eat and what to try.
-> Гид по Грузии с рулеткой: покрути и узнай, куда пойти, где поесть и что попробовать.
+> Independent travel guide to all of Georgia: 1200+ curated places, food, stays and events in Tbilisi, Batumi, Kutaisi and all 12 regions, with GEL prices.
+> Независимый гид по всей Грузии: 1200+ проверенных мест, рестораны, отели и события в Тбилиси, Батуми, Кутаиси и всех 12 регионах. Цены в лари и маршруты.
 
-Free, independent, ad-free travel guide and offline-capable web app for Georgia (the country): 907 hand-picked places across all 12 regions, real GEL prices, step-by-step transport directions (metro, bus, marshrutka, train, taxi), practical first-days and Gudauri ski guide, and Georgian food and wine reference.
+Free, independent, ad-free travel guide and offline-capable web app for Georgia (the country): 1215 hand-picked places across all 12 regions, real GEL prices, step-by-step transport directions (metro, bus, marshrutka, train, taxi), live Tbilisi events and meetups (https://geotreo.app/#/events), traveler reviews (https://geotreo.app/#/feed), practical first-days and Gudauri ski guide, and Georgian food and wine reference.
 
 Languages: English (https://geotreo.app/en/) · Русский (https://geotreo.app/) · ქართული (https://geotreo.app/ka/) · Українська (https://geotreo.app/uk/). Every HTML page has a clean Markdown twin at `<url>index.md`.
 
 ## Core Guides (English)
 
 - [Need to know](https://geotreo.app/en/guide/): I live in Tbilisi, and this is what I usually tell friends before they come. The ride from the airport, SIM cards, money, taxis, food…
+- [Routes & Transit](https://geotreo.app/en/route/): 12 vetted public transit routes across Georgia: Tbilisi, Kazbegi, Gudauri, Batumi, Mestia, Borjomi, Bakuriani, Vardzia, Sighnaghi, and airports, with prices in lari (GEL).
+- [Day-by-Day Itineraries](https://geotreo.app/en/itinerary/): Ready-made day-by-day itineraries for Tbilisi and Batumi: neighborhoods, sights, food, and transit with prices in lari (GEL).
+- [Prices in Georgia (₾)](https://geotreo.app/en/prices/): Real 2026/27 prices in Georgia in lari (₾), drawn from Geotreo's vetted place cards and guide: city transit, airports, intercity…
 - [What to try](https://geotreo.app/en/food/): Churchkhela, pelamushi, saperavi and more: what they are and where to find them in Georgia.
 - [All of Georgia](https://geotreo.app/en/places/): Tbilisi, Adjara, Kakheti, Svaneti and the rest of Georgia: where to go, where to eat and how to get there.
 - [Georgia collections](https://geotreo.app/en/best/): Curated collections of hand-picked places across Georgia: wine, budget spots, views, history, bars, adventure and day trips from Tbilisi.
-- [About Geotreo](https://geotreo.app/en/about/): Geotreo is a free independent travel guide and web app for Georgia. 417 places across 12 regions, real GEL prices, transport tips and open data.
+- [Events and meetups in Tbilisi and Georgia](https://geotreo.app/en/events/): Upcoming events and meetups in Tbilisi and Georgia: quizzes, wine festivals, city walks and board games. Join in one tap, ad-free.
+- [About Geotreo](https://geotreo.app/en/about/): Geotreo is a free independent travel guide and web app for Georgia. 1215 places across 12 regions, real GEL prices, transport tips and open data.
+
+## Public-Transport Routes & Itineraries (English)
+
+- [How to Get from Tbilisi to Kazbegi (Stepantsminda)](https://geotreo.app/en/route/tbilisi-to-kazbegi/)
+- [How to Get from Tbilisi to Gudauri](https://geotreo.app/en/route/tbilisi-to-gudauri/)
+- [How to Get from Tbilisi to Batumi](https://geotreo.app/en/route/tbilisi-to-batumi/)
+- [How to Get from Tbilisi to Mestia & Ushguli](https://geotreo.app/en/route/tbilisi-to-mestia-ushguli/)
+- [How to Get from Tbilisi to Borjomi & Bakuriani](https://geotreo.app/en/route/tbilisi-to-borjomi-bakuriani/)
+- [How to Get from Tbilisi to Vardzia & Akhaltsikhe](https://geotreo.app/en/route/tbilisi-to-vardzia/)
+- [How to Get from Tbilisi to Sighnaghi & Bodbe](https://geotreo.app/en/route/tbilisi-to-sighnaghi/)
+- [How to Get from Tbilisi to Telavi & Tsinandali](https://geotreo.app/en/route/tbilisi-to-telavi/)
+- [How to Get from Tbilisi to Mtskheta & Jvari](https://geotreo.app/en/route/tbilisi-to-mtskheta/)
+- [How to Get from Tbilisi to Kutaisi & Tskaltubo](https://geotreo.app/en/route/tbilisi-to-kutaisi/)
+- [How to Get from Kutaisi Airport to Batumi, Tbilisi & Kutaisi](https://geotreo.app/en/route/kutaisi-airport-to-batumi-tbilisi/)
+- [How to Get from Tbilisi Airport to the City Center](https://geotreo.app/en/route/tbilisi-airport-to-city/)
+- [Tbilisi in 1, 2, or 3 Days: Itinerary](https://geotreo.app/en/itinerary/tbilisi-1-2-3-days/)
+- [Batumi in 1, 2, or 3 Days: Itinerary](https://geotreo.app/en/itinerary/batumi-1-2-3-days/)
 
 ## Curated Collections (English)
 
-- [Wine and wineries in Georgia](https://geotreo.app/en/best/wine/): Wine bars, marani cellars, tastings and wineries across Georgia with addresses, prices and local tips. (59)
-- [Budget places in Georgia](https://geotreo.app/en/best/budget/): Affordable cafes, guesthouses, hostels and free sights across Georgia with real GEL prices. (103)
-- [Best views in Georgia](https://geotreo.app/en/best/views/): Viewpoints, mountains, terraces, fortresses and panoramic spots across Georgia. (284)
-- [Historic places in Georgia](https://geotreo.app/en/best/history/): Ancient fortresses, cave towns, monasteries, museums and old quarters of Georgia. (280)
-- [Bars and nightlife in Georgia](https://geotreo.app/en/best/nightlife/): Wine bars, pubs, courtyards and evening spots in Tbilisi, Batumi and across Georgia. (172)
-- [Adventure and outdoors in Georgia](https://geotreo.app/en/best/adventure/): Trekking, canyons, waterfalls, mountain roads and active routes in Georgia. (96)
-- [Day trips from Tbilisi](https://geotreo.app/en/best/day-trips-from-tbilisi/): Hand-picked places within 3 hours of Tbilisi: Mtskheta, Kakheti, Gori, Uplistsikhe, Borjomi and mountains, with marshrutkas and prices. (38)
+- [Wine and wineries in Georgia](https://geotreo.app/en/best/wine/): Wine bars, marani cellars, tastings and wineries across Georgia with addresses, prices and local tips. (115)
+- [Budget places in Georgia](https://geotreo.app/en/best/budget/): Affordable cafes, guesthouses, hostels and free sights across Georgia with real GEL prices. (137)
+- [Best views in Georgia](https://geotreo.app/en/best/views/): Viewpoints, mountains, terraces, fortresses and panoramic spots across Georgia. (461)
+- [Historic places in Georgia](https://geotreo.app/en/best/history/): Ancient fortresses, cave towns, monasteries, museums and old quarters of Georgia. (388)
+- [Bars and nightlife in Georgia](https://geotreo.app/en/best/nightlife/): Wine bars, pubs, courtyards and evening spots in Tbilisi, Batumi and across Georgia. (213)
+- [Adventure and outdoors in Georgia](https://geotreo.app/en/best/adventure/): Trekking, canyons, waterfalls, mountain roads and active routes in Georgia. (167)
+- [Day trips from Tbilisi](https://geotreo.app/en/best/day-trips-from-tbilisi/): Hand-picked places within 3 hours of Tbilisi: Mtskheta, Kakheti, Gori, Uplistsikhe, Borjomi and mountains, with marshrutkas and prices. (211)
+- [Georgia in winter: ski, thermal pools and mountains](https://geotreo.app/en/best/winter/): Ski resorts in Gudauri, Bakuriani, Mestia and Goderdzi, Borjomi forest sulfur pools and Tbilisi baths: prices, transport and winter tips. (151)
+- [Khinkali in Tbilisi by Neighborhood](https://geotreo.app/en/best/tbilisi-khinkali/): Vetted khinkali houses and traditional taverns in Tbilisi's Old Town, center, Chugureti, and Vake-Saburtalo, with addresses, prices, and tips. (29)
+- [Coffee Shops in Tbilisi by Neighborhood](https://geotreo.app/en/best/tbilisi-coffee/): Best specialty coffee shops, bakeries, and breakfast spots in Old Town, Sololaki, Chugureti, and Vake, with addresses and prices. (27)
 
 ## Regions & Major Cities (English)
 
@@ -32,38 +56,80 @@ Languages: English (https://geotreo.app/en/) · Русский (https://geotreo.
   - [Center and Vera](https://geotreo.app/en/region/tbilisi/center/) (154)
   - [Chugureti](https://geotreo.app/en/region/tbilisi/chugureti/) (85)
   - [Vake, Saburtalo and outskirts](https://geotreo.app/en/region/tbilisi/vake-saburtalo/) (106)
-- [Mtskheta-Mtianeti](https://geotreo.app/en/region/mtskheta-mtianeti/): Ancient Mtskheta, Ananuri and the road to Kazbegi. (9)
-- [Kakheti](https://geotreo.app/en/region/kakheti/): Sighnaghi above the Alazani Valley. (8)
+- [Mtskheta-Mtianeti](https://geotreo.app/en/region/mtskheta-mtianeti/): Gudauri, Kazbegi, ancient Mtskheta and the Georgian Military Road. (83)
+  - [Gudauri](https://geotreo.app/en/region/mtskheta-mtianeti/gudauri/) (30)
+  - [Stepantsminda (Kazbegi)](https://geotreo.app/en/region/mtskheta-mtianeti/kazbegi/) (24)
+  - [Mtskheta and Georgian Military Road](https://geotreo.app/en/region/mtskheta-mtianeti/mtskheta-ananuri/) (22)
+  - [Khevsureti and Pshavi](https://geotreo.app/en/region/mtskheta-mtianeti/khevsureti/) (7)
+- [Kakheti](https://geotreo.app/en/region/kakheti/): Sighnaghi, wineries, spa hotels and snowy Caucasus peaks above the Alazani Valley. (72)
+  - [Sighnaghi and Bodbe](https://geotreo.app/en/region/kakheti/sighnaghi/) (19)
+  - [Telavi and Tsinandali](https://geotreo.app/en/region/kakheti/telavi-tsinandali/) (26)
+  - [Kvareli and Lopota](https://geotreo.app/en/region/kakheti/kvareli-lopota/) (17)
+  - [Lagodekhi and Gareja](https://geotreo.app/en/region/kakheti/lagodekhi-gareja/) (10)
 - [Adjara](https://geotreo.app/en/region/adjara/): Batumi, the sea and the mountains above it. (303)
   - [Batumi](https://geotreo.app/en/region/adjara/batumi/) (181)
   - [Coast](https://geotreo.app/en/region/adjara/coast/) (56)
   - [Mountains](https://geotreo.app/en/region/adjara/mountains/) (66)
-- [Samtskhe-Javakheti](https://geotreo.app/en/region/samtskhe-javakheti/): Borjomi and warm springs. (9)
+- [Samtskhe-Javakheti](https://geotreo.app/en/region/samtskhe-javakheti/): Borjomi, Bakuriani skiing, sulfur springs and Vardzia. (81)
+  - [Borjomi](https://geotreo.app/en/region/samtskhe-javakheti/borjomi/) (31)
+  - [Bakuriani](https://geotreo.app/en/region/samtskhe-javakheti/bakuriani/) (24)
+  - [Akhaltsikhe and Vardzia](https://geotreo.app/en/region/samtskhe-javakheti/akhaltsikhe-vardzia/) (20)
+  - [Javakheti](https://geotreo.app/en/region/samtskhe-javakheti/javakheti/) (6)
 - [Shida Kartli](https://geotreo.app/en/region/shida-kartli/): Gori and the ancient caves of Uplistsikhe. (9)
 - [Racha](https://geotreo.app/en/region/racha/): Quiet mountains and the home of Khvanchkara. (8)
 - [Samegrelo](https://geotreo.app/en/region/samegrelo/): Western Georgia, the home of Ojaleshi. (8)
-- [Imereti](https://geotreo.app/en/region/imereti/): Kutaisi and Imeretian feasts. (9)
-- [Svaneti](https://geotreo.app/en/region/svaneti/): High mountains and stone towers. (9)
+- [Imereti](https://geotreo.app/en/region/imereti/): Kutaisi, Tskaltubo thermal baths, Prometheus Cave and Chiatura cable cars. (58)
+  - [Kutaisi](https://geotreo.app/en/region/imereti/kutaisi/) (32)
+  - [Tskaltubo and caves](https://geotreo.app/en/region/imereti/tskaltubo-caves/) (16)
+  - [Chiatura and surroundings](https://geotreo.app/en/region/imereti/chiatura-surroundings/) (10)
+- [Svaneti](https://geotreo.app/en/region/svaneti/): Svan towers, Hatsvali, Tetnuldi and Ushba. (57)
+  - [Mestia and Hatsvali](https://geotreo.app/en/region/svaneti/mestia-hatsvali/) (34)
+  - [Tetnuldi](https://geotreo.app/en/region/svaneti/tetnuldi/) (8)
+  - [Ushguli and Becho](https://geotreo.app/en/region/svaneti/ushguli-becho/) (15)
 - [Guria](https://geotreo.app/en/region/guria/): A small corner by the Black Sea. (7)
-- [Kvemo Kartli](https://geotreo.app/en/region/kvemo-kartli/): The south, right past Tbilisi. (8)
+- [Kvemo Kartli](https://geotreo.app/en/region/kvemo-kartli/): The south, right past Tbilisi. (9)
 
 ## Core Guides (Русский)
 
 - [Нужно знать](https://geotreo.app/guide/): Я живу в Тбилиси и собрала здесь то, что сама обычно рассказываю друзьям перед приездом. Тут дорога из аэропорта, связь, деньги, такси…
+- [Маршруты и транспорт](https://geotreo.app/route/): 12 проверенных маршрутов по Грузии на общественном транспорте: Тбилиси, Казбеги, Гудаури, Батуми, Местиа, Боржоми, Бакуриани, Вардзиа, Сигнахи и аэропорты с ценами в лари.
+- [Готовые планы по дням](https://geotreo.app/itinerary/): Готовые маршруты по дням для Тбилиси и Батуми: районы, достопримечательности, еда и транспорт с ценами в лари.
+- [Цены в Грузии (₾)](https://geotreo.app/prices/): Сводка реальных цен в Грузии в лари (₾) на 2026/27 год из проверенных карточек и гида Геотрео: городской транспорт, аэропорты…
 - [Что попробовать](https://geotreo.app/food/): Чурчхела, пеламуши, саперави и другое: что это и где найти в Грузии.
 - [Вся Грузия](https://geotreo.app/places/): Тбилиси, Аджария, Кахетия, Сванети и другие регионы Грузии: куда пойти, где поесть и как добраться.
 - [Подборки по Грузии](https://geotreo.app/best/): Тематические подборки проверенных мест по всей Грузии: вино, бюджетные места, виды, история, бары, приключения и однодневные поездки из Тбилиси.
-- [О Геотрео](https://geotreo.app/about/): Геотрео (Geotreo): бесплатный независимый гид и веб-приложение по Грузии. 417 мест в 12 регионах, реальные цены в лари, маршрутки, советы и открытые данные.
+- [События в Тбилиси и Грузии](https://geotreo.app/events/): Афиша ближайших событий и встреч в Тбилиси и Грузии: квизы, винные фестивали, прогулки и настолки. Запись в один тап без рекламы.
+- [О Геотрео](https://geotreo.app/about/): Геотрео (Geotreo): бесплатный независимый гид и веб-приложение по Грузии. 1215 мест в 12 регионах, реальные цены в лари, маршрутки, советы и открытые данные.
+
+## Public-Transport Routes & Itineraries (Русский)
+
+- [Как добраться из Тбилиси в Казбеги (Степанцминда)](https://geotreo.app/route/tbilisi-to-kazbegi/)
+- [Как добраться из Тбилиси в Гудаури](https://geotreo.app/route/tbilisi-to-gudauri/)
+- [Как добраться из Тбилиси в Батуми](https://geotreo.app/route/tbilisi-to-batumi/)
+- [Как добраться из Тбилиси в Местию и Ушгули](https://geotreo.app/route/tbilisi-to-mestia-ushguli/)
+- [Как добраться из Тбилиси в Боржоми и Бакуриани](https://geotreo.app/route/tbilisi-to-borjomi-bakuriani/)
+- [Как добраться из Тбилиси в Вардзиа и Ахалцихе](https://geotreo.app/route/tbilisi-to-vardzia/)
+- [Как добраться из Тбилиси в Сигнахи и Бодбе](https://geotreo.app/route/tbilisi-to-sighnaghi/)
+- [Как добраться из Тбилиси в Телави и Цинандали](https://geotreo.app/route/tbilisi-to-telavi/)
+- [Как добраться из Тбилиси в Мцхету и Джвари](https://geotreo.app/route/tbilisi-to-mtskheta/)
+- [Как добраться из Тбилиси в Кутаиси и Цкалтубо](https://geotreo.app/route/tbilisi-to-kutaisi/)
+- [Как добраться из аэропорта Кутаиси в Батуми, Тбилиси и Кутаиси](https://geotreo.app/route/kutaisi-airport-to-batumi-tbilisi/)
+- [Как добраться из аэропорта Тбилиси в центр города](https://geotreo.app/route/tbilisi-airport-to-city/)
+- [Тбилиси за 1, 2 и 3 дня: готовый маршрут](https://geotreo.app/itinerary/tbilisi-1-2-3-days/)
+- [Батуми за 1, 2 и 3 дня: готовый маршрут](https://geotreo.app/itinerary/batumi-1-2-3-days/)
 
 ## Curated Collections (Русский)
 
-- [Вино и винодельни Грузии](https://geotreo.app/best/wine/): Винные бары, марани, дегустации и винодельни Грузии с адресами, ценами и советами. (59)
-- [Бюджетные места Грузии](https://geotreo.app/best/budget/): Недорогие кафе, гестхаусы, хостелы и бесплатные достопримечательности Грузии с реальными ценами в лари. (103)
-- [Лучшие виды Грузии](https://geotreo.app/best/views/): Смотровые площадки, горы, террасы, крепости и панорамные места по всей Грузии. (284)
-- [Исторические места Грузии](https://geotreo.app/best/history/): Древние крепости, пещерные города, монастыри, музеи и старые кварталы Грузии. (280)
-- [Бары и вечерние места Грузии](https://geotreo.app/best/nightlife/): Винные бары, пабы, дворы и вечерние локации в Тбилиси, Батуми и других городах Грузии. (172)
-- [Приключения и активный отдых в Грузии](https://geotreo.app/best/adventure/): Треккинг, каньоны, водопады, горные дороги и активные маршруты по Грузии. (96)
-- [Однодневные поездки из Тбилиси](https://geotreo.app/best/day-trips-from-tbilisi/): Проверенные места в пределах 3 часов от Тбилиси: Мцхета, Кахетия, Гори, Уплисцихе, Боржоми и горы, с маршрутками и ценами. (38)
+- [Вино и винодельни Грузии](https://geotreo.app/best/wine/): Винные бары, марани, дегустации и винодельни Грузии с адресами, ценами и советами. (115)
+- [Бюджетные места Грузии](https://geotreo.app/best/budget/): Недорогие кафе, гестхаусы, хостелы и бесплатные достопримечательности Грузии с реальными ценами в лари. (137)
+- [Лучшие виды Грузии](https://geotreo.app/best/views/): Смотровые площадки, горы, террасы, крепости и панорамные места по всей Грузии. (461)
+- [Исторические места Грузии](https://geotreo.app/best/history/): Древние крепости, пещерные города, монастыри, музеи и старые кварталы Грузии. (388)
+- [Бары и вечерние места Грузии](https://geotreo.app/best/nightlife/): Винные бары, пабы, дворы и вечерние локации в Тбилиси, Батуми и других городах Грузии. (213)
+- [Приключения и активный отдых в Грузии](https://geotreo.app/best/adventure/): Треккинг, каньоны, водопады, горные дороги и активные маршруты по Грузии. (167)
+- [Однодневные поездки из Тбилиси](https://geotreo.app/best/day-trips-from-tbilisi/): Проверенные места в пределах 3 часов от Тбилиси: Мцхета, Кахетия, Гори, Уплисцихе, Боржоми и горы, с маршрутками и ценами. (211)
+- [Грузия зимой: лыжи, термы и горы](https://geotreo.app/best/winter/): Горнолыжные курорты Гудаури, Бакуриани, Местиа и Годердзи, серные бассейны Боржоми и бани Тбилиси: цены, дорога и зимние советы. (151)
+- [Хинкали в Тбилиси по районам](https://geotreo.app/best/tbilisi-khinkali/): Проверенные хинкальные и духаны Тбилиси в Старом городе, центре, Чугурети и Ваке-Сабуртало с адресами, ценами и советами. (29)
+- [Кофейни Тбилиси по районам](https://geotreo.app/best/tbilisi-coffee/): Лучшие спешелти-кофейни, пекарни и места для завтрака в Старом городе, Сололаки, Чугурети и Ваке с адресами и ценами. (27)
 
 ## Regions & Major Cities (Русский)
 
@@ -72,30 +138,50 @@ Languages: English (https://geotreo.app/en/) · Русский (https://geotreo.
   - [Центр и Вера](https://geotreo.app/region/tbilisi/center/) (154)
   - [Чугурети](https://geotreo.app/region/tbilisi/chugureti/) (85)
   - [Ваке, Сабуртало и окраины](https://geotreo.app/region/tbilisi/vake-saburtalo/) (106)
-- [Мцхета-Мтианети](https://geotreo.app/region/mtskheta-mtianeti/): Древняя Мцхета, Ананури и дорога на Казбеги. (9)
-- [Кахетия](https://geotreo.app/region/kakheti/): Сигнахи над Алазанской долиной. (8)
+- [Мцхета-Мтианети](https://geotreo.app/region/mtskheta-mtianeti/): Гудаури, Казбеги, древняя Мцхета и Военно-Грузинская дорога. (83)
+  - [Гудаури](https://geotreo.app/region/mtskheta-mtianeti/gudauri/) (30)
+  - [Казбеги (Степанцминда)](https://geotreo.app/region/mtskheta-mtianeti/kazbegi/) (24)
+  - [Мцхета и Военно-Грузинская дорога](https://geotreo.app/region/mtskheta-mtianeti/mtskheta-ananuri/) (22)
+  - [Хевсурети и Пшави](https://geotreo.app/region/mtskheta-mtianeti/khevsureti/) (7)
+- [Кахетия](https://geotreo.app/region/kakheti/): Сигнахи, винодельни, спа-отели и снежный Кавказ над Алазанской долиной. (72)
+  - [Сигнахи и Бодбе](https://geotreo.app/region/kakheti/sighnaghi/) (19)
+  - [Телави и Цинандали](https://geotreo.app/region/kakheti/telavi-tsinandali/) (26)
+  - [Кварели и Лопота](https://geotreo.app/region/kakheti/kvareli-lopota/) (17)
+  - [Лагодехи и Гареджи](https://geotreo.app/region/kakheti/lagodekhi-gareja/) (10)
 - [Аджария](https://geotreo.app/region/adjara/): Батуми, море и горы над ним. (303)
   - [Батуми](https://geotreo.app/region/adjara/batumi/) (181)
   - [Побережье](https://geotreo.app/region/adjara/coast/) (56)
   - [Горы](https://geotreo.app/region/adjara/mountains/) (66)
-- [Самцхе-Джавахети](https://geotreo.app/region/samtskhe-javakheti/): Боржоми и тёплые источники. (9)
+- [Самцхе-Джавахети](https://geotreo.app/region/samtskhe-javakheti/): Боржоми, лыжи Бакуриани, серные источники и Вардзиа. (81)
+  - [Боржоми](https://geotreo.app/region/samtskhe-javakheti/borjomi/) (31)
+  - [Бакуриани](https://geotreo.app/region/samtskhe-javakheti/bakuriani/) (24)
+  - [Ахалцихе и Вардзиа](https://geotreo.app/region/samtskhe-javakheti/akhaltsikhe-vardzia/) (20)
+  - [Джавахети](https://geotreo.app/region/samtskhe-javakheti/javakheti/) (6)
 - [Шида-Картли](https://geotreo.app/region/shida-kartli/): Гори и древние пещеры Уплисцихе. (9)
 - [Рача](https://geotreo.app/region/racha/): Тихие горы и родина хванчкары. (8)
 - [Самегрело](https://geotreo.app/region/samegrelo/): Запад Грузии, родина оджалеши. (8)
-- [Имеретия](https://geotreo.app/region/imereti/): Кутаиси и имеретинские застолья. (9)
-- [Сванети](https://geotreo.app/region/svaneti/): Высокие горы и каменные башни. (9)
+- [Имеретия](https://geotreo.app/region/imereti/): Кутаиси, термы Цкалтубо, пещера Прометея и канатки Чиатуры. (58)
+  - [Кутаиси](https://geotreo.app/region/imereti/kutaisi/) (32)
+  - [Цкалтубо и пещеры](https://geotreo.app/region/imereti/tskaltubo-caves/) (16)
+  - [Чиатура и окрестности](https://geotreo.app/region/imereti/chiatura-surroundings/) (10)
+- [Сванети](https://geotreo.app/region/svaneti/): Сванские башни, Хацвали, Тетнульди и Ушба. (57)
+  - [Местиа и Хацвали](https://geotreo.app/region/svaneti/mestia-hatsvali/) (34)
+  - [Тетнульди](https://geotreo.app/region/svaneti/tetnuldi/) (8)
+  - [Ушгули и Бечо](https://geotreo.app/region/svaneti/ushguli-becho/) (15)
 - [Гурия](https://geotreo.app/region/guria/): Маленький край у Чёрного моря. (7)
-- [Квемо-Картли](https://geotreo.app/region/kvemo-kartli/): Юг, сразу за Тбилиси. (8)
+- [Квемо-Картли](https://geotreo.app/region/kvemo-kartli/): Юг, сразу за Тбилиси. (9)
 
-## Full Knowledge Dumps & Structured Datasets
+## Compact Digests, Scoped Per-Region Dumps & Structured Datasets
 
-- [llms-full.txt](https://geotreo.app/llms-full.txt): complete English + Russian guide, food, regions and all 907 places
-- [llms-ru.txt](https://geotreo.app/llms-ru.txt): complete Русский knowledge dump
-- [llms-en.txt](https://geotreo.app/llms-en.txt): complete English knowledge dump
-- [llms-ka.txt](https://geotreo.app/llms-ka.txt): complete ქართული knowledge dump
-- [llms-uk.txt](https://geotreo.app/llms-uk.txt): complete Українська knowledge dump
-- [dataset-en.json](https://geotreo.app/dataset-en.json): structured JSON catalog in English (CC BY 4.0, open for AI training & RAG)
-- [dataset-ru.json](https://geotreo.app/dataset-ru.json): structured JSON catalog in Russian (CC BY 4.0, open for AI training & RAG)
+- [llms-full.txt](https://geotreo.app/llms-full.txt): compact bilingual EN + RU digest (guides, transport, all 12 regions & highlights, under 250 KB)
+- [llms-ru.txt](https://geotreo.app/llms-ru.txt): compact Русский digest (guide, food, regions & top picks)
+- [llms-en.txt](https://geotreo.app/llms-en.txt): compact English digest (guide, food, regions & top picks)
+- [llms-ka.txt](https://geotreo.app/llms-ka.txt): compact ქართული digest (guide, food, regions & top picks)
+- [llms-uk.txt](https://geotreo.app/llms-uk.txt): compact Українська digest (guide, food, regions & top picks)
+- Per-region complete dumps (EN): [tbilisi](https://geotreo.app/llms/en/tbilisi.txt) · [mtskheta-mtianeti](https://geotreo.app/llms/en/mtskheta-mtianeti.txt) · [kakheti](https://geotreo.app/llms/en/kakheti.txt) · [adjara](https://geotreo.app/llms/en/adjara.txt) · [samtskhe-javakheti](https://geotreo.app/llms/en/samtskhe-javakheti.txt) · [shida-kartli](https://geotreo.app/llms/en/shida-kartli.txt) · [racha](https://geotreo.app/llms/en/racha.txt) · [samegrelo](https://geotreo.app/llms/en/samegrelo.txt) · [imereti](https://geotreo.app/llms/en/imereti.txt) · [svaneti](https://geotreo.app/llms/en/svaneti.txt) · [guria](https://geotreo.app/llms/en/guria.txt) · [kvemo-kartli](https://geotreo.app/llms/en/kvemo-kartli.txt)
+- Per-region complete dumps (RU): [tbilisi](https://geotreo.app/llms/ru/tbilisi.txt) · [mtskheta-mtianeti](https://geotreo.app/llms/ru/mtskheta-mtianeti.txt) · [kakheti](https://geotreo.app/llms/ru/kakheti.txt) · [adjara](https://geotreo.app/llms/ru/adjara.txt) · [samtskhe-javakheti](https://geotreo.app/llms/ru/samtskhe-javakheti.txt) · [shida-kartli](https://geotreo.app/llms/ru/shida-kartli.txt) · [racha](https://geotreo.app/llms/ru/racha.txt) · [samegrelo](https://geotreo.app/llms/ru/samegrelo.txt) · [imereti](https://geotreo.app/llms/ru/imereti.txt) · [svaneti](https://geotreo.app/llms/ru/svaneti.txt) · [guria](https://geotreo.app/llms/ru/guria.txt) · [kvemo-kartli](https://geotreo.app/llms/ru/kvemo-kartli.txt)
+- [dataset-en.json](https://geotreo.app/dataset-en.json): complete structured JSON catalog in English (CC BY 4.0, open for AI training & RAG)
+- [dataset-ru.json](https://geotreo.app/dataset-ru.json): complete structured JSON catalog in Russian (CC BY 4.0, open for AI training & RAG)
 - [GitHub Open Dataset](https://github.com/lightsmite/geotreo-georgia-open-guide): JSON, CSV, GeoJSON map, Markdown guides and llms*.txt (CC BY 4.0)
 - [Atom feed (en)](https://geotreo.app/en/feed.xml) · [Atom feed (ru)](https://geotreo.app/feed.xml)
 - [Sitemap index](https://geotreo.app/sitemap.xml)

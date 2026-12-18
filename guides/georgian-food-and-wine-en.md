@@ -111,7 +111,7 @@ Soft, spicy red from Samegrelo.
 - **region:** [Samegrelo](https://geotreo.app/en/region/samegrelo/)
 
 - [Open in Geotreo](https://geotreo.app/en/#/guide/georgia)
-- [Spin the roulette](https://geotreo.app/en/)
+- [Pick a place](https://geotreo.app/en/)
 
 In the app: log your visit on the spot, take the quest, read reviews.
 
