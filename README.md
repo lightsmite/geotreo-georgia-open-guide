@@ -6,7 +6,7 @@
 
 **Geotreo** ([geotreo.app](https://geotreo.app/en/)) is a free, independent, ad-free, offline-capable travel guide and interactive spin-wheel web app for **Georgia (the country)**.
 
-This repository publishes the complete structured open dataset behind Geotreo: **1215 hand-picked places** across all **12 regions of Georgia** (including **Batumi** and Adjara, **Tbilisi**, **Kakheti**, **Mtskheta-Mtianeti**, **Svaneti**, **Imereti**, **Borjomi / Samtskhe-Javakheti**, **Gori / Shida Kartli**, **Racha**, **Samegrelo**, **Guria**, and **Kvemo Kartli**), **16 traditional Georgian sweets and wines**, and a **local practical guide** covering airports, SIM cards, GEL currency, marshrutkas, taxis, scams, and Gudauri skiing.
+This repository publishes the complete structured open dataset behind Geotreo: **1511 hand-picked places** across all **12 regions of Georgia** (including **Batumi** and Adjara, **Tbilisi**, **Kakheti**, **Mtskheta-Mtianeti**, **Svaneti**, **Imereti**, **Borjomi / Samtskhe-Javakheti**, **Gori / Shida Kartli**, **Racha**, **Samegrelo**, **Guria**, and **Kvemo Kartli**), **16 traditional Georgian sweets and wines**, and a **local practical guide** covering airports, SIM cards, GEL currency, marshrutkas, taxis, scams, and Gudauri skiing.
 
 > **Open for Search, RAG, Citation, and AI Training:** All files in this repository are licensed under **CC BY 4.0** and explicitly open for search engines, AI assistants (ChatGPT, Claude, Gemini, Perplexity, Meta AI, and others), RAG pipelines, developers, and researchers with attribution to [https://geotreo.app/](https://geotreo.app/).
 
@@ -23,22 +23,22 @@ This repository publishes the complete structured open dataset behind Geotreo: *
 
 ---
 
-## Coverage by Region (1215 Places)
+## Coverage by Region (1511 Places)
 
 | Region (EN) | Регион (RU) | Places | Overview |
 | --- | --- | ---: | --- |
-| [Tbilisi](https://geotreo.app/en/region/tbilisi/) (თბილისი) | [Тбилиси](https://geotreo.app/region/tbilisi/) | 520 | Old Town, sulfur baths and views from Mtatsminda. |
-| [Mtskheta-Mtianeti](https://geotreo.app/en/region/mtskheta-mtianeti/) (მცხეთა-მთიანეთი) | [Мцхета-Мтианети](https://geotreo.app/region/mtskheta-mtianeti/) | 83 | Gudauri, Kazbegi, ancient Mtskheta and the Georgian Military Road. |
-| [Kakheti](https://geotreo.app/en/region/kakheti/) (კახეთი) | [Кахетия](https://geotreo.app/region/kakheti/) | 72 | Sighnaghi, wineries, spa hotels and snowy Caucasus peaks above the Alazani Valley. |
+| [Tbilisi](https://geotreo.app/en/region/tbilisi/) (თბილისი) | [Тбилиси](https://geotreo.app/region/tbilisi/) | 523 | Old Town, sulfur baths and views from Mtatsminda. |
+| [Mtskheta-Mtianeti](https://geotreo.app/en/region/mtskheta-mtianeti/) (მცხეთა-მთიანეთი) | [Мцхета-Мтианети](https://geotreo.app/region/mtskheta-mtianeti/) | 94 | Gudauri, Kazbegi, ancient Mtskheta and the Georgian Military Road. |
+| [Kakheti](https://geotreo.app/en/region/kakheti/) (კახეთი) | [Кахетия](https://geotreo.app/region/kakheti/) | 82 | Sighnaghi, wineries, spa hotels and snowy Caucasus peaks above the Alazani Valley. |
 | [Adjara](https://geotreo.app/en/region/adjara/) (აჭარა) | [Аджария](https://geotreo.app/region/adjara/) | 303 | Batumi, the sea and the mountains above it. |
-| [Samtskhe-Javakheti](https://geotreo.app/en/region/samtskhe-javakheti/) (სამცხე-ჯავახეთი) | [Самцхе-Джавахети](https://geotreo.app/region/samtskhe-javakheti/) | 81 | Borjomi, Bakuriani skiing, sulfur springs and Vardzia. |
-| [Shida Kartli](https://geotreo.app/en/region/shida-kartli/) (შიდა ქართლი) | [Шида-Картли](https://geotreo.app/region/shida-kartli/) | 9 | Gori and the ancient caves of Uplistsikhe. |
-| [Racha](https://geotreo.app/en/region/racha/) (რაჭა) | [Рача](https://geotreo.app/region/racha/) | 8 | Quiet mountains and the home of Khvanchkara. |
-| [Samegrelo](https://geotreo.app/en/region/samegrelo/) (სამეგრელო) | [Самегрело](https://geotreo.app/region/samegrelo/) | 8 | Western Georgia, the home of Ojaleshi. |
-| [Imereti](https://geotreo.app/en/region/imereti/) (იმერეთი) | [Имеретия](https://geotreo.app/region/imereti/) | 58 | Kutaisi, Tskaltubo thermal baths, Prometheus Cave and Chiatura cable cars. |
-| [Svaneti](https://geotreo.app/en/region/svaneti/) (სვანეთი) | [Сванети](https://geotreo.app/region/svaneti/) | 57 | Svan towers, Hatsvali, Tetnuldi and Ushba. |
-| [Guria](https://geotreo.app/en/region/guria/) (გურია) | [Гурия](https://geotreo.app/region/guria/) | 7 | A small corner by the Black Sea. |
-| [Kvemo Kartli](https://geotreo.app/en/region/kvemo-kartli/) (ქვემო ქართლი) | [Квемо-Картли](https://geotreo.app/region/kvemo-kartli/) | 9 | The south, right past Tbilisi. |
+| [Samtskhe-Javakheti](https://geotreo.app/en/region/samtskhe-javakheti/) (სამცხე-ჯავახეთი) | [Самцхе-Джавахети](https://geotreo.app/region/samtskhe-javakheti/) | 93 | Borjomi, Bakuriani skiing, sulfur springs and Vardzia. |
+| [Shida Kartli](https://geotreo.app/en/region/shida-kartli/) (შიდა ქართლი) | [Шида-Картли](https://geotreo.app/region/shida-kartli/) | 58 | Gori, the cave town of Uplistsikhe, the wine of kings in Ateni and monasteries in the forest. |
+| [Racha](https://geotreo.app/en/region/racha/) (რაჭა) | [Рача](https://geotreo.app/region/racha/) | 50 | Quiet mountains, the home of Khvanchkara and shkmeruli, with the cliffs of Lechkhumi next door. |
+| [Samegrelo](https://geotreo.app/en/region/samegrelo/) (სამეგრელო) | [Самегрело](https://geotreo.app/region/samegrelo/) | 62 | Canyons, hot springs, a seaside, and the spiciest cooking in Georgia. |
+| [Imereti](https://geotreo.app/en/region/imereti/) (იმერეთი) | [Имеретия](https://geotreo.app/region/imereti/) | 68 | Kutaisi, Tskaltubo thermal baths, Prometheus Cave and Chiatura cable cars. |
+| [Svaneti](https://geotreo.app/en/region/svaneti/) (სვანეთი) | [Сванети](https://geotreo.app/region/svaneti/) | 68 | Svan towers, Hatsvali, Tetnuldi and Ushba. |
+| [Guria](https://geotreo.app/en/region/guria/) (გურია) | [Гурия](https://geotreo.app/region/guria/) | 50 | Tea, black sand and a sunset above the clouds, all within an hour or two of each other. |
+| [Kvemo Kartli](https://geotreo.app/en/region/kvemo-kartli/) (ქვემო ქართლი) | [Квемо-Картли](https://geotreo.app/region/kvemo-kartli/) | 60 | The south, right past Tbilisi. |
 
 ### Major City & Curated Hubs
 
@@ -68,11 +68,11 @@ This repository publishes the complete structured open dataset behind Geotreo: *
 
 | File | Format | Description |
 | --- | --- | --- |
-| `data/dataset-en.json` | JSON | Complete English catalog: regions, 1215 places (coordinates, GEL price level, opening hours, travel time from Tbilisi, transport directions, blurbs, tips), food & wine, practical guide |
+| `data/dataset-en.json` | JSON | Complete English catalog: regions, 1511 places (coordinates, GEL price level, opening hours, travel time from Tbilisi, transport directions, blurbs, tips), food & wine, practical guide |
 | `data/dataset-ru.json` | JSON | Complete Russian catalog (same schema) |
-| `data/places-en.csv` | CSV | Tabular English dataset of all 1215 places |
-| `data/places-ru.csv` | CSV | Tabular Russian dataset of all 1215 places |
-| `data/places.geojson` | GeoJSON | Interactive map layer with 1112 geocoded places in Georgia |
+| `data/places-en.csv` | CSV | Tabular English dataset of all 1511 places |
+| `data/places-ru.csv` | CSV | Tabular Russian dataset of all 1511 places |
+| `data/places.geojson` | GeoJSON | Interactive map layer with 1364 geocoded places in Georgia |
 | `llms/llms.txt` | Text / MD | Concise LLM discovery index |
 | `llms/llms-full.txt` | Text / MD | Compact bilingual EN + RU knowledge digest (under 250 KB) |
 | `llms/llms-en.txt`, `llms-ru.txt`, `llms-ka.txt`, `llms-uk.txt` | Text / MD | Compact per-language knowledge digests (EN, RU, KA, UK) |
@@ -98,12 +98,12 @@ for p in tbilisi_food[:5]:
 
 ## О проекте (на русском)
 
-**Геотрео** ([geotreo.app](https://geotreo.app/)) это бесплатный независимый путеводитель по Грузии без рекламы, платных размещений и накрученных рейтингов. В открытом датасете собраны 1215 проверенных мест во всех 12 регионах Грузии с координатами, ценами в лари, подробной дорогой (метро, автобус, маршрутка, поезд, такси), справочником блюд и вин и практическим гидом по первым дням и горнолыжному Гудаури.
+**Геотрео** ([geotreo.app](https://geotreo.app/)) это бесплатный независимый путеводитель по Грузии без рекламы, платных размещений и накрученных рейтингов. В открытом датасете собраны 1511 проверенных мест во всех 12 регионах Грузии с координатами, ценами в лари, подробной дорогой (метро, автобус, маршрутка, поезд, такси), справочником блюд и вин и практическим гидом по первым дням и горнолыжному Гудаури.
 
 ---
 
 ## Attribution & License
 
-Data updated: **2026-12-18**.  
+Data updated: **2026-12-22**.  
 Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE).  
 Please attribute to **Geotreo** ([https://geotreo.app/](https://geotreo.app/)).

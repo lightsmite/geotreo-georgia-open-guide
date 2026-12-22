@@ -102,7 +102,7 @@ Food is good almost everywhere in Georgia, but prices are higher on the main tou
 
 My favorite spot: [Cafe Dante](https://geotreo.app/en/place/cafe-dante/) in Sololaki, 15 Lermontovi St. You can walk there from Liberty Square metro. The cafe takes up the second floor of an apartment building, the inside is straight out of the 20th century, and you can sit on the balcony.
 
-Cafe Palermo serves home cooking, and it feels like visiting your grandma. The owner personally recommends what to order and welcomes guests very warmly. She has a strong, memorable personality.
+[Cafe Palermo](https://geotreo.app/en/place/cafe-palermo/) serves home cooking, and it feels like visiting your grandma. The owner personally recommends what to order and welcomes guests very warmly. She has a strong, memorable personality.
 
 At Qvevri Wine Restaurant the owner, Alexander, cooks in the open kitchen right in front of you and tells the story of his hotel, his restaurant and all of Georgia. Ukrainians get an especially warm welcome here. Dinner is about 50-60 lari per person, and there's no waiting. You won't want to leave, because you'll want to hear more of his stories. The restaurant has a hotel, and I recommend that too.
 
@@ -204,7 +204,7 @@ On Jan 1, Jan 2 and Jan 7 many small cafes, markets and family wineries close or
 
 Older buildings in Tbilisi, Borjomi and the regions lack central heating: before booking an apartment or guesthouse, verify it has gas radiators or a "karma" wall heater rather than just an AC unit.
 
-In December and January dusk hits around 17:30, so start mountain drives and intercity trips early. Carry cash in lari for small guesthouses, marshrutkas and village cafes, and pack rubber flip-flops, a big towel and a warm hat for Borjomi's sulfur pools. Also remember: mandatory entry travel insurance alone does not cover skiing, so add [ski coverage to your policy](https://100doc.ge/tourist/?ref=geotreo-p2).
+In December and January dusk hits around 17:30, so start mountain drives and intercity trips early. Carry cash in lari for small guesthouses, marshrutkas and village cafes, and pack rubber flip-flops, a big towel and a warm hat for Borjomi's sulfur pools. Also remember: mandatory entry travel insurance alone does not cover skiing, so add [ski coverage to your policy](https://tourist.100doc.ge/en?ref=geotreo).
 
 ## Ski resorts
 
@@ -259,7 +259,7 @@ Change money in Tbilisi: the rate in Gudauri is noticeably worse. Bring sunscree
 
 ### Other resorts
 
-Bakuriani is calm and family-friendly. It's great for beginners. Goderdzi is the closest to Batumi. Svaneti, near Mestia (the Hatsvali and Tetnuldi resorts), has the most beautiful views, but it takes longer to get there.
+Bakuriani is calm and family-friendly, great for beginners. Goderdzi is the closest to Batumi (120 km via Khulo, the snowiest resort for freeriding; if you don't have a car, the team at [@excursions\_batumi](https://www.instagram.com/excursions_batumi?knvt=Z3p6b3V4dnBibnNp) runs day trips and private 4x4s from Batumi). Svaneti, near Mestia (the Hatsvali and Tetnuldi resorts), has the best views, though it takes longer to get there.
 
 Prices change with the season, so check the map and the carriers' websites before you go.
 

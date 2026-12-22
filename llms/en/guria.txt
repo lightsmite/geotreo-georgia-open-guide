@@ -1,32 +1,129 @@
 # Guria (Geotreo - en)
 
 URL: https://geotreo.app/en/region/guria/
-A small corner by the Black Sea. (7 places)
+Tea, black sand and a sunset above the clouds, all within an hour or two of each other. (50 places)
 Full index: https://geotreo.app/llms.txt | Language digest: https://geotreo.app/llms-en.txt
 
+## Areas of the region
+- Ozurgeti and tea: https://geotreo.app/en/region/guria/ozurgeti-tea/ (21)
+- Chokhatauri and Bakhmaro: https://geotreo.app/en/region/guria/chokhatauri-bakhmaro/ (12)
+- The coast and Lanchkhuti: https://geotreo.app/en/region/guria/guria-coast/ (17)
+
 ## Transport
-- From Kutaisi: To Ozurgeti 2-2.5 hours, 12 ₾, departures from 10:30 to 15:30.
-- From Batumi: To Ozurgeti 2-3 hours, about 15 ₾. To Shekvetili on the Poti marshrutka, about an hour, 5 ₾.
-- From Tbilisi: Morning train to Ozurgeti, 6.5-7 hours, from 16 ₾.
-- Mountains: Bakhmaro and Gomismta are summer only: in winter snow closes the road.
-- Where to stay: In Ozurgeti or at a winery in Shemokmedi.
+- From Kutaisi: To Ozurgeti 2-2.5 hours, 12 ₾, departures every hour from 10:30 to 15:30.
+- From Batumi: To Ozurgeti 2-3 hours, about 15 ₾, every 60-90 minutes from around 10:00. To Shekvetili and Ureki on the Poti marshrutka, about an hour, 5 ₾.
+- From Tbilisi: A morning train to Ozurgeti, over 7 hours, from 16 ₾. Marshrutkas from Didube every hour, 6-7 hours, about 30 ₾.
+- Without a car: There are almost no marshrutkas between villages. A taxi around Ozurgeti is 5-10 ₾, and tea farms often help with the ride, so ask when you book.
+- Mountains: Bakhmaro and Gomismta are summer only, roughly mid-June to the end of September: snow closes the road in winter. One marshrutka a day goes from Ozurgeti to Bakhmaro, at 12:00, and back at 16:00. There's no gas station up there.
+- The sea: Ureki, Shekvetili and Grigoleti run from June to September. The rest of the year almost everything is shut, and the beach is all yours.
+- Where to stay: Ozurgeti for tea and villages, a winery in Shemokmedi for the quiet, Shekvetili for the sea. Sleep in the mountains at least once: the sunset ends after the last marshrutka does.
 
-## Places (4)
-- **Bakhmaro** (https://geotreo.app/en/place/bakhmaro/) | Places · Bakhmaro · From Tbilisi: 7 h 15 min: Wooden summer cottages on stilts at 2,000 meters, with the clouds lying below. By car only June to September: in winter snow closes the road.
+## Places (19)
+- **Bakhmaro** (https://geotreo.app/en/place/bakhmaro/) | Places · Bakhmaro · From Tbilisi: 7 h 15 min: Once a year some seventy riders come up here to race along a riverbed. By car only June to September: in winter snow closes the road.
   Marshrutka: Summer only: one marshrutka a day from Ozurgeti, about 2 hours. It doesn't run in winter. Kutaisi to Ozurgeti 2-2.5 hours, 12 lari. | Taxi (150-200 ₾): In summer about 2 hours of switchbacks from Ozurgeti, roughly 150-200 lari per car. People stay the night.
-- **Gomismta** (https://geotreo.app/en/place/gomismta/) | Places · Gomismta · From Tbilisi: 6 h 5 min: New asphalt leads up to a ridge where the sun sets into a sea of clouds. The road is open roughly mid-June to late September; the rest of the year it's buried in snow.
+- **Gomismta** (https://geotreo.app/en/place/gomismta/) | Places · Gomismta · From Tbilisi: 6 h 5 min: For half a century the Turkish border ran just behind these cottages. The road is open roughly mid-June to late September; the rest of the year it's buried in snow.
   Taxi (100-150 ₾): 45-60 minutes from Ozurgeti, the road is open roughly mid-June to late September. No public transport: roughly 100-150 lari there and back, or stay the night.
-- **Shekvetili Dendrological Park** (https://geotreo.app/en/place/shekvetili-dendrological/) | Places · Shekvetili · 10-19 (winter 11-17, closed: пн, чт) · From Tbilisi: 5 h: The tropics by the sea: bamboo, giant trees and pink flamingos. Free entry. Usually closed on Mondays and Thursdays; check before you go.
+- **Shekvetili Dendrological Park** (https://geotreo.app/en/place/shekvetili-dendrological/) | Places · Shekvetili · 10-19 (winter 11-17, closed: пн, чт) · From Tbilisi: 5 h: Some of these trees arrived by sea. Hundred-year-old giants were dug up and shipped here on a barge. Free entry. Usually closed on Mondays and Thursdays; check before you go.
   Marshrutka (5 ₾): The Poti marshrutka from Batumi, about an hour, around 5 lari, get off at the park. To get back, flag down a Batumi one on the highway until evening. | Taxi (from 100 ₾): GoTrip from Batumi, round trip from 100 lari.
-- **Shemokmedi Monastery** (https://geotreo.app/en/place/shemokmedi-monastery/) | Places · Ozurgeti · From Tbilisi: 5 h 30 min: Two old churches on a hilltop, with all of green Guria around them. Bring a headscarf. On the way back, swing by the tea plantations around Ozurgeti.
+- **Shemokmedi Monastery** (https://geotreo.app/en/place/shemokmedi-monastery/) | Places · Ozurgeti · From Tbilisi: 5 h 30 min: The second church here was built for a single icon, a refugee from a monastery the Ottomans had taken. Bring a headscarf. On the way back, swing by the tea plantations around Ozurgeti.
   Taxi (10 ₾): About 15 minutes from Ozurgeti, 8 km, around 10 lari. | Marshrutka (12 ₾): Kutaisi to Ozurgeti 2-2.5 hours, 12 lari, departures from 10:30 to 15:30; from Batumi 2-3 hours, about 15 lari.
+- **Ozurgeti Drama Theater** (https://geotreo.app/en/place/ozurgeti-theatre/) | Places · Ozurgeti · From Tbilisi: 5 h 25 min: A small town spent almost thirty years building this theatre, but the stage does revolve. It was recently restored, and they say the inside is even better. Ask at the door if there's a show tonight or if you can peek into the hall.
+  Walk: Right in the center of Ozurgeti, 5 minutes from the market.
+- **Ozurgeti Market** (https://geotreo.app/en/place/ozurgeti-bazaar/) | Places · Ozurgeti · From Tbilisi: 5 h 25 min: Sacks of hazelnuts, straw hats and tea-picking baskets: souvenirs people here actually use. Look for the hats and baskets in the little side-street shops, not in the main hall. By 18:00 everything is packed up.
+  Walk: 5 minutes from the drama theater.
+- **Ekadia Church** (https://geotreo.app/en/place/ekadia-church/) | Places · Ozurgeti · From Tbilisi: 5 h 25 min: A tiny church on a hill where all of Ozurgeti fits in the palm of your hand. The weather here flips in twenty minutes: if clouds roll in, just wait.
+  Walk: About 25 minutes southwest from the center, uphill at the end. | Taxi (5-10 ₾): 5-10 ₾ around town.
+- **Anaseuli: tea institute and plantations** (https://geotreo.app/en/place/anaseuli-tea-institute/) | Places · Anaseuli · From Tbilisi: 5 h 30 min: Scientists here bred tea that shrugs off frost. Now the institute stands empty and the bushes do as they please. You can see the mosaics and the fountain from outside, so don't climb in: the building is falling apart. The fields start right behind the institute, just follow the dirt road up.
+  Taxi (5-10 ₾): About 7 minutes from central Ozurgeti.
+- **The collective farm palace in Shroma** (https://geotreo.app/en/place/shroma-kolkhoz-palace/) | Places · Shroma · From Tbilisi: 4 h 55 min: This collective farm got so rich on tea and mandarins that it built itself a palace with stucco ceilings and parked a tank next to it. The doors are usually open, but the building is half abandoned: watch your step and stay out of the back rooms.
+  Car / taxi: 25-30 minutes from Ozurgeti, then up the switchbacks through Shroma to the very end.
+- **The bus stop in Gurianta** (https://geotreo.app/en/place/gurianta-bus-stop/) | Places · Gurianta · From Tbilisi: 5 h 25 min: A bus stop people drive out for: mosaic tea pickers under a sharp peaked roof. Nobody remembers the artist's name. Gurian roads are full of stops like this, so keep your eyes on the window all the way.
+  Car / taxi: 7-10 minutes from Ozurgeti on the road to the sea.
+- **Likhauri Fortress** (https://geotreo.app/en/place/likhauri-fortress/) | Places · Likhauri · From Tbilisi: 5 h 35 min: The fortress Princess Sophio Gurieli refused to hand over. Her answer: this is my home. Pair it with trout in Achi, it's the same road. Wear closed shoes, these are plain ruins on a hill.
+  Taxi: 12-15 minutes south of Ozurgeti.
+- **Jumati Monastery** (https://geotreo.app/en/place/jumati-monastery/) | Places · Jumati · From Tbilisi: 5 h 15 min: A golden St. George was stolen from here in 1921. Two fragments survive, and they're in the Hermitage. Come in the morning while the fog still sits in the valley. It's a working monastery, so dress modestly.
+  Taxi: 14 km north of Ozurgeti, about half an hour.
+- **Chokhatauri Sunday Bazaar** (https://geotreo.app/en/place/chokhatauri-sunday-bazaar/) | Places · Chokhatauri · From Tbilisi: 4 h 30 min: Once a week sixty villages gather here: cheese, tea, tobacco, piglets and all the news at once. Sundays only, and come first thing, later you may miss it. Have small change ready.
+  Car / taxi: 40 minutes from Ozurgeti, just over an hour from Kutaisi.
+- **Nabeghlavi spring** (https://geotreo.app/en/place/nabeghlavi-spring/) | Places · Nabeghlavi · From Tbilisi: 5 h: The same water you see in stores, only free, straight from the borehole, and nothing like it in taste. Turn off right after the factory and cross the bridge: you'll see a concrete box with two taps. Bring empty bottles, the water keeps for a couple of days out of the sun.
+  Car / taxi: On the Chokhatauri - Bakhmaro road, about an hour from Ozurgeti.
+- **Nodar Dumbadze House Museum** (https://geotreo.app/en/place/dumbadze-house-museum/) | Places · Khidistavi · 10-18 · From Tbilisi: 4 h 45 min: The village from the novel "Granny, Iliko, Illarion and I": the house is there, the neighbors too, only you are missing. Entry is free. Read at least the first chapter on the way and everything around will feel familiar.
+  Car / taxi: 10 minutes from Chokhatauri, about 40 from Ozurgeti.
+- **Chokhatauri Local History Museum** (https://geotreo.app/en/place/chokhatauri-museum/) | Places · Chokhatauri · 11-16 · From Tbilisi: 4 h 30 min: A 2 ₾ museum with a whole Gurian house standing in its yard, and you can walk in. Weekdays it's open longer, 9:30 to 18:00; weekends only 11:00 to 16:00. On Sundays, combine it with the bazaar.
+  Walk: 10-15 minutes from the bazaar.
+- **Musicians Park** (https://geotreo.app/en/place/musicians-park-shekvetili/) | Places · Shekvetili · 7-24 · From Tbilisi: 4 h 50 min: Walk up to a bronze musician and he starts playing: thirty-odd concerts under the eucalyptus trees. Entry is free, from 7:00 to midnight. In season stay until evening: a huge fountain sings and glows next door.
+  Marshrutka (5 ₾): The Poti marshrutka from Batumi, about an hour, 5 ₾, get off at Black Sea Arena.
+- **Georgia in Miniatures Park** (https://geotreo.app/en/place/miniature-park-shekvetili/) | Places · Shekvetili · 9-24 (winter 9-18) · From Tbilisi: 4 h 55 min: All of Georgia in an hour: Svetitskhoveli comes up to your waist, and you can walk right around the Tusheti towers. Entry is 14 ₾. There's almost no shade, so come toward evening in summer: it's open until midnight. In winter it closes at 18:00.
+  Marshrutka: The Poti marshrutka from Batumi, about 50 minutes, get off at Tsitsinatela Park.
+- **Museum of the Gurian Riders** (https://geotreo.app/en/place/lanchkhuti-museum/) | Places · Lanchkhuti · 10-17 (closed: пн) · From Tbilisi: 4 h 20 min: Gurians rode in Wild West shows and passed themselves off as Cossacks. The proof is kept here. Entry is 2 ₾, cash only. Sources disagree on the hours: skip Monday, and on other days come before 17:00.
+  Train: Trains to the coast stop in Lanchkhuti, and the museum is in the middle of town. | Car / taxi: 40 minutes from Ozurgeti, just over an hour from Kutaisi.
 
-## Food (1)
+## Activities (14)
+- **Make your own tea at Teni Tea** (https://geotreo.app/en/place/teni-tea-tour/) | Activities (workshop) · Kveda Bakhvi · from 80 ₾ · From Tbilisi: 5 h 25 min: Pick it, roll it, dry it, drink it: in two hours the tea goes from the bush to your cup. Ask to add lunch: the Gurian pies here are homemade. The hosts suggest coming by the Bakhvi road, because navigation apps often send you the wrong way.
+  Taxi: About 15 minutes from Ozurgeti. The hosts can help with the ride too.
+- **Taba Tea House** (https://geotreo.app/en/place/taba-tea-house/) | Activities (tasting) · Melekeduri · from 60 ₾ · From Tbilisi: 5 h 25 min: A 1933 plantation, an old wooden oda house and a tasting that will ruin tea bags for you. One of the closest tea houses to town, handy if you only have a couple of hours. Try the white tea first.
+  Taxi (5-10 ₾): About 8 minutes from Ozurgeti.
+- **Hunting for Ozurgeti's murals** (https://geotreo.app/en/place/ozurgeti-murals/) | Activities (trail) · Ozurgeti · free · From Tbilisi: 5 h 25 min: Six huge walls in a tiny town: riders, dancers, an astronaut girl, and a woman with a kitten among the tomatoes. The seventh mural, "Three Elderly Gentlemen", is in Chanieti village, 7 km out of town. Start at Platanus Garden, it's roughly mid-route.
+  Walk: It's all in the center, the loop takes an hour or an hour and a half.
+- **Kalanda, the Gurian New Year** (https://geotreo.app/en/place/event-kalanda-guria/) | Activities (event) · Gurian villages · free · From Tbilisi: 5 h 25 min: A second New Year where the tree is made of hazelnut shavings and looks like a beard, and everyone gets their own pie with egg. It's a family holiday with no stage and no program: book a night in a Gurian home for January 13-14 and you'll end up at the table. They also bake the Gurian pie, gvezeli, for Christmas on January 7.
+  Marshrutka: Ozurgeti is 2-2.5 hours from Kutaisi, 2-3 hours from Batumi. Fewer vans run on holidays.
+- **Sunset Mountain in Bakhmaro** (https://geotreo.app/en/place/bakhmaro-sunset-mountain/) | Activities (trail) · Bakhmaro · free · From Tbilisi: 7 h 15 min: An hour up a steep trail, and the sun goes down not behind the horizon but into a sea of clouds at your feet. Be at the top about forty minutes before sunset. Take a flashlight and a jacket: you'll come down in the dark and cold. Don't feel like walking? Ask for a jeep, 60-80 ₾.
+  Walk: About 1.5 km from Bakhmaro village, roughly an hour, steep all the way. | 4x4 taxi (60-80 ₾): 60-80 ₾ per car from the village.
+- **Bakhmaro horse race** (https://geotreo.app/en/place/event-bakhmaro-horse-race/) | Activities (event) · Bakhmaro · free · From Tbilisi: 7 h 15 min: Once a year a mountain village turns into a racetrack with no stands: horses fly by a couple of meters from you. Every year on August 19, starting around 14:00, the race itself lasts about forty minutes. Nothing separates you from the track, so hold your kids' hands. Rooms go long before.
+  Marshrutka: The 12:00 van from Ozurgeti is too late: come the day before. | Taxi: About 2 hours from Ozurgeti.
+- **Tasting at the Kobidze cellar in Erketi** (https://geotreo.app/en/place/kobidze-marani-erketi/) | Activities (tasting) · Erketi · on request · From Tbilisi: 4 h 35 min: A father and son collected twenty nearly forgotten Gurian vines, and now you can drink them. Ask for the amber Chkhaveri: they make about a thousand bottles. There are two cabins, so nobody has to drive afterward.
+  Car / taxi: 10 minutes from Chokhatauri, about 40 from Ozurgeti.
+- **Ureki magnetic beach** (https://geotreo.app/en/place/ureki-beach/) | Activities (beach) · Ureki · free · From Tbilisi: 4 h 45 min: Black sand that sticks to a magnet, and a sea where you walk and walk before it gets deep. It stays shallow far out, so families love it. July and August are packed, June and September are calmer. The sand burns in the heat: bring flip-flops.
+  Marshrutka: The Poti marshrutka from Batumi, about an hour. | Train: In summer Tbilisi - Batumi trains stop in Ureki, check the timetable.
+- **Shekvetili Beach** (https://geotreo.app/en/place/shekvetili-beach/) | Activities (beach) · Shekvetili · free · From Tbilisi: 4 h 55 min: The same black sand as Ureki, only quieter, and nobody watches the sunset but you and the pines. Come toward evening: first the sea, then the sunset, then the singing fountain by Musicians Park.
+  Marshrutka (5 ₾): The Poti marshrutka from Batumi, about an hour, 5 ₾. | Taxi: About 40 minutes from Ozurgeti.
+- **Grigoleti Beach** (https://geotreo.app/en/place/grigoleti-beach/) | Activities (beach) · Grigoleti · free · From Tbilisi: 4 h 40 min: Pines, dark sand and a long shore where it's easy to find your own spot. It's 15 minutes from Poti, so you can come for an evening swim straight from the city.
+  Marshrutka: The Batumi - Poti marshrutka, just over an hour, ask to be dropped off in Grigoleti. | Taxi: 15 minutes from Poti.
+- **Tsitsinatela amusement park** (https://geotreo.app/en/place/tsitsinatela-park/) | Activities (activity) · Shekvetili · pay at the desk · 18-24 · From Tbilisi: 4 h 55 min: About forty carousels and coasters that switch on once the sun is gone: childhood summer, but with lights. Closed during the day: it runs in summer from 18:00 to midnight. Walk the whole park first, then decide how brave you are.
+  Marshrutka: The Poti marshrutka from Batumi, about 50 minutes. At night it's taxi only on the way back.
+- **Lelo Burti in Shukhuti** (https://geotreo.app/en/place/event-lelo-burti-shukhuti/) | Activities (event) · Shukhuti · free · From Tbilisi: 4 h 25 min: Two villages, one 16 kg ball and no rules but your conscience. The winners carry the ball to the cemetery, to someone they miss. It starts at exactly 17:00 on Orthodox Easter, but come by noon: the road through the village gets closed. Stay on the edge, move with the crowd and keep out of the crush, injuries are common. The 2026 game was canceled because of mourning, the next Easter is May 2, 2027.
+  Marshrutka: Kutaisi - Batumi marshrutkas pass through Lanchkhuti, and the drivers know where to drop you. Fewer run at Easter. | By car: Leave the car on the shoulder before the village: everything inside is closed off from the morning.
+- **A concert at Black Sea Arena** (https://geotreo.app/en/place/black-sea-arena-concert/) | Activities (event) · Shekvetili · ticketed · From Tbilisi: 4 h 50 min: A nine-thousand-seat arena two hundred meters from the sea: first you swim, then you sing along. It's a summer season, the lineup goes up on bsa.ge in advance, and rooms in Shekvetili run out together with the tickets. After the show everyone looks for a ride to Batumi at once.
+  Marshrutka: The Poti marshrutka from Batumi, about an hour. After the concert it's a taxi or a shuttle, if your ticket includes one.
+- **Bichiko's pottery workshop in Atsana** (https://geotreo.app/en/place/bichiko-pottery-atsana/) | Activities (workshop) · Atsana · on request · From Tbilisi: 4 h 30 min: They build qvevri taller than you by hand here, but they'll start you off with a jug. Clay work and firing run from May to September, so come then. Message ahead: the potter's wife teaches the classes.
+  Car / taxi: 30 minutes from Ozurgeti, just over an hour from Kutaisi.
+
+## Food (8)
 - **Komli** (https://geotreo.app/en/place/komli-guria/) | Food · Tsitelmta · ₾₾ · From Tbilisi: 5 h 25 min: A tea garden, a tea museum in an old oda house and lunch with the hosts. By appointment only: a walk through the tea garden with a tasting, and lunch. Write to the hosts ahead.
   Taxi (10 ₾): About 10 minutes from Ozurgeti to Tsitelmta, around 10 lari, 25 Chkuaseli St. The hosts can help with a transfer. | Marshrutka (12 ₾): Kutaisi to Ozurgeti 2-2.5 hours, 12 lari; from Batumi about 15 lari.
+- **Tonusi** (https://geotreo.app/en/place/tonusi-ozurgeti/) | Food · Ozurgeti · ₾₾ · 10-23 · From Tbilisi: 5 h 25 min: A table on the grounds of a 1937 brewery: Gurian khachapuri with egg and beer that hasn't traveled anywhere. The menu is only in Georgian, so get your camera translator ready. Look out the window on the top floor: old vats still sit on the roof.
+  Walk: 29 Tsereteli Street, 5 minutes from the market.
+- **Pirosmani** (https://geotreo.app/en/place/pirosmani-ozurgeti/) | Food · Ozurgeti · ₾ · 10-24 · From Tbilisi: 5 h 25 min: A banquet hall with loud music, khinkali and portions sized for a wedding. Get the khinkali. If the music is too much, ask for a table away from the speakers.
+  Walk: Guramishvili Street, 10 minutes from the theater.
+- **Terrace Pub** (https://geotreo.app/en/place/terrace-pub-ozurgeti/) | Food · Ozurgeti · ₾₾ · 11-22 · From Tbilisi: 5 h 25 min: A pub with a terrace that visitors praise more than anywhere else in town, for nights when you want to hang out, not feast. It closes at 22:00, so start your long evening early.
+  Walk: 5-7 minutes from the theater.
+- **Trout in Achi** (https://geotreo.app/en/place/achi-trout/) | Food · Achi · ₾₾ · From Tbilisi: 5 h 35 min: Little cabins on stilts over the river, and inside them trout stuffed with bazhe, a walnut sauce. There are several fish restaurants along the river, and the old-timer is simply called Achi. Call ahead in winter, and bring bug spray in summer.
+  Car / taxi: About 20 minutes from Ozurgeti via Likhauri, then follow the signs to Achi.
+- **At Nelli's** (https://geotreo.app/en/place/at-nellis-shekvetili/) | Food · Shekvetili · ₾₾ · From Tbilisi: 4 h 55 min: A summer restaurant by the beach, worth staying for dinner even if you only came for an hour. On summer evenings come early. Off season almost all of Shekvetili is closed, so call first.
+  Walk: Next to Shekvetili beach, 15 minutes from Black Sea Arena.
+- **Mtsvane Ezo** (https://geotreo.app/en/place/mtsvane-ezo-shekvetili/) | Food · Shekvetili · ₾₾ · 10-24 · From Tbilisi: 4 h 50 min: The name means "green yard", and after the beach that's exactly what you need. One of the closest restaurants to Black Sea Arena: on concert days come long before the start.
+  Walk: 5-7 minutes from Black Sea Arena toward the sea.
+- **Verona** (https://geotreo.app/en/place/verona-ureki/) | Food · Ureki · ₾₾ · From Tbilisi: 4 h 45 min: A menu that mom, the kid and the person who's tired of khachapuri can all agree on. The food is mixed, from Georgian to European, with some meat-free dishes. In winter, check that they're open.
+  Walk: In Ureki, a few minutes from the beach.
 
-## Stay (2)
+## Stay (9)
 - **Paragraph Resort & Spa Shekvetili** (https://geotreo.app/en/place/paragraph-shekvetili/) | Stay (Resort hotel) · Shekvetili · From Tbilisi: 4 h 50 min: A resort in the pines: an aquarium in the lobby and a warm pool right above the sea. The sea pool is heated, so people swim off-season too. Book ahead for July and August.
   With a driver for the day (from 100 ₾): About 50 minutes from Batumi, GoTrip from 100 lari round trip; about 1.5 hours from Kutaisi airport. | Marshrutka (5 ₾): The Poti marshrutka from Batumi, about an hour, around 5 lari, get off in Shekvetili. Back until evening.
 - **Menabde Winery** (https://geotreo.app/en/place/menabde-winery/) | Stay (Guesthouse and winery) · Shemokmedi · From Tbilisi: 5 h 30 min: A Gurian oda house with a farm breakfast in the morning and their own wine in the evening. The hosts run wine and cooking workshops; ask when you book.
   Taxi (10 ₾): About 15 minutes from Ozurgeti to Shemokmedi, around 10 lari. | Train (from 16 ₾): Morning train from Tbilisi to Ozurgeti, 6.5-7 hours, from 16 lari.
+- **Shromantic Garden** (https://geotreo.app/en/place/shromantic-garden/) | Stay (Guesthouse) · Shroma · From Tbilisi: 4 h 55 min: A house in the hills with a forest cabin, a yoga deck and a meat-free kitchen, where the silence is included in the price. The food is vegetarian, so speak up if that's a problem. They're open all year, and winter is a great time to hide out here.
+  Car / taxi: Shroma village, 30 minutes from Ozurgeti.
+- **Dumbo Eco Camp** (https://geotreo.app/en/place/dumbo-eco-camp/) | Stay (Eco cottages) · Gomismta · From Tbilisi: 5 h 30 min: A-frame cabins by the river: you fall asleep to the water and wake up halfway to Gomismta's clouds. Spend a night here before a sunrise or sunset run up to Gomismta. In winter, check that they're open.
+  Taxi: 15 minutes from Ozurgeti on the Gomismta road.
+- **Skijis Sakhli** (https://geotreo.app/en/place/skijis-sakhli/) | Stay (Guesthouse) · Khidistavi · From Tbilisi: 4 h 45 min: A house where your host Daka stands you by an open fire and won't let go until the pie comes out right. Ask for a Gurian pie class and take home their dried fruit. You can also stop by just for lunch if you give them notice.
+  Car / taxi: On the way to Bakhmaro, 10 minutes from Chokhatauri, an hour and a half from Kutaisi.
+- **Pioneers** (https://geotreo.app/en/place/pioneers-bakhmaro/) | Stay (Small hotel) · Bakhmaro · From Tbilisi: 7 h 15 min: Ten rooms, a sauna and a cafe at two thousand meters, close enough to walk to the sunset in slippers. Almost. Ask them for a trail map: they look after the trails themselves. For August and race days, book far ahead.
+  Marshrutka (15 ₾): In summer from Ozurgeti at 12:00, about 2.5 hours, around 15 ₾. Back at 16:00.
+  Snow closes the road to Bakhmaro in winter: ask the hotel about a snowcat transfer.
+- **Cotria’s Cottage** (https://geotreo.app/en/place/cotria-gomismta/) | Stay (Cottages) · Gomismta · From Tbilisi: 6 h 5 min: A whole house above the clouds for your crew: there's barely any signal, and by morning you're grateful for it. Bring food, water and a power bank: there are hardly any shops up there. Four bedrooms, so it pays to come as a group.
+  Taxi: 45-60 minutes from Ozurgeti up paved switchbacks, 35 km.
+  The road is open roughly from mid-June to the end of September.
+- **GiNA Shekvetili** (https://geotreo.app/en/place/gina-shekvetili/) | Stay (Small hotel) · Shekvetili · From Tbilisi: 4 h 55 min: A simple, clean hotel a few steps from the water and a long way from the prices of the resort next door. Stay at least one night: the sunsets here beat the daytime beach.
+  Marshrutka (5 ₾): The Poti marshrutka from Batumi, about an hour, 5 ₾, get off in Shekvetili.
+- **Black Sea Camping** (https://geotreo.app/en/place/black-sea-camping-kaprovani/) | Stay (Campsite) · Kaprovani · From Tbilisi: 4 h 50 min: A tent, pines and black sand: the cheapest sea-view room there is. Message them first and ask if they have a tent to rent. Bug spray is a must.
+  Marshrutka: The Poti marshrutka from Batumi, about an hour, get off in Kaprovani between Shekvetili and Ureki.

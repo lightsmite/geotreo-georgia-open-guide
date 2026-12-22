@@ -1,12 +1,12 @@
 # Tbilisi (Geotreo - en)
 
 URL: https://geotreo.app/en/region/tbilisi/
-Old Town, sulfur baths and views from Mtatsminda. (520 places)
+Old Town, sulfur baths and views from Mtatsminda. (523 places)
 Full index: https://geotreo.app/llms.txt | Language digest: https://geotreo.app/llms-en.txt
 
 ## Areas of the region
-- Old Town and Sololaki: https://geotreo.app/en/region/tbilisi/old-town/ (175)
-- Center and Vera: https://geotreo.app/en/region/tbilisi/center/ (154)
+- Old Town and Sololaki: https://geotreo.app/en/region/tbilisi/old-town/ (177)
+- Center and Vera: https://geotreo.app/en/region/tbilisi/center/ (155)
 - Chugureti: https://geotreo.app/en/region/tbilisi/chugureti/ (85)
 - Vake, Saburtalo and outskirts: https://geotreo.app/en/region/tbilisi/vake-saburtalo/ (106)
 
@@ -22,140 +22,140 @@ Full index: https://geotreo.app/llms.txt | Language digest: https://geotreo.app/
 - Seasons: Best months: April to June and September to early November. July and August top 35 °C by day, so walk in the morning and after 18:00, or head up to Kojori. Winter hovers just above freezing with rare snow, making the baths and wine even better. Around New Year and Easter, many places close for a couple of days.
 - Where to stay: Sololaki and Old Town: walkable everywhere, though noisy and hilly. Vera: cafes and bars, ten minutes to Rustaveli. Chugureti: cheaper, near Marjanishvili Metro and Fabrika. Vake: quiet and leafy, no metro. Avlabari: affordable, right by the metro, with views of the Old Town.
 
-## Places (138)
-- **Narikala Fortress** (https://geotreo.app/en/place/narikala/) | Places · Old Town: The walls are under scaffolding until 2027, but from the ridge all of Tbilisi is at your feet.
-- **Abanotubani Sulfur Baths** (https://geotreo.app/en/place/abanotubani/) | Places · Old Town: Bathhouse domes and warm sulfur water. A Tbilisi classic.
-- **Bridge of Peace and Rike Park** (https://geotreo.app/en/place/peace-bridge/) | Places · Tbilisi: A glass wave over the Mtkvari and a park on the left bank.
-- **Mtatsminda Park** (https://geotreo.app/en/place/mtatsminda-park/) | Places · Mtatsminda: A park with a Ferris wheel on the very top of the mountain.
-- **Holy Trinity Cathedral (Sameba)** (https://geotreo.app/en/place/sameba/) | Places · Avlabari: The biggest cathedral in Georgia, on Elia Hill.
-- **Dry Bridge Flea Market** (https://geotreo.app/en/place/dry-bridge/) | Places · Tbilisi: Antiques, Soviet pins and paintings. Go on the weekend.
-- **Fabrika** (https://geotreo.app/en/place/fabrika/) | Places · Chugureti: A former sewing factory: bright street art, cafes, bars.
-- **Chronicle of Georgia** (https://geotreo.app/en/place/chronicles/) | Places · Tbilisi Sea: Giant bronze pillars carved with Georgia's history, above the Tbilisi Sea.
-- **Open-Air Museum of Ethnography** (https://geotreo.app/en/place/ethnographic-museum/) | Places · Turtle Lake · 10-18 (closed: пн): Old houses from all over Georgia, moved into the woods by Turtle Lake.
+## Places (140)
+- **Narikala Fortress** (https://geotreo.app/en/place/narikala/) | Places · Old Town: The Mongols called it the "little fortress." What hurt it most was its own gunpowder store.
+- **Abanotubani Sulfur Baths** (https://geotreo.app/en/place/abanotubani/) | Places · Old Town: Legend says Tbilisi began with a pheasant that fell into a hot spring and got cooked.
+- **Bridge of Peace and Rike Park** (https://geotreo.app/en/place/peace-bridge/) | Places · Tbilisi: Every hour, this bridge flashes the periodic table along its railings in Morse code.
+- **Mtatsminda Park** (https://geotreo.app/en/place/mtatsminda-park/) | Places · Mtatsminda: A mountaintop where an amusement park shares space with a TV tower and a secondhand haunted house from Rome.
+- **Holy Trinity Cathedral (Sameba)** (https://geotreo.app/en/place/sameba/) | Places · Avlabari: Over a hundred designs were submitted, and most of the bill was paid by people who never gave their names.
+- **Dry Bridge Flea Market** (https://geotreo.app/en/place/dry-bridge/) | Places · Tbilisi: A river used to run under this bridge. The river got filled in, so the bridge went into retail.
+- **Fabrika** (https://geotreo.app/en/place/fabrika/) | Places · Chugureti: They used to sew Soviet clothes here until the workshops emptied. Now it's the biggest hostel in the region.
+- **Chronicle of Georgia** (https://geotreo.app/en/place/chronicles/) | Places · Tbilisi Sea: Three thousand years of history in bronze. It was started in 1985 and still isn't finished.
+- **Open-Air Museum of Ethnography** (https://geotreo.app/en/place/ethnographic-museum/) | Places · Turtle Lake · 10-18 (closed: пн): Seventy real houses from all over Georgia were taken apart, moved, and put back together in the woods.
 - **Kartlis Deda (Mother of Georgia)** (https://geotreo.app/en/place/mother-of-georgia/) | Places · Sololaki Ridge: A twenty-meter aluminum woman holding a bowl of wine for friends in one hand, and a sword for everyone else in the other.
-- **Leghvtakhevi Waterfall** (https://geotreo.app/en/place/leghvtakhevi-waterfall/) | Places · Abanotubani: Right behind the baths the city suddenly ends: sheer cliffs, wooden balconies over the gorge, and a 22-meter waterfall.
-- **Botanical Garden** (https://geotreo.app/en/place/tbilisi-botanical-garden/) | Places · Behind Narikala · 9-20 (winter 9-17): 161 hectares of greenery tucked into the gorge behind the fortress: a bamboo grove, Japanese garden, and a waterfall under a stone bridge.
-- **Juma Mosque** (https://geotreo.app/en/place/tbilisi-juma-mosque/) | Places · Abanotubani: A brick mosque above the baths where Sunnis and Shiites pray under one roof, a rare sight anywhere in the world.
-- **Chreli Abano (Orbeliani Bath)** (https://geotreo.app/en/place/chreli-abano-facade/) | Places · Abanotubani · 9-23: A bathhouse dressed like a Samarkand madrasa: cobalt tilework, a pointed arch, and steam drifting from within.
+- **Leghvtakhevi Waterfall** (https://geotreo.app/en/place/leghvtakhevi-waterfall/) | Places · Abanotubani: The city just stops behind the baths: a gorge where figs once grew, and a waterfall as tall as a seven-story house.
+- **Botanical Garden** (https://geotreo.app/en/place/tbilisi-botanical-garden/) | Places · Behind Narikala · 9-20 (winter 9-17): You used to enter through a tunnel in the rock. Then the tunnel became a nightclub.
+- **Juma Mosque** (https://geotreo.app/en/place/tbilisi-juma-mosque/) | Places · Abanotubani: Until 1996, Sunnis and Shias prayed here separately: a curtain split the hall in two.
+- **Chreli Abano (Orbeliani Bath)** (https://geotreo.app/en/place/chreli-abano-facade/) | Places · Abanotubani · 9-23: In Tiflis, Pushkin was scrubbed by a bath attendant with no nose. He was so thrilled he wrote down the man's name.
 - **Betlemi Stairs** (https://geotreo.app/en/place/betlemi-stairs/) | Places · Sololaki: 135 mid-19th-century steps where every landing reveals another slice of the city peeking past carved wooden balconies.
-- **Upper Betlemi Church** (https://geotreo.app/en/place/upper-betlemi-church/) | Places · Sololaki, Betlemi quarter: A church perched on a terrace beneath the cliff, with Old Town spread out from its courtyard like a scale model.
-- **Ateshgah Fire Temple** (https://geotreo.app/en/place/ateshgah-tbilisi/) | Places · Gomi Street, Kldisubani: A brick cube wedged between residential courtyards, said to be the northernmost Zoroastrian fire temple in the world.
+- **Upper Betlemi Church** (https://geotreo.app/en/place/upper-betlemi-church/) | Places · Sololaki, Betlemi quarter: In Soviet times this church was a jewellers' workshop.
+- **Ateshgah Fire Temple** (https://geotreo.app/en/place/ateshgah-tbilisi/) | Places · Gomi Street, Kldisubani: They burned wood from fruit orchards here, so that the fire smelled sweet.
 - **Kldisubani St. George Church** (https://geotreo.app/en/place/kldisubani-church/) | Places · Gomi Street, Kldisubani: A tiny 1753 church clinging to the rock face right beneath Narikala's walls.
 - **Tabor Monastery** (https://geotreo.app/en/place/tabor-monastery/) | Places · Hill above Abanotubani: A hilltop monastery facing Narikala: here you look the fortress dead in the eye instead of staring up from below.
 - **Sioni Cathedral** (https://geotreo.app/en/place/sioni-cathedral-tbilisi/) | Places · Sioni Street: Tbilisi's main cathedral until 2004, housing St. Nino's cross woven from grapevine branches and bound with her hair.
   Roof and bell tower repairs began in May 2026, with completion promised by year's end.
-- **Anchiskhati Basilica** (https://geotreo.app/en/place/anchiskhati-basilica/) | Places · Shavteli Street: The city's oldest surviving church, 6th century: low-slung, dim, and completely free of domes or gilt.
+- **Anchiskhati Basilica** (https://geotreo.app/en/place/anchiskhati-basilica/) | Places · Shavteli Street: A 6th-century church that was given a dome, lost the dome, and spent years as a handicraft museum.
 - **Gabriadze Clock Tower** (https://geotreo.app/en/place/gabriadze-clock-tower/) | Places · Shavteli Street: A crooked tower pieced together by Rezo Gabriadze from salvaged tiles and braced with a steel beam. Every hour an angel steps out to strike the bell.
-- **Rezo Gabriadze Marionette Theatre** (https://geotreo.app/en/place/gabriadze-theatre/) | Places · Shavteli Street: An 80-seat puppet theater for grown-ups where a little bird named Borya and his love story can bring even a cynic to tears.
-- **Metekhi Church** (https://geotreo.app/en/place/metekhi-church/) | Places · Metekhi · 9-19: A 13th-century church perched on a cliff above the Mtkvari, with bronze King Vakhtang Gorgasali on horseback gazing over his city.
+- **Rezo Gabriadze Marionette Theatre** (https://geotreo.app/en/place/gabriadze-theatre/) | Places · Shavteli Street: The writer of "Mimino" and "Kin-dza-dza!" got tired of censors and ran off to join the puppets. Only 80 seats.
+- **Metekhi Church** (https://geotreo.app/en/place/metekhi-church/) | Places · Metekhi · 9-19: Beria wanted this church gone. A painter stood up for it, turned down a job offer, and paid with his life.
 - **Meidan Square** (https://geotreo.app/en/place/meidan-square/) | Places · Old Town: Old Tiflis's main bazaar. Within a ten-minute walk stand a mosque, a synagogue, an Armenian cathedral, and a Georgian Orthodox church.
-- **Great Synagogue** (https://geotreo.app/en/place/great-synagogue-tbilisi/) | Places · Kote Abkhazi Street: An early-20th-century red-brick synagogue built by Jews from Akhaltsikhe. A living congregation, not a museum.
-- **Surb Gevorg Church** (https://geotreo.app/en/place/surb-gevorg-tbilisi/) | Places · Meidan: A 13th-century Armenian cathedral where Sayat-Nova, the troubadour who sang in three languages of old Tiflis, is buried by the entrance.
+- **Great Synagogue** (https://geotreo.app/en/place/great-synagogue-tbilisi/) | Places · Kote Abkhazi Street: The cabinet that holds the Torah scrolls is older than the synagogue itself.
+- **Surb Gevorg Church** (https://geotreo.app/en/place/surb-gevorg-tbilisi/) | Places · Meidan: Sayat-Nova is buried by the door. They say he was thrown out of the palace for loving the king's sister.
 - **Jvaris Mama and Norashen** (https://geotreo.app/en/place/jvaris-mama-norashen/) | Places · Kote Abkhazi Street: Two churches shoulder to shoulder: the small Georgian one glows with candles and frescoes, while the larger Armenian church stands locked and waiting.
 - **Tamada on Shardeni Street** (https://geotreo.app/en/place/shardeni-tamada/) | Places · Shardeni Street: A bronze little man raising a drinking horn: a scaled-up copy of a figurine more than 2,500 years old.
-- **Tbilisi History Museum (Karvasla)** (https://geotreo.app/en/place/tbilisi-history-museum/) | Places · Sioni Street · 10-18 (closed: пн): An old caravanserai where merchants have given way to scale models of Tbilisi houses, craft workshops, and guild banners.
+- **Tbilisi History Museum (Karvasla)** (https://geotreo.app/en/place/tbilisi-history-museum/) | Places · Sioni Street · 10-18 (closed: пн): A king built this house, a shah destroyed it, and a merchant from Turkey raised it again.
 - **Tbilisi Wine Museum** (https://geotreo.app/en/place/tbilisi-wine-museum/) | Places · Sioni Street · 11-20: Vaulted cellars beneath the caravanserai packed with qvevri, wine presses, and drinking horns, usually capped off with a pour.
-- **Museum of History of the Jews of Georgia** (https://geotreo.app/en/place/georgian-jews-museum/) | Places · Anton Katalikosi Street · 11-17: Twenty-six centuries side by side: marriage contracts, Torah scrolls, and family photos under the dome of a former synagogue.
+- **Museum of History of the Jews of Georgia** (https://geotreo.app/en/place/georgian-jews-museum/) | Places · Anton Katalikosi Street · 11-17: This museum was shut for forty-one years.
   Listed closing days vary across directories: call ahead before going.
 - **Gudiashvili Square** (https://geotreo.app/en/place/gudiashvili-square/) | Places · Sololaki: A quiet square framed by sky-blue balconies, where the house Lermontov is said to have slept in looks right onto the garden.
 - **Kaleidoscope House on Betlemi** (https://geotreo.app/en/place/kaleidoscope-house/) | Places · Sololaki, Betlemi Street: A residential building with a stained-glass gallery: when the sun hits, the wooden staircase turns red, blue, and gold.
-- **Writers' House of Georgia** (https://geotreo.app/en/place/writers-house-georgia/) | Places · Sololaki, Machabeli Street · 11-17 (closed: вс, пн): Brandy magnate Sarajishvili's mansion: an oak staircase, stained glass, and a garden terrace tiled by Villeroy & Boch.
-- **Kalantarov House** (https://geotreo.app/en/place/kalantarov-house/) | Places · Sololaki, Machabeli Street: A 1908 Moorish palace dropped into Sololaki because an oil baron wanted the Alhambra in his entryway.
-- **Seilanov House** (https://geotreo.app/en/place/seilanov-house/) | Places · Sololaki, Galaktion Tabidze Street: A 1911 entryway with hand-painted walls, showing how wealthy Sololaki greeted guests right from the doorstep.
+- **Writers' House of Georgia** (https://geotreo.app/en/place/writers-house-georgia/) | Places · Sololaki, Machabeli Street · 11-17 (closed: вс, пн): In 1937 a poet was told to betray his friend. He gave his answer in this house.
+- **Kalantarov House** (https://geotreo.app/en/place/kalantarov-house/) | Places · Sololaki, Machabeli Street: They say a singer agreed to marry him only if the house was as grand as the opera.
+- **Seilanov House** (https://geotreo.app/en/place/seilanov-house/) | Places · Sololaki, Galaktion Tabidze Street: The brothers sold tobacco, and hung whole countries and continents in their entrance hall.
 - **Bitadze Tea Museum** (https://geotreo.app/en/place/bitadze-tea-museum/) | Places · Sololaki, Galaktion Tabidze Street · 11-20 (closed: вс): A room lined with Soviet tea tins where you hear the whole story of what happened to Georgia's tea plantations.
-- **Queen Darejan's Palace (Sachino)** (https://geotreo.app/en/place/queen-darejan-palace/) | Places · Avlabari: A round blue balcony cantilevered over the cliff, where King Erekle II's wife looked out over Tbilisi in 1776.
+- **Queen Darejan's Palace (Sachino)** (https://geotreo.app/en/place/queen-darejan-palace/) | Places · Avlabari: She was a queen who argued with an empire. Her own palace with the blue balcony became her prison.
 - **Surb Ejmiatsin Church** (https://geotreo.app/en/place/surb-ejmiadzin-avlabari/) | Places · Avlabari: Tbilisi's second active Armenian church, sturdy and faceted, standing right beside Avlabari Metro.
 - **Red Gospel Ruins (Shamkoretsots)** (https://geotreo.app/en/place/shamkhoretsots-ruin/) | Places · Avlabari: One massive brick wall rising out of residential courtyards: all that remains of the Armenian Shamkoretsots Church.
-- **Khojivank Armenian Pantheon** (https://geotreo.app/en/place/khojivank-pantheon/) | Places · Avlabari: A quiet garden behind towering Sameba where Hovhannes Tumanyan, Raffi, and Gabriel Sundukyan are buried.
-- **Underground Printing House on Kaspi Street** (https://geotreo.app/en/place/avlabari-printing-house/) | Places · Avlabari · 10-18 (closed: сб, вс): An ordinary courtyard, a well, and beneath it a secret room where Bolsheviks printed leaflets starting in 1903.
+- **Khojivank Armenian Pantheon** (https://geotreo.app/en/place/khojivank-pantheon/) | Places · Avlabari: A cemetery of many thousands of graves came down to about thirty headstones. Under most of them, no one lies.
+- **Underground Printing House on Kaspi Street** (https://geotreo.app/en/place/avlabari-printing-house/) | Places · Avlabari · 10-18 (closed: сб, вс): The house was built as a decoy. The only way into the secret press was down the well.
   One caretaker runs the place and hours drift: aim for 11:00 to 16:00.
 - **Museum of Georgian Folk Songs and Musical Instruments** (https://geotreo.app/en/place/folk-instruments-museum/) | Places · Samghebro Street · 11-17 (closed: пн): Three rooms of sound: panduri lutes, bagpipes, eastern sazes, and mechanical barrel organs that once played in old taverns.
   Listed hours conflict across sources: call ahead at +995 32 245 77 21.
 - **Metekhi Heronry** (https://geotreo.app/en/place/metekhi-heronry/) | Places · Left bank of the Mtkvari: Right in the middle of the city, night herons and cattle egrets nest in the trees below the Avlabari cliff.
   Most active from April to July; nests empty out in autumn.
 - **Sergei Parajanov Monument** (https://geotreo.app/en/place/parajanov-monument/) | Places · Old Town: The bronze filmmaker leaps straight off the wall with arms flung wide, just the way he lived.
-- **300 Aragvelians Memorial** (https://geotreo.app/en/place/300-aragveli-memorial/) | Places · Gorgasali Street: An obelisk honoring 300 mountain warriors who stayed behind to defend Tiflis in 1795 and never backed down.
+- **300 Aragvelians Memorial** (https://geotreo.app/en/place/300-aragveli-memorial/) | Places · Gorgasali Street: Three hundred mountain men swore to fight to the death. The king escaped; most of them didn't.
 - **Cathedral of the Assumption of the Virgin Mary** (https://geotreo.app/en/place/catholic-assumption-cathedral/) | Places · Gia Abesadze Street: A slice of Italy tucked around the corner from Liberty Square: a crisp facade, stained glass, and cool silence inside.
-- **Old City Wall and Berikaoba** (https://geotreo.app/en/place/old-city-wall-baratashvili/) | Places · Baratashvili Street: A fortress wall with an apartment house riding on its back: ancient stonework below, geranium balconies above.
+- **Old City Wall and Berikaoba** (https://geotreo.app/en/place/old-city-wall-baratashvili/) | Places · Baratashvili Street: A fortress wall below, lived-in balconies on top, and at its foot bronze people dancing in masks.
 - **Porakishvili Ethnographic House** (https://geotreo.app/en/place/porakishvili-house/) | Places · Avlabari, Chekhov Street · 11-18 (closed: сб, вс): An old Tiflis parlor tucked inside Hotel Kopala's courtyard: wall niches, woodcarving, and household pieces as if the owners just stepped out.
-- **Liberty Square** (https://geotreo.app/en/place/freedom-square/) | Places · Center: Lenin once stood here; now golden St. George tops a 35-meter column. Back in 1907, a bank heist on this square made world headlines.
+- **Liberty Square** (https://geotreo.app/en/place/freedom-square/) | Places · Center: In 1907 a bank's cash coach was bombed right here. The loot got sewn into a mattress.
 - **Rustaveli Avenue** (https://geotreo.app/en/place/rustaveli-avenue/) | Places · Rustaveli Avenue: A kilometer and a half of plane trees, theaters, and museums stretching from Liberty Square to Shota Rustaveli's statue.
-- **Georgian National Museum** (https://geotreo.app/en/place/georgian-national-museum/) | Places · Rustaveli Avenue · 10-18 (closed: пн): Colchian gold in the basement, 1.8-million-year-old Dmanisi skulls, and a sobering floor on Soviet occupation.
-- **Amiranashvili Museum of Fine Arts** (https://geotreo.app/en/place/amiranashvili-art-museum/) | Places · Gudiashvili Street · 10-18 (closed: пн): Medieval Georgian stone reliefs lit like jewels in the dark, inside the former seminary where Stalin studied to be a priest.
-- **National Gallery** (https://geotreo.app/en/place/national-gallery-tbilisi/) | Places · Rustaveli Avenue · 10-18 (closed: пн): 54 Pirosmani paintings across four rooms: the giraffe, actress Margarita, and feasts vivid enough to make you hungry.
+- **Georgian National Museum** (https://geotreo.app/en/place/georgian-national-museum/) | Places · Rustaveli Avenue · 10-18 (closed: пн): One of the skulls here belonged to a toothless old man. He's 1.8 million years old, and someone likely cared for him.
+- **Amiranashvili Museum of Fine Arts** (https://geotreo.app/en/place/amiranashvili-art-museum/) | Places · Gudiashvili Street · 10-18 (closed: пн): 39 crates of treasure were shipped to France. One penniless scholar guarded them for over twenty years.
+- **National Gallery** (https://geotreo.app/en/place/national-gallery-tbilisi/) | Places · Rustaveli Avenue · 10-18 (closed: пн): He painted signs for taverns and died so poor that his grave was never found. Now he has four rooms here.
 - **Viceroy's Palace (National Youth Palace)** (https://geotreo.app/en/place/youth-palace-museum/) | Places · Rustaveli Avenue · 11-17 (closed: пн): The tsarist viceroys' palace: the Hall of Mirrors where Georgia declared independence in 1918, plus Stalin's mother's rooms.
 - **Georgian Museum of Fine Arts** (https://geotreo.app/en/place/georgian-museum-of-fine-arts/) | Places · Rustaveli Avenue · 10-19 (closed: пн): A private collection of 3,500 works covering postwar Georgian art you will not find in textbooks.
 - **Kashveti Church** (https://geotreo.app/en/place/kashveti-church/) | Places · Rustaveli Avenue · 8-20: An ornately carved church opposite Parliament. Its name means "to give birth to a stone," tied to a legend about a lie and a monk.
 - **9 April Park** (https://geotreo.app/en/place/april-9-park/) | Places · Behind the National Gallery: Once Alexander Garden: benches under old trees just steps off Rustaveli, without any of its noise.
 - **Parliament and 9 April Memorial** (https://geotreo.app/en/place/parliament-april-9-memorial/) | Places · Rustaveli Avenue: The colonnade where modern Georgia's turning points played out, alongside the stone memorial to those killed in 1989.
-- **Tbilisi Opera and Ballet Theatre** (https://geotreo.app/en/place/tbilisi-opera/) | Places · Rustaveli Avenue: An 1896 striped Moorish palace where Verdi arias and Balanchine choreography unfold beneath eastern arches.
-- **Rustaveli National Theatre** (https://geotreo.app/en/place/rustaveli-theatre/) | Places · Rustaveli Avenue: Rococo outside, Robert Sturua's Shakespeare inside. Down in the basement, the famed Kimerioni cafe buzzed in 1919 beneath Sudeikin murals.
+- **Tbilisi Opera and Ballet Theatre** (https://geotreo.app/en/place/tbilisi-opera/) | Places · Rustaveli Avenue: The first opera house burned down with a fire station right across the street. They came without ladders.
+- **Rustaveli National Theatre** (https://geotreo.app/en/place/rustaveli-theatre/) | Places · Rustaveli Avenue: Coats hang under frescoes in the cloakroom here. In 1919 it was a cellar where painters and poets partied.
 - **Museum of Modern Art (MoMA)** (https://geotreo.app/en/place/moma-tbilisi/) | Places · Rustaveli Avenue · 11-18 (closed: вт): Three bright floors: rotating exhibitions downstairs, and more Zurab Tsereteli upstairs than you can possibly dodge.
-- **Mirror Halls of the Academy of Arts** (https://geotreo.app/en/place/academy-of-arts-mirror-halls/) | Places · Griboedov Street · 11-17 (closed: вс, пн): A Persian palace hidden inside an art school: walls encrusted with mirror shards, colored glass, and stucco honeycombs.
+- **Mirror Halls of the Academy of Arts** (https://geotreo.app/en/place/academy-of-arts-mirror-halls/) | Places · Griboedov Street · 11-17 (closed: вс, пн): A merchant got rich on caviar and sent to Iran for craftsmen. He never saw his mirror halls finished.
   Closed in summer and during January holidays: plan around the academic year.
 - **Ceramic Stairs of the Academy** (https://geotreo.app/en/place/ceramic-stairs-rustaveli/) | Places · Between Rustaveli and Griboedov: About 70 steps dressed in handmade tiles: two thousand ceramic pieces, no two alike.
-- **Melik-Azaryants House** (https://geotreo.app/en/place/melik-azaryants-house/) | Places · Rustaveli Avenue: Back in 1915 this was a city inside one building, complete with its own power, water, phone line, and street-level shops.
+- **Melik-Azaryants House** (https://geotreo.app/en/place/melik-azaryants-house/) | Places · Rustaveli Avenue: The wreaths on this facade are funeral wreaths, and some windows are shaped like tears. It's a father's memorial.
 - **Orbeliani Square Flower Market** (https://geotreo.app/en/place/orbeliani-flower-market/) | Places · Orbeliani Square: Old-timers still call it Kolkhoz Square. The market moved indoors, yet the flower sellers never left.
-- **Dedaena Park** (https://geotreo.app/en/place/dedaena-park/) | Places · Embankment by Dry Bridge: A skatepark, open-air bars, and a monument to the Georgian language, which the city took to the streets to defend in 1978 and won.
+- **Dedaena Park** (https://geotreo.app/en/place/dedaena-park/) | Places · Embankment by Dry Bridge: In 1978 Moscow wanted Georgian out of the constitution. People took to the streets, and the language stayed.
 - **Public Service Hall (The Mushrooms)** (https://geotreo.app/en/place/public-service-hall/) | Places · Zhvania Square: Eleven white petals soaring 35 meters over Tbilisi's civil registry. Locals took one look and called them mushrooms.
-- **Mtatsminda Pantheon and Mamadaviti Church** (https://geotreo.app/en/place/mtatsminda-pantheon/) | Places · Mtatsminda · 10-18: The cemetery with Tbilisi's finest view: Griboedov, Vazha-Pshavela, Ilia Chavchavadze, and nearby Stalin's mother too.
-- **Tbilisi Funicular** (https://geotreo.app/en/place/tbilisi-funicular/) | Places · Chonkadze Street: Since 1905 this tilted car has hauled riders up Mtatsminda while the city opens beneath the window like a map.
+- **Mtatsminda Pantheon and Mamadaviti Church** (https://geotreo.app/en/place/mtatsminda-pantheon/) | Places · Mtatsminda · 10-18: She was sixteen when her husband, the playwright Griboedov, was killed. She never married again.
+- **Tbilisi Funicular** (https://geotreo.app/en/place/tbilisi-funicular/) | Places · Chonkadze Street: A century ago, mail carriers and policemen rode this funicular for free. Everyone else paid.
 - **Rustaveli-Mtatsminda Cable Car** (https://geotreo.app/en/place/rustaveli-mtatsminda-cable-car/) | Places · By Rustaveli Metro · 11-23 (winter 12-21): Wide-window gondolas sweeping straight from the metro to the summit, dropping the city below your feet in minutes.
-- **Elene Akhvlediani House Museum** (https://geotreo.app/en/place/akhvlediani-house-museum/) | Places · Vera, Kiacheli Street · 10-18 (closed: пн): The apartment of the painter who captured old Tbilisi: grand piano, Paris snapshots, and the city glowing from every wall.
+- **Elene Akhvlediani House Museum** (https://geotreo.app/en/place/akhvlediani-house-museum/) | Places · Vera, Kiacheli Street · 10-18 (closed: пн): Her parents wanted a musician. She went off to Paris to paint instead, and what she painted there was Tbilisi.
 - **Vera Park** (https://geotreo.app/en/place/vera-park/) | Places · Vera: The neighborhood's shared backyard: kids on slides, chess players, students, and older men rattling backgammon dice along one path.
-- **Lurji Monastery (Blue Monastery)** (https://geotreo.app/en/place/lurji-monastery/) | Places · Vera, by Vera Park: A late-12th-century church from Queen Tamar's era, named for its glazed roof tiles that really flash blue in the sun.
+- **Lurji Monastery (Blue Monastery)** (https://geotreo.app/en/place/lurji-monastery/) | Places · Vera, by Vera Park: Blue tiles gave this church its name. It has since been a factory, a warehouse and a museum of medicine.
 - **Church of St. John the Theologian** (https://geotreo.app/en/place/st-john-theologian-vera/) | Places · Vera, by Vera Park: A Russian church with onion domes three steps from a Georgian monastery: two worlds divided by a single walkway.
-- **Chess Palace** (https://geotreo.app/en/place/tbilisi-chess-palace/) | Places · Vera, Kostava Street: 1973 Soviet modernism honoring Nona Gaprindashvili, the legend who took Netflix to court over "The Queen's Gambit."
+- **Chess Palace** (https://geotreo.app/en/place/tbilisi-chess-palace/) | Places · Vera, Kostava Street: This palace honors a woman who beat men at chess. When Netflix said she never even played them, she sued.
 - **Tbilisi Concert Hall and The Muse** (https://geotreo.app/en/place/philharmonic-muse/) | Places · Vera, Kostava Street: The glass cylinder of the Philharmonic, with the bronze "Muse" out front serving as Vera's favorite meeting spot.
 - **Photography Museum at Stamba** (https://geotreo.app/en/place/tbilisi-photo-museum/) | Places · Vera, Kostava Street · 12-19: Photography and video art from across the Caucasus inside a former Soviet publishing house, and admission is free.
 - **Lado Gudiashvili Exhibition Hall** (https://geotreo.app/en/place/gudiashvili-exhibition-hall/) | Places · Gudiashvili Street · 12-20 (closed: пн): Wide-eyed women, deer, and biting satire aimed at Soviet rule: uncensored Gudiashvili with none of the crowds.
-- **Bozarjiants House** (https://geotreo.app/en/place/bozarjiants-house/) | Places · Chonkadze Street: A 1910s tobacco tycoon's mansion that many call the prettiest building in Tbilisi, and it is hard to argue.
+- **Bozarjiants House** (https://geotreo.app/en/place/bozarjiants-house/) | Places · Chonkadze Street: The Soviet spy classic Seventeen Moments of Spring was partly shot in this house.
 - **Botanical Garden Waterfall** (https://geotreo.app/en/place/botanical-garden-waterfall/) | Places · Botanical Garden · 9-19 (winter 9-17): A 20-meter waterfall on the Tsavkisistskali River tucked inside the Botanical Garden gorge, topped by Queen Tamar's stone bridge.
 - **Aghmashenebeli Avenue** (https://geotreo.app/en/place/agmashenebeli-avenue/) | Places · Aghmashenebeli Avenue: The left bank's answer to Rustaveli: turn-of-the-century tenement buildings, ornate stucco, and a pedestrian stretch lined with terraces.
 - **Chavchanidze House and Painted Entryway** (https://geotreo.app/en/place/chavchanidze-house/) | Places · 36 Aghmashenebeli Avenue: Merchant Erasti Chavchanidze's 1903 house, with hallway murals depicting scenes from "The Knight in the Panther's Skin."
 - **Abazov and Adamov Houses Entryways** (https://geotreo.app/en/place/abazov-house/) | Places · 93 and 111 Aghmashenebeli Avenue: Two merchant entryways on the same avenue: behind ordinary street doors hide murals, moldings, and grand old staircases.
 - **Marjanishvili Theatre** (https://geotreo.app/en/place/marjanishvili-theatre/) | Places · 8 Marjanishvili Street: The 1909 Zubalashvili Brothers People's House, originally built with a 630-seat hall, reading room, and teahouse.
-- **Evangelical Lutheran Church of Reconciliation** (https://geotreo.app/en/place/tbilisi-lutheran-church/) | Places · 15 Terenti Graneli Street: A modest 1997 church standing on the old German cemetery, a quiet reminder of old Tiflis's Swabian settlers.
+- **Evangelical Lutheran Church of Reconciliation** (https://geotreo.app/en/place/tbilisi-lutheran-church/) | Places · 15 Terenti Graneli Street: The Germans of Tiflis lost their congregation in the 1930s. Sixty years later it came back together.
 - **Saints Peter and Paul Catholic Church** (https://geotreo.app/en/place/tbilisi-peter-paul-church/) | Places · Ivane Javakhishvili Street: An 1877 Baroque-fronted Catholic church built for Tbilisi's Polish and Georgian Catholic communities.
 - **St. Alexander Nevsky Church** (https://geotreo.app/en/place/tbilisi-nevsky-church/) | Places · Ivane Javakhishvili Street: An 1864 Russian Orthodox church tucked in a quiet courtyard; locals simply call it "the Russian church."
 - **Saarbrucken Square (Vorontsov)** (https://geotreo.app/en/place/saarbrucken-square/) | Places · Saarbrucken Square: A square missing the statue everyone still remembers: Vorontsov was torn down in the 1920s, yet his name stuck.
 - **Apollo Cinema** (https://geotreo.app/en/place/apollo-cinema/) | Places · 135 Aghmashenebeli Avenue: A 1909 Art Nouveau movie palace that became "October" in Soviet days before reclaiming its original name.
-- **Art Palace of Georgia** (https://geotreo.app/en/place/art-palace/) | Places · 6 Kargareteli Street · 11-17 (closed: пн): A fairytale mansion Prince Oldenburg built for a Georgian noblewoman named Agrapina Japaridze, who was married to someone else.
-- **State Silk Museum** (https://geotreo.app/en/place/silk-museum/) | Places · 6 Tsabadze Street · 11-18 (closed: вс, пн): Thousands of silk cocoons tucked inside 19th-century cabinets, all that remains of the Caucasus Sericulture Station.
-- **Mushtaidi Garden** (https://geotreo.app/en/place/mushtaidi-garden/) | Places · Aghmashenebeli Avenue, by Dinamo Stadium: An old park with creaky rides and a children's railway whose first train rolled out in 1935.
+- **Art Palace of Georgia** (https://geotreo.app/en/place/art-palace/) | Places · 6 Kargareteli Street · 11-17 (closed: пн): A Duke of Oldenburg fell for a married Georgian woman, ran off with her to Tiflis and built her a palace.
+- **State Silk Museum** (https://geotreo.app/en/place/silk-museum/) | Places · 6 Tsabadze Street · 11-18 (closed: вс, пн): A palace built for a caterpillar: silkworms and moths are molded right into the arches and columns.
+- **Mushtaidi Garden** (https://geotreo.app/en/place/mushtaidi-garden/) | Places · Aghmashenebeli Avenue, by Dinamo Stadium: Legend says a Persian cleric planted this garden for his late Georgian wife. Later it got a children's railway.
   Rides and the little train usually shut down in cold weather.
-- **Boris Paichadze Dinamo Arena** (https://geotreo.app/en/place/dinamo-arena/) | Places · Didube: Georgia's flagship 1976 stadium seating nearly 55,000. On national team nights you can hear the roar halfway across town.
-- **Dezerter Bazaar** (https://geotreo.app/en/place/dezerter-bazaar/) | Places · Tsinamdzgvrishvili Street, by Station Square · 7-17: Tbilisi's liveliest produce market: barrels of pickles, fresh sulguni cheese, churchkhela, and spices sold by weight.
+- **Boris Paichadze Dinamo Arena** (https://geotreo.app/en/place/dinamo-arena/) | Places · Didube: Liverpool lost 3-0 here in 1979. They say there were twice as many people in the stands as there are seats today.
+- **Dezerter Bazaar** (https://geotreo.app/en/place/dezerter-bazaar/) | Places · Tsinamdzgvrishvili Street, by Station Square · 7-17: The market is named after deserters: this is where they sold off their uniforms and rifles.
 - **Museum of the History of Georgian Medicine** (https://geotreo.app/en/place/medicine-museum/) | Places · 51 Uznadze Street · 11-18 (closed: пн): Trephined skulls, vintage surgical gear, and herbal manuscripts from the days before MRI machines.
 - **Kote and Soso Tsereteli House Museum** (https://geotreo.app/en/place/tsereteli-house-museum/) | Places · 2 Uznadze Street · 10-18: The apartment of a scholar and his painter son, executed after the 1983 attempt to hijack a plane out of the USSR.
 - **Ilia Chavchavadze House Museum** (https://geotreo.app/en/place/ilia-chavchavadze-museum/) | Places · 7 Ivane Javakhishvili Street · 10-18 (closed: вт): Where Ilia Chavchavadze lived from 1888 to 1901, hosting thinking Tiflis every Thursday evening.
 - **Galaktion Tabidze Bridge** (https://geotreo.app/en/place/galaktion-bridge/) | Places · Between Marjanishvili and Vera: Formerly Vera Bridge, offering clear views of both the balcony-lined riverbank and Mtatsminda's TV tower.
 - **Political Education House Mosaic** (https://geotreo.app/en/place/political-education-mosaic/) | Places · 61 Aghmashenebeli Avenue: A 1978 Zurab Tsereteli mosaic on a building that once taught Marxism and now houses offices.
-- **Kukia Cemetery** (https://geotreo.app/en/place/kukia-cemetery/) | Places · Kukia, Norio Ascent: An overgrown hillside above the city where all of old Tiflis's communities rest side by side. Pirosmani is buried somewhere here too.
-- **Didube Pantheon** (https://geotreo.app/en/place/didube-pantheon/) | Places · Didube, Tsereteli Avenue: The pantheon without tour buses: painters David Kakabadze and Elene Akhvlediani, and filmmaker Tengiz Abuladze.
+- **Kukia Cemetery** (https://geotreo.app/en/place/kukia-cemetery/) | Places · Kukia, Norio Ascent: Pirosmani is buried somewhere on this slope. Nobody knows where.
+- **Didube Pantheon** (https://geotreo.app/en/place/didube-pantheon/) | Places · Didube, Tsereteli Avenue: The Soviets ordered this cemetery demolished, then turned it into a place of honour.
 - **Expo Georgia** (https://geotreo.app/en/place/expo-georgia/) | Places · Didube, 118 Tsereteli Avenue: Georgia's 1960s answer to VDNKh: modernist pavilions, ponds, and mosaics pairing cosmonauts with grape harvests.
 - **Peace Cathedral** (https://geotreo.app/en/place/peace-cathedral/) | Places · Didube, 6 Spiridon Kedia Street: A Baptist church that opened its roof to a mosque and a synagogue as well, and made it work.
 - **Eliava Market** (https://geotreo.app/en/place/eliava-market/) | Places · Didube, embankment: A whole town built of hardware: bolts by the kilo, old Volga doors, plumbing valves, and mechanics who can fix anything.
 - **Lotkin Hill Monument** (https://geotreo.app/en/place/lotkin-monument/) | Places · Nadzaladevi, Khudadov Street: A 40-meter concrete stump of an unfinished Soviet monument that local rock climbers claimed for themselves.
 - **Vake Park** (https://geotreo.app/en/place/vake-park/) | Places · Vake, Chavchavadze Avenue: A leafy park tucked against a wooded ridge: plane trees and strollers down below, and the forest trail to Turtle Lake up top.
-- **Turtle Lake** (https://geotreo.app/en/place/turtle-lake/) | Places · Above Vake: A wooded hilltop lake above Vake: a ten-minute loop around the shore with Saburtalo spread out below.
-- **Mziuri Park** (https://geotreo.app/en/place/mziuri-park/) | Places · Vake, Chavchavadze Avenue: A gorge park dreamed up by writer Nodar Dumbadze as a children's city right in the middle of Vake.
+- **Turtle Lake** (https://geotreo.app/en/place/turtle-lake/) | Places · Above Vake: A landslide made this lake, and the turtles that lived here gave it a name.
+- **Mziuri Park** (https://geotreo.app/en/place/mziuri-park/) | Places · Vake, Chavchavadze Avenue: A novelist dreamed of a Georgian Disneyland and got it built in a ravine right below a big avenue.
 - **Cube in Context** (https://geotreo.app/en/place/cube-in-context/) | Places · Vake, Mziuri Park: A stark white cube in Mziuri Park: a former cable-car station reborn as a gallery, media library, and coffee bar.
 - **Round Garden and The Little Prince** (https://geotreo.app/en/place/round-garden-vake/) | Places · Vake, Abashidze Street: A circular pocket park with a fountain where the Little Prince has watched over his rose since 1999.
 - **TSU Building 1** (https://geotreo.app/en/place/tsu-first-building/) | Places · Vake, 1 Chavchavadze Avenue: A 1906 noble gymnasium where Georgia's first university opened its doors in 1918.
 - **Baia Gallery** (https://geotreo.app/en/place/baia-gallery/) | Places · Vake, 68 Razmadze Street · 12-19 (closed: пн): An intimate gallery of Georgian painting and graphic art tucked on a quiet street near Vake Park.
-- **Tbilisi Zoo (Old)** (https://geotreo.app/en/place/tbilisi-zoo/) | Places · Heroes Square, Kostava Street · 10-19: The Vere Gorge zoo that survived the 2015 flood, when Begi the hippo famously strolled through city traffic.
+- **Tbilisi Zoo (Old)** (https://geotreo.app/en/place/tbilisi-zoo/) | Places · Heroes Square, Kostava Street · 10-19: In 2015 a river let the animals out into the city. One penguin turned up at the border with Azerbaijan.
 - **New Tbilisi Zoo: Caucasian Exposition** (https://geotreo.app/en/place/new-tbilisi-zoo/) | Places · By Tbilisi Sea, end of Khudadov Street · 11-19: The first section of the new zoo on the hills above Tbilisi Sea, showcasing Caucasus wildlife in roomy enclosures.
 - **Tbilisi Sports Palace** (https://geotreo.app/en/place/tbilisi-sports-palace/) | Places · Saburtalo, 26 May Square: A 1961 concrete dome in the heart of Saburtalo where basketball games and touring bands packed the stands for decades.
 - **Technical University Metro Mosaics** (https://geotreo.app/en/place/technical-university-metro/) | Places · Saburtalo, metro · 6-24: A 1979 station anchored by two towering Soviet murals: "Labor and Learning" and "Sport and Art."
 - **Fire Station Mosaic** (https://geotreo.app/en/place/saburtalo-fire-mosaic/) | Places · Saburtalo, 6 Tsintsadze Street: Givi Kervalishvili's 1977-1978 Soviet mosaic stretching across the facade of an active fire station.
 - **National Archives Exhibition** (https://geotreo.app/en/place/national-archives-gallery/) | Places · Saburtalo, 1 Vazha-Pshavela Avenue · 10-20 (winter 11-19, closed: пн): Original Georgian documents and archival photographs inside the National Archives building, with free admission.
-- **Nutsubidze Skybridge** (https://geotreo.app/en/place/nutsubidze-skybridge/) | Places · Saburtalo, Nutsubidze Street: Three 1970s Soviet high-rises stepped up a hillside and stitched together by skybridges on the 14th floor.
-- **Bank of Georgia Headquarters** (https://geotreo.app/en/place/bank-of-georgia-hq/) | Places · Saburtalo, 29a Gagarin Street: The 1975 Ministry of Highway Construction: concrete bars stacked crisscross so a forest can keep growing underneath.
-- **Former Museum of Archaeology** (https://geotreo.app/en/place/archaeology-museum-digomi/) | Places · Dighomi: A 1988 concrete sarcophagus crowning a hill in Dighomi: the museum shut down, yet the monument stayed put.
+- **Nutsubidze Skybridge** (https://geotreo.app/en/place/nutsubidze-skybridge/) | Places · Saburtalo, Nutsubidze Street: An apartment block instead of stairs: you walk in at the bottom and out on the hilltop, through the 14th floor.
+- **Bank of Georgia Headquarters** (https://geotreo.app/en/place/bank-of-georgia-hq/) | Places · Saburtalo, 29a Gagarin Street: The architect was his own client. So nobody stopped him from building a forest out of concrete.
+- **Former Museum of Archaeology** (https://geotreo.app/en/place/archaeology-museum-digomi/) | Places · Dighomi: They made a museum of antiquities out of water tanks.
 - **University-Bagebi Cable Car** (https://geotreo.app/en/place/bagebi-ropeway/) | Places · Saburtalo, University Street · 8-20: A commuter cable car for students: four minutes gliding over the Vere Gorge to Bagebi's concrete dorm towers.
 - **Lisi Lake** (https://geotreo.app/en/place/lisi-lake/) | Places · Above Saburtalo: A steppe lake on a breezy plateau ringed by a flat 3 km loop where Tbilisi jogs, bikes, and walks its dogs.
-- **Tbilisi Sea** (https://geotreo.app/en/place/tbilisi-sea/) | Places · Northeast Tbilisi: A sprawling reservoir on the edge of town where the only salty thing is your bag of chips, yet the sunsets feel coastal.
+- **Tbilisi Sea** (https://geotreo.app/en/place/tbilisi-sea/) | Places · Northeast Tbilisi: Three salt lakes lie at the bottom of this sea. They were flooded in the 1950s so the city could drink.
   Worth swimming from June to September; the rest of the year is for walks only.
 - **Gardenia Shevardnadze** (https://geotreo.app/en/place/gardenia-shevardnadze/) | Places · 138 Khudadov Street · 10-18 (closed: пн): A flower garden and nursery planted by Zurab Shevardnadze on the outskirts, complete with herbs and a tiny cafe.
   Usually closed in January and February.
@@ -164,15 +164,17 @@ Full index: https://geotreo.app/llms.txt | Language digest: https://geotreo.app/
   The climb can ice over in winter.
 - **Azeula (Kojori) Fortress** (https://geotreo.app/en/place/azeula-fortress/) | Places · Kojori: Clifftop ruins above Kojori: a narrow staircase to the tower and the rolling hills of Kvemo Kartli in every direction.
   Icy steps and fierce winds in winter.
-- **Betania Monastery** (https://geotreo.app/en/place/betania-monastery/) | Places · Vere Gorge, past Kojori: A 12th-13th-century church hidden deep in the woods, holding a rare lifetime fresco of Queen Tamar.
+- **Betania Monastery** (https://geotreo.app/en/place/betania-monastery/) | Places · Vere Gorge, past Kojori: Queen Tamar was found in the woods: a prince cleaned the wall of a ruined church, and there she was, looking at him.
   Rain and winter snow turn the forest track muddy, and snow isn't always cleared.
 - **Kiketi and Forest Viewpoint** (https://geotreo.app/en/place/kiketi/) | Places · Kiketi: A pine-scented summer village where Tbilisi escapes July heat, paired with a cliff edge overlooking forested ridges.
 - **Tskneti** (https://geotreo.app/en/place/tskneti/) | Places · Tskneti: Former dachas of the Soviet elite: tall garden walls, pine trees, and cool mountain air just up the road from Vake.
 - **Okrokana** (https://geotreo.app/en/place/okrokana-viewpoint/) | Places · Okrokana, behind Mtatsminda: A hillside village perched straight above downtown: vegetable patches, sleepy dogs, and Tbilisi spread far below.
 - **Shavnabada Monastery** (https://geotreo.app/en/place/shavnabada-monastery/) | Places · Mount Shavnabada, southeast: A monastery on a bare hilltop where monks make their own qvevri wine and sell it right from the cellar.
-- **Palace of Rituals (Wedding Palace)** (https://geotreo.app/en/place/wedding-palace/) | Places · Ortachala, 21 Bochorma Street: A 1984 Soviet wedding hall by architect Victor Jorbenadze that looks like a cathedral beamed in from another planet.
-- **Mukhatgverdi Ritual Complex** (https://geotreo.app/en/place/mukhatgverdi-complex/) | Places · Mukhatgverdi Cemetery, toward Mtskheta: Two stark 1974 concrete crematorium towers that were completed yet never fired up once.
+- **Palace of Rituals (Wedding Palace)** (https://geotreo.app/en/place/wedding-palace/) | Places · Ortachala, 21 Bochorma Street: A Soviet wedding hall where the singer of Deep Purple renewed his vows. Then an oligarch bought it to live in.
+- **Mukhatgverdi Ritual Complex** (https://geotreo.app/en/place/mukhatgverdi-complex/) | Places · Mukhatgverdi Cemetery, toward Mtskheta: Nobody was ever cremated in this crematorium, but it did serve lunch.
 - **Dighomi Forest Park** (https://geotreo.app/en/place/digomi-forest-park/) | Places · Dighomi: Old trees and long shady trails beside the river, built for morning runs rather than sightseeing photos.
+- **Secret Tunnel under Abanotubani** (https://geotreo.app/en/place/leghvtakhevi-tunnel/) | Places · Abanotubani: Everyone photographs the bathhouse domes and walks on by. From here you can go underground and come out right at the Kura.
+- **Apple of Love** (https://geotreo.app/en/place/apple-of-love/) | Places · MoMA courtyard, Rustaveli Avenue · 11-18 (closed: вт): An apple as tall as a three-storey house. There's a little door in its side, and behind it 145 scenes that explain why they got thrown out of Eden.
 
 ## Activities (79)
 - **Private Room at Chreli Abano** (https://geotreo.app/en/place/bath-chreli-abano-room/) | Activities (activity) · Abanotubani · 130-600 ₾ per room/hour · 09-23: The famous blue-tiled bathhouse dressed like a madrasa, hiding eleven private rooms with steaming hot and cold plunge pools.
@@ -191,7 +193,7 @@ Full index: https://geotreo.app/llms.txt | Language digest: https://geotreo.app/
 - **Soviet Tbilisi in 90 Minutes** (https://geotreo.app/en/place/tour-soviet-tbilisi-short/) | Activities (tour) · Rustaveli Avenue · tip-based, usually 30-50 ₾: Propaganda, informers, purges, and thieves-in-law: the Tbilisi never printed on souvenir postcards.
 - **Guided Street Art Walk** (https://geotreo.app/en/place/tour-street-art-chugureti/) | Activities (tour) · Chugureti · 80-95 ₾: Over a hundred murals, stencils, and tags with all the stories behind them: who painted it, who buffed it out, and what sparked the debate.
 - **Taste Your Way Through Dezerter Bazaar** (https://geotreo.app/en/place/tour-dezerter-food/) | Activities (tour) · Dezerter Bazaar · 100-210 ₾: Smoked sulguni, fresh churchkhela, chacha from plastic jugs, and market vendors determined never to let you leave hungry.
-- **Polyphonic Singing at Anchiskhati** (https://geotreo.app/en/place/anchiskhati-polyphony/) | Activities (activity) · Shavteli Street · free: Sunday liturgy inside Tbilisi's oldest church: a three-part choir filling the stone nave with zero mics or stage.
+- **Polyphonic Singing at Anchiskhati** (https://geotreo.app/en/place/anchiskhati-polyphony/) | Activities (activity) · Shavteli Street · free: In 1977 a three-voice Georgian song was launched into space. On Earth, you can hear singing like it here.
   Sundays only. This is a religious service, not a concert: cover shoulders and knees, women wear a headscarf.
 - **Show at Gabriadze Marionette Theatre** (https://geotreo.app/en/place/gabriadze-puppet-show/) | Activities (activity) · Shavteli Street · 50-120 ₾: Hand-sized puppets that move grown-ups to tears. Everyone snaps the leaning tower outside, yet few make it through the theater door.
   The troupe tours abroad often: check the playbill before locking flights.
@@ -273,9 +275,10 @@ Full index: https://geotreo.app/llms.txt | Language digest: https://geotreo.app/
 - **Tbilisi International Film Festival** (https://geotreo.app/en/place/event-tbilisi-film-festival/) | Activities (event) · Vera · ticketed: A cozy week of indie cinema at Amirani when dusk hits at 17:00: up to eighty films, debuting new Georgian features first.
 - **New Year Village & Rustaveli Lights** (https://geotreo.app/en/place/event-tbilisi-new-year-village/) | Activities (event) · First Republic Square · entry and ice rink free: The city's main Christmas tree, holiday stalls, ice rink, and concerts beneath a canopy of lights draping all of Rustaveli. You only feel the cold once your mulled wine runs out.
 
-## Food (212)
+## Food (213)
 - **Cafe Dante** (https://geotreo.app/en/place/cafe-dante/) | Food · Sololaki · ₾₾: The second floor of an apartment building: like an old Tbilisi home, with tables out on the balconies.
-- **Barbarestan** (https://geotreo.app/en/place/barbarestan/) | Food · Aghmashenebeli Avenue · ₾₾₾: They cook from a 19th-century Georgian cookbook.
+- **Cafe Palermo** (https://geotreo.app/en/place/cafe-palermo/) | Food · Avlabari · ₾ · 10-22: Grandma Victoria's home cooking: you walk in for a meal and end up a guest.
+- **Barbarestan** (https://geotreo.app/en/place/barbarestan/) | Food · Aghmashenebeli Avenue · ₾₾₾: This restaurant found its menu at a flea market.
 - **Shavi Lomi** (https://geotreo.app/en/place/shavi-lomi/) | Food · Chugureti · ₾₾: The "Black Lion" in an old Chugureti house: Georgian food with a new twist.
 - **Cafe Littera** (https://geotreo.app/en/place/cafe-littera/) | Food · Sololaki · ₾₾₾: A restaurant in the garden of the Writers' House of Georgia: one of the prettiest courtyards in Tbilisi.
 - **Salobie Bia** (https://geotreo.app/en/place/salobie-bia/) | Food · Rustaveli Avenue · ₾: A tiny cafe by the Rustaveli Theater, cooking Imeretian style.
@@ -283,7 +286,7 @@ Full index: https://geotreo.app/llms.txt | Language digest: https://geotreo.app/
 - **Pasanauri** (https://geotreo.app/en/place/pasanauri/) | Food · Rustaveli Avenue · ₾: This is where you come for khinkali.
 - **Sakhachapure №1** (https://geotreo.app/en/place/sakhachapure-1/) | Food · Rustaveli Avenue · ₾: Khachapuri of every kind.
 - **Machakhela** (https://geotreo.app/en/place/machakhela/) | Food · Old Town · ₾: Adjarian food: simple, filling, cheap.
-- **Lagidze Waters** (https://geotreo.app/en/place/lagidze/) | Food · Orbeliani Square · ₾: The famous syrup lemonades, made to a recipe from 1887.
+- **Lagidze Waters** (https://geotreo.app/en/place/lagidze/) | Food · Orbeliani Square · ₾: This lemonade was invented by a pharmacist's apprentice who started work at fourteen.
 - **Funicular Restaurant** (https://geotreo.app/en/place/funicular-restaurant/) | Food · Mtatsminda · ₾₾₾: At the top of Mtatsminda: all of Tbilisi at your feet.
 - **Tsiskvili** (https://geotreo.app/en/place/tsiskvili/) | Food · Outskirts · ₾₾: A huge restaurant with a water mill and Georgian dancing.
 - **Fabrika Courtyard** (https://geotreo.app/en/place/fabrika-yard/) | Food · Chugureti · ₾: The yard of a former factory, ringed with cafes and bars.

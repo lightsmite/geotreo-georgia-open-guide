@@ -1,35 +1,152 @@
 # Shida Kartli (Geotreo - en)
 
 URL: https://geotreo.app/en/region/shida-kartli/
-Gori and the ancient caves of Uplistsikhe. (9 places)
+Gori, the cave town of Uplistsikhe, the wine of kings in Ateni and monasteries in the forest. (58 places)
 Full index: https://geotreo.app/llms.txt | Language digest: https://geotreo.app/llms-en.txt
 
+## Areas of the region
+- Gori: https://geotreo.app/en/region/shida-kartli/gori/ (23)
+- Ateni and Uplistsikhe: https://geotreo.app/en/region/shida-kartli/ateni-uplistsikhe/ (7)
+- Kaspi: https://geotreo.app/en/region/shida-kartli/kaspi/ (15)
+- Surami, Khashuri and Kareli: https://geotreo.app/en/region/shida-kartli/surami-kareli/ (13)
+
 ## Transport
-- From Tbilisi: From Didube to Gori 1-1.5 hours, 5-7 ₾, every 15-20 minutes. A train from Central Station a couple of times a day, from 2 ₾.
-- From Gori: A taxi to Uplistsikhe and Ateni takes 15-20 minutes. Agree on waiting time up front.
-- Getting back: The last marshrutka to Tbilisi is around 19:30.
-- Where to stay: A day from Tbilisi is enough. If you want wine in Ateni, stay over in Gori.
+- From Tbilisi: From Didube to Gori 1-1.5 hours, 5-7 ₾, every 15-20 minutes. The 7 ₾ minivans go straight to the center, to the Public Service Hall; the 5 ₾ marshrutkas often stop at the bus station 2-3 km away. A train from Central Station a couple of times a day, from 2 ₾.
+- From Gori: To Uplistsikhe and Ateni it's 15-20 minutes by taxi. Agree on the waiting time up front. Around town a taxi is 3-5 ₾; Bolt works, but there are few cars.
+- Getting back: The last marshrutka to Tbilisi is around 19:30, and on Sunday evenings seats run out sooner. Plan B: the train at about 22:15.
+- Kaspi, Surami and Kareli: You can't see Rkoni, Kvatakhevi, Bateti or Biisi without a car: rent one or hire a driver for the day. Surami and Tsromi fit nicely on the way from Tbilisi to Kutaisi or Borjomi.
+- Safety: The South Ossetia line runs north of Gori. Official advice says not to cross it and not to go right up to it: it is often unmarked, people who cross are detained, and there is unexploded ordnance in the ground. Gori, Uplistsikhe, Ateni and the south of the region are not affected. Nothing in this guide is closer than 5 km to the line.
+- When to go: Best from April to June and in September-October. Uplistsikhe has no shade in summer, so come in the morning. In fall Gori has its apples, and the woods around Rkoni and Bateti turn gold.
+- Where to stay: A day from Tbilisi is enough for Gori and Uplistsikhe. If you want wine in Ateni, sleep in Gori; for Rkoni and Garikula, Kaspi is handier.
 
-## Places (4)
-- **Uplistsikhe** (https://geotreo.app/en/place/uplistsikhe/) | Places · Shida Kartli · 10-19 (winter 10-17) · From Tbilisi: 1 h 30 min: A whole cave city carved right into the rock.
+## Places (27)
+- **Uplistsikhe** (https://geotreo.app/en/place/uplistsikhe/) | Places · Shida Kartli · 10-19 (winter 10-17) · From Tbilisi: 1 h 30 min: In one cave they carved a wooden ceiling out of solid rock, log by log. It doesn't hold anything up.
   Marshrutka (5-7 ₾ + 15-40 ₾): From Didube to Gori 1-1.5 hours, 5-7 lari, every 15-20 minutes. From there about 15 minutes by taxi, 15-40 lari there and back with waiting. The last one to Tbilisi is around 19:30. It takes the whole day. | With a driver for the day (150-200 ₾): A driver for the day from Tbilisi, roughly 150-200 lari per car: Uplistsikhe and Mtskheta together.
-- **Ateni Sioni** (https://geotreo.app/en/place/ateni-sioni/) | Places · Ateni · From Tbilisi: 1 h 40 min: A 7th-century church on the edge of a gorge, with Atenuri wine made all around. Inside are 11th-century frescoes: don't skip them. Quiet family wineries all around.
+- **Ateni Sioni** (https://geotreo.app/en/place/ateni-sioni/) | Places · Ateni · From Tbilisi: 1 h 40 min: The builder signed this Georgian church right on the wall, in Armenian: "I, Todosak." Inside are 11th-century frescoes: don't skip them. Quiet family wineries all around.
   Marshrutka (1-2 ₾): From the market in Gori to Didi Ateni about 25 minutes, around 1-2 lari, the last ones around 17:00-18:00. Didube to Gori is 5-7 lari. | Taxi (15-20 ₾): 15-20 minutes from central Gori, about 15-20 lari one way. Agree on waiting time up front.
-- **Gori Fortress** (https://geotreo.app/en/place/gori-fortress/) | Places · Gori · From Tbilisi: 1 h 27 min: Walls on a hill in the middle of Gori, with a ring of bronze warriors at the foot. Free entry. Go up for sunset: that's when the light on the valley is softest.
+- **Gori Fortress** (https://geotreo.app/en/place/gori-fortress/) | Places · Gori · From Tbilisi: 1 h 27 min: Nine months of siege failed, so the attackers pretended to leave for Lent. Free entry. Go up for sunset: that's when the light on the valley is softest.
   Marshrutka (5-7 ₾): From Didube to Gori 1-1.5 hours, 5-7 lari, from 7:30 to 19:30. From the center to the hill is a 10-15 minute walk. | Train (2-12 ₾): A couple of trains a day from Tbilisi Central Station, about 1-1.5 hours, 2 to 12 lari.
-- **Kintsvisi Monastery** (https://geotreo.app/en/place/kintsvisi-monastery/) | Places · Kareli · From Tbilisi: 2 h 15 min: A 13th-century monastery in the woods, where a blue angel in a fresco looks right at you. Women need a headscarf and a skirt, men long pants. The last stretch is a mountain road, better in dry weather.
+- **Kintsvisi Monastery** (https://geotreo.app/en/place/kintsvisi-monastery/) | Places · Kareli · From Tbilisi: 2 h 15 min: The blue around this angel was made from a rare and costly stone, lapis lazuli. Women need a headscarf and a skirt, men long pants. The last stretch is a mountain road, better in dry weather.
   Taxi (60-80 ₾): About 40 minutes each way from Gori, roughly 60-80 lari with waiting. | Train: The local train from Tbilisi to Kareli takes about 2 hours, a few lari, then 11 km by taxi from the station. Trains are rare; check the return train in advance.
+- **Stalin Museum** (https://geotreo.app/en/place/stalin-museum-gori/) | Places · Gori · 10-18 (winter 10-17) · From Tbilisi: 1 h 15 min: A museum where what matters most is what goes unsaid: columns, velvet, busts and one small room about the repressions. Take a ticket with a guide and ask direct questions: since 1957 the museum has praised a dictator, and his victims got a single room. The whole complex with the carriage is 15 ₾, the halls and the house 10 ₾, the carriage alone 5 ₾, students 5 ₾.
+  Walk: Stalin Avenue, the very center of Gori. | Marshrutka (minibus) (5-7 ₾): From Didube to Gori 1-1.5 hours, 5-7 lari, the last one back around 19:30.
+- **Gori Historical and Ethnographic Museum** (https://geotreo.app/en/place/gori-ethnographic-museum/) | Places · Gori · 10-17 (closed: пн) · From Tbilisi: 1 h 15 min: While everyone lines up for Stalin, an ancient clay deer that people drank wine from sits bored two steps away. Look for the old deer-shaped vessel, a real burial and the coins. A ticket is about 5 ₾, and there's almost nobody here.
+  Walk: In the center of Gori, a couple of minutes from the Stalin Museum.
+- **Great Patriotic War Museum** (https://geotreo.app/en/place/gori-war-museum/) | Places · Gori · 10-17 (closed: вс, пн) · From Tbilisi: 1 h 15 min: Letters from the front, and at the end of the hall August 2008: a war that Gori doesn't know from books. A ticket is about 3 ₾, a guide 10 ₾ more and worth it: most labels are in Georgian and Russian.
+  Walk: Stalin Avenue, five minutes from the Stalin Museum.
+- **The brick old town** (https://geotreo.app/en/place/gori-old-town/) | Places · Gori · From Tbilisi: 1 h 20 min: Below the fortress is what the earthquake spared: brick patterns, carved balconies and not a single line. Walk along Tsereteli and Castelli streets. On Gogebashvili Square find the panel of 1,001 painted tiles: the alphabet, carpets and a blue tablecloth are hidden in it.
+  Walk: At the foot of Gori Fortress, 10 minutes from Stalin Avenue.
+- **Gagosh's barbed wire mural** (https://geotreo.app/en/place/gagosh-mural-gori/) | Places · Gori · From Tbilisi: 1 h 15 min: A grandfather, a granddaughter, wire and red apples: the most honest picture in Gori isn't in a museum. Look at the girl's hands: she's holding scissors. The same wall and Stalin Avenue still carry shrapnel marks from 2008.
+  Walk: 47 Chavchavadze Avenue, just around the corner from Stalin Avenue.
+- **Damchkeri Waterfall** (https://geotreo.app/en/place/damchkeri-waterfall/) | Places · Ateni · From Tbilisi: 1 h 45 min: A small forest waterfall two kilometers from Ateni Sioni: the best dessert after frescoes. There's plenty of water in spring; by the end of summer it can almost dry up. There's a picnic spot next to it: buy bread, cheese and wine in Ateni.
+  Walk: From Ateni Sioni about 2 km up the gorge. | Taxi: About 13 km from Gori, ask the driver to wait.
+- **Biisi Waterfall** (https://geotreo.app/en/place/biisi-waterfall/) | Places · Biisi · From Tbilisi: 2 h 15 min: In summer people swim under it; in winter it freezes and they climb it with ice axes. The trail is about 4 km with river crossings: bring spare shoes. After rain the water rises, so don't go. Get on the ice only with experience and gear.
+  By car: From Gori through Ateni up the Tana gorge to Biisi village, then on foot.
+  In spring and after rain the crossings get dangerous.
+- **Rkoni Monastery and Tamar's Bridge** (https://geotreo.app/en/place/rkoni-monastery/) | Places · Rkoni · From Tbilisi: 2 h: In 1905, out here in the woods, people were secretly making explosives for the revolution. An easy walk, a kilometer and a half to two one way. Best in October. The bridge is narrow and humpbacked: don't jump on it, wet stone is slippery.
+  By car: About 2 hours from Tbilisi via Kaspi to Rkoni village, then on foot from the bridge over the Tedzami.
+- **Kvatakhevi Monastery** (https://geotreo.app/en/place/kvatakhevi-monastery/) | Places · Tsinarekhi · From Tbilisi: 1 h 20 min: They say a scrap of the Virgin Mary's robe is hidden beneath this church. In fall the slopes around it burn red. It's a working monastery: cover shoulders and knees. There are plenty of barbecue meadows along the way.
+  By car: From Tbilisi about 50 km to Tsinarekhi, then about 10 km more on a dead-end dirt road.
+  After rain or snow the dirt road is hard going for a regular car.
+- **Ertatsminda Cathedral** (https://geotreo.app/en/place/ertatsminda-cathedral/) | Places · Ertatsminda · From Tbilisi: 1 h 20 min: The head of a young man lies buried here. The shah had him killed to punish his father. Easy to combine in one day with Garikula and Rkoni: they're in neighboring valleys.
+  By car: About 20 minutes south of Kaspi, in Ertatsminda village.
+- **Art Villa Garikula** (https://geotreo.app/en/place/art-villa-garikula/) | Places · Garikula · From Tbilisi: 1 h 10 min: A Polish engineer built an estate for his wife, and artists turned it into the strangest place in Kartli. It's a residency, not a museum with a ticket desk: write before you come so they open the gate. It's liveliest during the Fest i Nova festival in fall.
+  By car: About 60 km from Tbilisi; turn south off the E60 at Kaspi.
+- **Maghalaant: church and towers** (https://geotreo.app/en/place/maghalaant-church/) | Places · Tsinarekhi · From Tbilisi: 1 h 5 min: The family seat of the Maghaladze princes: a church with turquoise stone, towers and not a soul around. Everyone flies past on the way to Kvatakhevi. Stop for twenty minutes: the oldest church here is nine centuries old.
+  By car: On the way to Kvatakhevi, by Tsinarekhi village.
+- **Kaspi rock-cut tombs** (https://geotreo.app/en/place/kaspi-rock-tombs/) | Places · Kaspi · From Tbilisi: 1 h 5 min: The only necropolis in Georgia cut into rock, and hardly anyone but the neighbors knows about it. There were up to thirty tombs; four survive intact. No signs or railings, and don't climb in: the rock crumbles.
+  By car: Right by Kaspi, the last meters on foot with a map.
+- **Samtavisi Cathedral** (https://geotreo.app/en/place/samtavisi-cathedral/) | Places · Samtavisi · From Tbilisi: 50 min: The dome of this cathedral fell. A king's daughter put it back and signed the wall. Pull off the highway for half an hour and go straight back to it. The best light on the carved facade is in the morning.
+  By car: From the E60 at Igoeti a few minutes north, and back the same way.
+  The South Ossetia line is about 5 km away, and official advice is not to go right up to it. You can visit the cathedral, but don't drive further north and don't wander the fields: the line is often unmarked, and people who cross it are detained.
+- **Ivane Javakhishvili House Museum** (https://geotreo.app/en/place/khovle-javakhishvili-museum/) | Places · Khovle · From Tbilisi: 1 h 30 min: This estate was the home and workplace of the historian who founded Tbilisi University and ended up on the 5 lari note. It's a village museum: call before you go or ask for the caretaker in the village, it may be closed.
+  By car: Khovle village, about 40 minutes from Gori.
+- **Surami Fortress** (https://geotreo.app/en/place/surami-fortress/) | Places · Surami · From Tbilisi: 1 h 50 min: Legend says the walls kept falling until a young man named Zurab was walled up inside alive. Parajanov made a film about it. Watch the film the night before and the small fortress will feel huge. The drops aren't fenced: hold kids by the hand. Look for the path up between the houses, it's easy to miss.
+  By car: Surami is just off the E60, a handy stop between Tbilisi and Kutaisi. | Taxi: About 10 minutes from Khashuri.
+- **Lesya Ukrainka Museum** (https://geotreo.app/en/place/lesya-ukrainka-museum/) | Places · Surami · 10-17 (closed: пн) · From Tbilisi: 1 h 50 min: In the summer of 1913 Lesya Ukrainka was brought to Surami gravely ill and died within days. The town still remembers her. The museum has been open since 1952, with a small park and a monument by Tamara Abakelia next to it. Closed Mondays.
+  Walk: 2 Guramishvili Street, Surami. | Taxi: About 10 minutes from Khashuri.
+- **Tsromi Church** (https://geotreo.app/en/place/tsromi-church/) | Places · Tsromi · From Tbilisi: 1 h 45 min: Two deep notches in the back wall of this church were copied all over Georgia. Built in 626-635, earlier than most of the churches people come to Georgia for. An easy detour off the highway between Gori and Khashuri.
+  By car: Turn south off the E60 between Gori and Khashuri, across the Mtkvari to Tsromi village.
+- **Urbnisi Sioni** (https://geotreo.app/en/place/urbnisi-sioni/) | Places · Urbnisi · From Tbilisi: 1 h 35 min: This was the kingdom's second city, until it was pelted with catapult stones and burned. Some of the oldest inscriptions in Georgian letters are on its walls. Ruisi, with another ancient cathedral, is close: see both in one go.
+  By car: About 20 minutes west of Gori on the highway, then south to Urbnisi. | Taxi: From Gori, best together with Ruisi. Agree on the waiting time up front.
+- **Ruisi Cathedral** (https://geotreo.app/en/place/ruisi-cathedral/) | Places · Ruisi · From Tbilisi: 1 h 35 min: The cathedral was rebuilt in the 8th, 11th and 15th centuries, and the walls show whose hand is whose. One of the churches where David the Builder called a council in 1103 and put the Church in order. It's right in the village; there's no reason to drive further north.
+  By car: By the E60, about 20 minutes west of Gori.
+- **Bateti Lake** (https://geotreo.app/en/place/bateti-lake/) | Places · Dzama gorge · From Tbilisi: 2 h 30 min: A landslide blocked a stream and accidentally made the most beautiful lake in Kartli. The last 3 km are on foot. No swimming or fishing: a rare newt lives in the water. In fall you see the forest twice, on the slopes and in the lake.
+  By car: From Kareli about 23 km up the Dzama gorge, then 3 km on foot from the end of the asphalt.
+  In winter the lake freezes and snow covers the trail.
+- **Samtsevrisi Fortress** (https://geotreo.app/en/place/samtsevrisi-fortress/) | Places · Samtsevrisi · From Tbilisi: 1 h 45 min: A big tower above the Mtkvari that thousands see from the highway and two people a week walk up to. Five building layers, going back to the early Middle Ages. These are ruins without railings: don't climb the walls.
+  By car: West of Samtsevrisi village, about half an hour from Gori. The last climb is on foot.
+  The South Ossetia line is about 10 km away and official advice is to stay well clear of it: see the fortress, go back to the highway and don't turn north.
+- **Dimitri Kipiani House Museum** (https://geotreo.app/en/place/kipiani-museum-kvishkheti/) | Places · Kvishkheti · From Tbilisi: 2 h 5 min: The summer house of a man who argued with an empire and became a saint. The house was restored recently. 32 Kipiani Street, closed Mondays. Easy on the way from Khashuri to Borjomi.
+  By car: About 15 minutes from Khashuri toward Borjomi, Kvishkheti village.
 
-## Food (3)
+## Activities (10)
+- **A walk around Gori with Zhana** (https://geotreo.app/en/place/gori-walking-tour/) | Activities (tour) · Gori · for tips · From Tbilisi: 1 h 15 min: Three hours to understand that Gori is more than a man with a mustache. Zhana lived through 2008 here and speaks for herself. Only with her can you get into the synagogue hidden in an apartment house; ask about it in advance.
+  Walk: Starts in the center of Gori; you'll get the spot once you book. | Marshrutka (minibus) (5-7 ₾): From Didube to Gori 1-1.5 hours, 5-7 lari, the last one back around 19:30.
+- **Soviet Gori by Lada** (https://geotreo.app/en/place/gori-soviet-car-tour/) | Activities (tour) · Gori · ask when you book · From Tbilisi: 1 h 15 min: An old car, mosaics, bas-reliefs and the home museum of a woman who still believes in Stalin. Zhana runs this one too, and local retirees do the driving: your money goes to them. Listen to everyone, you don't have to argue.
+  Walk: Starts in the center of Gori; you'll get the spot once you book.
+- **Giorgi Tatulashvili's ceramics** (https://geotreo.app/en/place/tatulashvili-ceramics/) | Activities (activity) · Gori · ask the master · 10-20 · From Tbilisi: 1 h 20 min: In the master's basement, clay deer and tiny maranis pour wine better than any bartender. It's a workshop, a shop and a museum in one, and the master will show you how to drink from his tricky vessels. Open 10 to 20; arrange a workshop by phone: +995 599 15 89 58.
+  Walk: 10 Egnate Ninoshvili Street, about ten minutes from the centre. The sign is small, so watch the house numbers.
+- **Vashli Festi, the apple festival** (https://geotreo.app/en/place/vashli-fest-gori/) | Activities (event) · Gori · From Tbilisi: 1 h 20 min: Gori finally celebrated not the mustache but the apples the whole country comes here for. It was held for the first time on October 30 - November 1, 2026 in the yard of Gori Inn. Whether it returns depends on how it went, so check for news. If the dates don't match, get your apples at the bazaar across the metal bridge.
+  Taxi (3-5 ₾): The yard of the Gori Inn hotel, about five minutes from the center.
+- **Rkoni-Kldekari trail** (https://geotreo.app/en/place/rkoni-kldekari-trail/) | Activities (trail) · Rkoni · free · From Tbilisi: 2 h: An old caravan road across Trialeti: a monastery, a bridge, a forest and a 9th-century fortress at the end. Fifteen kilometers and about six hours, so start early. It's one way: have a car meet you at the finish in Choliani. In winter only in a group and with gear.
+  By car: About 2 hours from Tbilisi via Kaspi to Rkoni village, then on foot from the bridge over the Tedzami.
+  In spring and after downpours the river in the gorge rises.
+- **Trail to Drisi Fortress** (https://geotreo.app/en/place/rkoni-drisi-trail/) | Activities (trail) · Chkopiani · free · From Tbilisi: 1 h 50 min: A fortress on a rock that's more honestly reached through the forest than by wrecking your suspension. 13 km and about five hours from Rkoni, with two old churches on the way. From Chkopiani village it's only a kilometer and a half to the fortress: that's the short version.
+  Walk: From Rkoni via Ikvi and Chachubeti to Chkopiani and the rock. | 4x4: Only a high four-wheel drive will make it to the foot of the rock.
+- **Tavkavta ruins** (https://geotreo.app/en/place/tavkavta-fortress-hike/) | Activities (trail) · Kvatakhevi · free · From Tbilisi: 1 h 20 min: Everyone goes to Kvatakhevi, and only a few climb the cliff above it. The trail isn't marked: download a map and don't go alone. Best in spring and fall, when the trees don't hide the view.
+  Walk: About two kilometers before Kvatakhevi Monastery, turn along the Kavtura River and climb to the ruins.
+- **Fest i Nova in Garikula** (https://geotreo.app/en/place/fest-i-nova/) | Activities (event) · Garikula · From Tbilisi: 1 h 10 min: Once a year artists take over an old estate and the village around it, and nobody minds. Contemporary art in the garden, the barn and the street. The seventeenth festival opened on October 3, 2026; watch Art Villa's announcements for the next dates.
+  By car: About 60 km from Tbilisi; turn south off the E60 at Kaspi.
+- **Horse riding at Palomino Ranch** (https://geotreo.app/en/place/palomino-ranch/) | Activities (activity) · Ferma · ask when you book · From Tbilisi: 40 min: Half an hour from Tbilisi, and instead of a traffic jam you see a horse's ears and a field to the horizon. There are rides of 1, 2, 4 and 6 hours and a lesson for the nervous. Be honest about how much you've ridden: they'll pick a calm horse.
+  By car: Ferma village, about 30-40 minutes from Tbilisi on the E60.
+  The South Ossetia line is about 8 km away, and official advice is to stay well clear of it. Ride only with the ranch's guide and don't go north on your own.
+- **Lesiaoba in Surami** (https://geotreo.app/en/place/lesiaoba-surami/) | Activities (event) · Surami · free · From Tbilisi: 1 h 50 min: Georgian third-graders recite poems in Ukrainian, and all of Surami listens. Lesya Ukrainka's day has been celebrated since 1952; in 2023 it fell in mid-October. Ask the museum for the exact date: +995 368 27 14 35.
+  Walk: Lesya Ukrainka Park by her museum, Guramishvili Street.
+
+## Food (12)
 - **KE&RA** (https://geotreo.app/en/place/kera-gori/) | Food · Gori · ₾ · From Tbilisi: 1 h 15 min: A former garage where the owner's family feeds you like one of their own. The owner's wife and mother-in-law do the cooking. Take your time and try the homemade chacha.
   Walk: 2 Moskovi St, in central Gori. | Marshrutka (5-7 ₾): From Didube to Gori 1-1.5 hours, 5-7 lari, the last one back around 19:30.
 - **Shin da Gori** (https://geotreo.app/en/place/shin-da-gori/) | Food · Gori · ₾₾ · From Tbilisi: 1 h 15 min: A courtyard in a Gori side street where people sing along to a piano in the evening. On a warm day sit in the courtyard. Get the local classics and a beer.
   Walk: 1 Rusudan Khorkadze St, in central Gori. | Marshrutka (5-7 ₾): From Didube to Gori 1-1.5 hours, 5-7 lari, the last one back around 19:30.
 - **Chinebuli** (https://geotreo.app/en/place/chinebuli-gori/) | Food · Gori · ₾ · From Tbilisi: 1 h 15 min: Simple food on Kutaisi Street, where people go for khinkali after the Stalin Museum. Quick and cheap: khinkali, mtsvadi, Adjarian khachapuri.
   Walk: Kutaisi Street, a 10-minute walk from the center. | Marshrutka (5-7 ₾): From Didube to Gori 1-1.5 hours, 5-7 lari, the last one back around 19:30.
+- **Dzmobis Dukani** (https://geotreo.app/en/place/dzmobis-dukani-gori/) | Food · Gori · ₾ · 10-21 · From Tbilisi: 1 h 20 min: There's no menu, because everyone came for the same thing: Gori cutlet with mashed potatoes. A portion is two big cutlets; ask for sauce and bread separately. Maps also list it as Goris Cutlet. Open roughly 10 to 21.
+  Walk: 60 Aghmashenebeli Avenue, about 10 minutes from the Stalin Museum.
+- **Joseph** (https://geotreo.app/en/place/joseph-gori/) | Food · Gori · ₾₾ · 9-23 · From Tbilisi: 1 h 15 min: Over two thousand ratings and almost a perfect five: this is where Gori people take guests to show off. Open from 9 in the morning to 23:30, so it works for breakfast before the museums and for dinner after Uplistsikhe.
+  Walk: In the center of Gori, about 10 minutes from the Stalin Museum.
+- **Erisoni** (https://geotreo.app/en/place/erisoni-gori/) | Food · Gori · ₾₾ · From Tbilisi: 1 h 20 min: A restaurant by the station where the group finally stops arguing: Georgian for one, European for another. Georgian and European food, handy for a group that can't agree. It's closer to the train station: good before a train.
+  Walk: From Stalin Avenue toward the station, about 15 minutes.
+- **Di Roma** (https://geotreo.app/en/place/di-roma-gori/) | Food · Gori · ₾ · From Tbilisi: 1 h 15 min: Third day of khinkali in a row? Gori pizza settles it. Cheap and right in the center: a lifesaver if you're traveling with kids.
+  Walk: In the center of Gori, five minutes from the Stalin Museum.
+- **Dzvel Ubanshi** (https://geotreo.app/en/place/dzvel-ubanshi-gori/) | Food · Gori · ₾₾ · From Tbilisi: 1 h 20 min: “In the old quarter”: dinner downstairs, and if you stay too long there are rooms. It's next to the train station: handy if you came in on a late train.
+  Walk: Next to Gori train station.
+- **Nika Vacheishvili's Marani** (https://geotreo.app/en/place/nika-vacheishvili-marani/) | Food · Ateni · ₾₾ · From Tbilisi: 1 h 40 min: Atenuri was called the wine of kings, and here it's poured among those same old terraces. Call ahead: +995 577 27 00 32. Have homemade goat cheese and honey with the wine. There are rooms: drink, go upstairs, fall asleep.
+  Walk: 10 minutes from Ateni Sioni. | Taxi (15-20 ₾): 15-20 minutes from central Gori, about 15-20 lari one way. Agree on waiting time up front.
+- **Courtyard Kaklebi** (https://geotreo.app/en/place/courtyard-kaklebi/) | Food · Uplistsikhe · ₾₾ · 11-20 · From Tbilisi: 1 h 30 min: After three thousand years of history in the blazing sun, a courtyard with food and cold wine saves lives. Open 11 to 20. Caves first, lunch after: nobody wants to climb a rock in the heat on a full stomach.
+  Walk: 10-15 minutes from the Uplistsikhe entrance.
+  The South Ossetia line is about 10 km away and official advice says not to approach it: don't turn north from Uplistsikhe.
+- **Merebashvili’s Marani** (https://geotreo.app/en/place/merebashvili-marani/) | Food · Kaspi · ₾₾ · From Tbilisi: 55 min: Chinuri and Shavkapito from qvevri, in a town everyone knows only for its cement. Ask for the rare ones: Goruli Mtsvane and Shavkapito. Visits by booking, with food; there are rooms too.
+  By car: Kaspi, less than an hour from Tbilisi on the E60.
+- **Roadside nazuki in Surami** (https://geotreo.app/en/place/surami-nazuki/) | Food · Surami · ₾ · From Tbilisi: 1 h 45 min: First you smell the cinnamon, then you see a woman waving bread at you from the roadside. Nazuki is sweet bread with raisins and spices. Take one that has just come out of the tone oven: cold, it's not the same. Try Mzia's Nazuki, open from 8 to midnight.
+  By car: Along the old highway in Surami, between Khashuri and Rikoti.
 
-## Stay (2)
+## Stay (9)
 - **Chateau Ateni Cottages** (https://geotreo.app/en/place/chateau-ateni/) | Stay (Wine cottages) · Ateni · From Tbilisi: 1 h 30 min: Five wooden cabins by a family wine cellar in the Ateni valley. Breakfast isn't included; there's a family restaurant next door. Ask for an Atenuri tasting in advance.
   Taxi (15-20 ₾): About 15 minutes from Gori toward Ateni, around 15-20 lari. | Marshrutka (5-7 ₾): From the market in Gori toward Ateni, about 25 minutes, the last ones around 17:00-18:00. Didube to Gori is 5-7 lari.
 - **Gori Inn** (https://geotreo.app/en/place/gori-inn/) | Stay (Hotel) · Gori · From Tbilisi: 1 h 20 min: A modern hotel in central Gori with an indoor pool and a hammam. A handy base for covering Uplistsikhe, Ateni and Kintsvisi in two days.
   Marshrutka (5-7 ₾): From Didube to Gori 1-1.5 hours, 5-7 lari, from 7:30 to 19:30, then 5-10 minutes by taxi. | Train (2-12 ₾): About 1-1.5 hours from Tbilisi Central Station, a couple of trains a day, 2 to 12 lari.
+- **Hestia Boutique Hotel** (https://geotreo.app/en/place/hestia-gori/) | Stay (Boutique hotel) · Gori · From Tbilisi: 1 h 15 min: A garden and breakfast steps from the museum everyone comes to Gori for and then leaves. You stay. Breakfast is included, and there's a garden and a shared kitchen. The Stalin Museum is about five minutes on foot.
+  Walk: In the center of Gori, a couple of minutes from the Stalin Museum.
+- **Brick Walls** (https://geotreo.app/en/place/brick-walls-gori/) | Stay (Guesthouse) · Gori · From Tbilisi: 1 h 15 min: A family house with a terrace and a little kitchen: quiet, and you could walk to the museums in slippers. You make your own breakfast: there's a kettle and a microwave, get bread and fruit at the bazaar.
+  Walk: 400 meters from the Stalin Museum.
+- **Georgia Gold** (https://geotreo.app/en/place/georgia-gold-gori/) | Stay (Hotel) · Gori · From Tbilisi: 1 h 15 min: An indoor pool right on Stalin Avenue: just the thing to wash off the museum. There's a restaurant and a gym. Breakfast costs extra, ask the price when you check in.
+  Walk: Stalin Avenue, the very center of Gori.
+- **Family Hotel** (https://geotreo.app/en/place/family-hotel-gori/) | Stay (Small hotel) · Gori · From Tbilisi: 1 h 15 min: A hotel by the bus station: sleep well, step out and leave on the first marshrutka. The center is 2-3 km away and the walk is dull: a taxi is 3-5 ₾.
+  Taxi (3-5 ₾): About five minutes from the center of Gori.
+- **Chateau Mephiskalaki** (https://geotreo.app/en/place/chateau-mephiskalaki/) | Stay (Wine hotel) · Mephiskalaki · From Tbilisi: 1 h 10 min: A pool, vineyards and mountains on the horizon, a little over an hour from Tbilisi. A good base for Garikula, Ertatsminda and Rkoni without rushing. Booking: +995 371 22 03 00.
+  By car: Off the E60 at Kaspi, about 15 minutes south.
+- **Sagule Resort** (https://geotreo.app/en/place/sagule-resort/) | Stay (Country hotel) · Kvishkheti · From Tbilisi: 2 h 5 min: A pool, a garden and home-baked bread halfway between Gori and Borjomi. It opened recently and guests rate it 9.1. Phone: +995 32 227 27 99. A good fallback when Borjomi is full.
+  By car: About 15 minutes from Khashuri toward Borjomi, Kvishkheti village.
+- **Villa Rbona** (https://geotreo.app/en/place/villa-rbona-khashuri/) | Stay (Guesthouse and winery) · Khashuri · From Tbilisi: 1 h 45 min: A family house with a choice of its own wine or its own beer; where to go next can wait until tomorrow. Khashuri sits at a fork: one road to Borjomi, the other to Kutaisi. A night here saves you half a day.
+  By car: Khashuri, by the E60, about 1 hour 45 minutes from Tbilisi.

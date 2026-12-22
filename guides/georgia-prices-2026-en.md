@@ -44,7 +44,7 @@ Real 2026/27 prices in Georgia in lari (₾), drawn from Geotreo's vetted place 
 | Gudauri | 120 ₾ | 90 ₾ | MultiCard 5 ₾; ski rental ~50 ₾/day |
 | Bakuriani (Didveli, Kokhta, Mitarbi) | 100 ₾ | 75 ₾ | Kids under 6 free; ages 6-12 half price |
 | Mestia (Hatsvali + Tetnuldi) | 100 ₾ | 70 ₾ | Zuruldi sightseeing cable car 70 ₾ / 50 ₾ |
-| Goderdzi (Adjara) | 70 ₾ | 50 ₾ | Snowiest freeride resort in Georgia |
+| Goderdzi (Adjara) | 70 ₾ | 50 ₾ | Panorama sightseeing 45 / 30 ₾, rental 40-100 ₾ |
 | Multi-resort pass (all 4 resorts, 7 days) | about 630 ₾ | about 630 ₾ | Season pass 1,000 ₾; top up at mta.ski |
 
 ## Food, Baths & Stays: Price Benchmarks
