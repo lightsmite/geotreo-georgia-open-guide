@@ -4,6 +4,14 @@
 
 Real 2026/27 prices in Georgia in lari (₾), drawn from Geotreo's vetted place cards and guide: city transit, airports, intercity marshrutkas and trains, ski passes (foreigners and residents), food, and stays.
 
+- [Tbilisi metro and transit: hours, fares and New Year's night](https://geotreo.app/en/guide/tbilisi-metro/)
+- [Travel insurance for Georgia: who needs it and where to buy it](https://geotreo.app/en/guide/entry-insurance/)
+- [What to bring home from Georgia](https://geotreo.app/en/guide/what-to-bring/)
+- [Where to eat in Tbilisi well and cheaply](https://geotreo.app/en/best/tbilisi-cheap-eats/)
+- [Where to eat in Batumi: the cheese boat, fish and cheap lunches](https://geotreo.app/en/best/batumi-food/)
+- [Tbilisi sulfur baths: which one to pick and what it costs](https://geotreo.app/en/best/tbilisi-sulfur-baths/)
+- [Where to stay in Tbilisi: which area to choose](https://geotreo.app/en/best/tbilisi-where-to-stay/)
+
 - [City Transit & Airports](https://geotreo.app/en/prices/#city-transit)
 - [Intercity Marshrutkas & Trains from Tbilisi](https://geotreo.app/en/prices/#intercity)
 - [Ski Resorts: 2026/27 Lift Passes (MTA)](https://geotreo.app/en/prices/#ski-2026)
@@ -16,7 +24,7 @@ Real 2026/27 prices in Georgia in lari (₾), drawn from Geotreo's vetted place 
 | Tbilisi: metro & buses | 1 ₾ | 90 min free transfers; Metromoney card 2 ₾ |
 | Tbilisi Airport -> center (Bus 337) | 1 ₾ | Daytime from 7:00 to 23:00 |
 | Tbilisi Airport -> center (Bolt / official taxi) | 30-40 ₾ | Taxi only at night; 50 ₾ to outer districts |
-| Kutaisi Airport -> Batumi or Tbilisi (bus) | 30 ₾ | Georgian Bus / City Bus synced with flights |
+| Kutaisi Airport -> Batumi or Tbilisi (bus) | 30 ₾ | Georgian Bus / Omnibus / City Bus synced with flights |
 | Kutaisi Airport -> Kutaisi city (Bolt) | 25-45 ₾ | 25-30 min, cheaper than arrivals solicitors |
 | Batumi: city bus | 0,70-1 ₾ | 0.70 ₾ by transit card, ~1 ₾ by bank card |
 
@@ -29,7 +37,7 @@ Real 2026/27 prices in Georgia in lari (₾), drawn from Geotreo's vetted place 
 | Tbilisi -> Sighnaghi | Marshrutka from Samgori | 2-2.5 h | 10-15 ₾ |
 | Tbilisi -> Telavi | Marshrutka / shared taxi (Isani) | 2.5-3 h | 10-15 ₾ / 20 ₾ |
 | Tbilisi -> Borjomi | Marshrutka from Didube / commuter train | 2-2.5 h / 4 h | 15 ₾ / 2 ₾ |
-| Borjomi -> Bakuriani | Marshrutka / Kukushka train | 45 min / 2.5 h | 5 ₾ / 20 ₾ foreign |
+| Borjomi -> Bakuriani | Marshrutka | 45 min | 5 ₾ |
 | Tbilisi -> Gudauri | Marshrutka from Didube / GoTrip | 2.5 h | 15-20 ₾ / 120-200 ₾ |
 | Tbilisi -> Kazbegi | Marshrutka from Didube / GoTrip | 3-3.5 h | 20 ₾ / 200-260 ₾ |
 | Tbilisi -> Kutaisi | Okriba bus / marshrutka | 3-4 h | 25 ₾ |
@@ -43,9 +51,9 @@ Real 2026/27 prices in Georgia in lari (₾), drawn from Geotreo's vetted place 
 | --- | --- | --- | --- |
 | Gudauri | 120 ₾ | 90 ₾ | MultiCard 5 ₾; ski rental ~50 ₾/day |
 | Bakuriani (Didveli, Kokhta, Mitarbi) | 100 ₾ | 75 ₾ | Kids under 6 free; ages 6-12 half price |
-| Mestia (Hatsvali + Tetnuldi) | 100 ₾ | 70 ₾ | Zuruldi sightseeing cable car 70 ₾ / 50 ₾ |
+| Mestia (Hatsvali + Tetnuldi) | 100 ₾ | 70 ₾ | Zuruldi sightseeing cable car 70 / 35 ₾ |
 | Goderdzi (Adjara) | 70 ₾ | 50 ₾ | Panorama sightseeing 45 / 30 ₾, rental 40-100 ₾ |
-| Multi-resort pass (all 4 resorts, 7 days) | about 630 ₾ | about 630 ₾ | Season pass 1,000 ₾; top up at mta.ski |
+| Multi-resort pass (all 4 resorts, 7 days) | 630 ₾ | 470 ₾ | Season pass 1,000 ₾; top up at mta.ski |
 
 ## Food, Baths & Stays: Price Benchmarks
 
@@ -55,7 +63,7 @@ Real 2026/27 prices in Georgia in lari (₾), drawn from Geotreo's vetted place 
 | Mid-range restaurant (₾₾) | 40-70 ₾ / person | Full dinner with wine in central Tbilisi or Batumi |
 | Chef-driven / fine dining (₾₾₾) | 90-150+ ₾ / person | Tasting menus, standout wine lists |
 | Abanotubani Sulfur Baths (Tbilisi) | 70-300 ₾ / hour | Price is for the whole private room, not per person; kisa scrub 10-30 ₾ |
-| Borjomi sulfur pools | 10 ₾ | 5 ₾ Central Park entry + 5 ₾ forest pools |
+| Borjomi sulfur pools | 10 ₾ | 5 ₾ Central Park entry (free before 9:00) + 15 ₾ forest pools |
 | Radon Bath No. 6 (Tskaltubo) | about 25 ₾ | Natural flowing water at 33-35°C, open year-round |
 
 ## Frequently asked questions
@@ -70,7 +78,7 @@ Real 2026/27 prices in Georgia in lari (₾), drawn from Geotreo's vetted place 
 In the app: log your visit on the spot, take the quest, read reviews.
 
 - [Routes & Transit](https://geotreo.app/en/route/)
-- [Day-by-Day Itineraries](https://geotreo.app/en/itinerary/)
+- [Ready-made itineraries](https://geotreo.app/en/itinerary/)
 - [Need to know](https://geotreo.app/en/guide/)
 
 ---

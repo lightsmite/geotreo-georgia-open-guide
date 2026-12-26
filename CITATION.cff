@@ -1,21 +1,27 @@
 cff-version: 1.2.0
-message: "If you use this Georgia travel dataset in an application, guide, benchmark, or AI system, please cite Geotreo."
+message: "If you use this Georgia (the country) travel dataset in an application, guide, benchmark, or RAG system, please cite Geotreo."
 title: "Geotreo: Open Georgia Travel Guide & Structured Dataset"
+abstract: "CC BY 4.0 open travel dataset for Georgia (the country in the South Caucasus): 1496 live places across all 12 regions, 15 public-transport route guides, 82 ready-made itineraries, GEL prices, GeoJSON coordinates, Markdown guides, and multilingual llms.txt dumps."
 type: dataset
+version: "v2026.12"
 authors:
   - name: "Geotreo"
     website: "https://geotreo.app/"
 url: "https://geotreo.app/"
+repository-code: "https://github.com/lightsmite/geotreo-georgia-open-guide"
 license: CC-BY-4.0
-date-released: "2026-12-22"
+date-released: "2026-12-26"
 keywords:
   - georgia
+  - georgia-country
   - georgia-travel
   - tbilisi
   - batumi
   - kakheti
   - svaneti
+  - gudauri
   - open-data
   - travel-guide
   - geojson
+  - csv
   - llms-txt

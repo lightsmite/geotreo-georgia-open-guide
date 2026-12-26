@@ -4,6 +4,12 @@
 
 I live in Tbilisi, and this is what I usually tell friends before they come. The ride from the airport, SIM cards, money, taxis, food, where to stay and the mountains: so your first day and the whole trip go smoothly without wasting money.
 
+- [What is closed in Georgia right now](https://geotreo.app/en/guide/closed-now/)
+- [Tbilisi metro and transit: hours, fares and New Year's night](https://geotreo.app/en/guide/tbilisi-metro/)
+- [New Year 2027 in Tbilisi and Batumi: where to go](https://geotreo.app/en/guide/new-year/)
+- [Travel insurance for Georgia: who needs it and where to buy it](https://geotreo.app/en/guide/entry-insurance/)
+- [What to bring home from Georgia](https://geotreo.app/en/guide/what-to-bring/)
+
 ## Contents
 
 - [Before you fly](https://geotreo.app/en/guide/#before)
@@ -31,13 +37,7 @@ Bring a little cash in euros or dollars. The airport rate is bad, so change only
 
 Book your first night and save the address on your phone with a screenshot of the map, because you may not have internet until you buy a SIM. If you land at night, plan your ride in advance. In Tbilisi the city bus doesn't run at night, so you'll need a taxi or a transfer. In Kutaisi the buses are timed for night flights too, but buy your ticket ahead.
 
-From 2026, travel insurance with at least 30,000 GEL coverage is mandatory to enter Georgia (Decree 602). You can get an IRAO policy as a PDF in 1 minute, plus eSIM and car insurance, online at [100doc.ge](https://tourist.100doc.ge/en?ref=geotreo). Whether you need a visa depends on your passport, so check the rules for your country.
-
-> **Partner · 100doc.ge**: Georgia travel insurance & eSIM in 1 minute
->
-> From 2026, travel insurance covering at least 30,000 GEL is mandatory for entry (Decree 602). Official IRAO policy as a PDF in 1 minute, plus eSIM and car insurance.
->
-> [Get insurance / eSIM →](https://tourist.100doc.ge/en?ref=geotreo)
+From 2026, travel insurance with at least 30,000 GEL coverage is mandatory to enter Georgia (Decree 602). Whether you need a visa depends on your passport, so check the rules for your country.
 
 ## Landing in Kutaisi
 
@@ -53,13 +53,13 @@ A Georgian Bus ticket is also 30 lari, and the bus drops you at Station Square, 
 
 ### Into Kutaisi itself
 
-A taxi through Bolt or Maxim costs 25-30 lari. There's a marshrutka for 5 lari, but it doesn't come often.
+A taxi through Bolt or Maxim costs 25-30 lari. There's also a municipal shuttle bus for 5 lari that runs day and night roughly every 2 hours, paid by card.
 
 If someone at the exit offers you a taxi, smile and say "Ara, madloba", which means "No, thank you". Prices at the exit are almost always higher than in the app.
 
 ## Landing in Tbilisi
 
-From Tbilisi airport to the center, a taxi is the easiest. The airport has its own taxi service: 40 lari to the center, 50 to outlying districts. A Bolt usually comes out to 30-40 lari. During the day there's also city bus No. 337, roughly 7:00 to 23:00, and at night a taxi is the only option.
+From Tbilisi airport to the center, a taxi is the easiest. The airport has its own taxi service: 40 lari to the center, 50 to outlying districts. A Bolt usually comes out to 30-40 lari. During the day there's also city bus No. 337, roughly 07:00 to 23:00, and at night a taxi is the only option.
 
 ## SIM card
 
@@ -67,7 +67,7 @@ I'd go with Magti: their coverage is good. You can buy a SIM right at the carrie
 
 At the counter, just say "Tourist SIM, internet only, please". They understand English, and often Russian too.
 
-If you run out of data, top up in the carrier's app or at a street payment terminal. If your phone supports eSIM, you can [buy one before you fly](https://tourist.100doc.ge/en?ref=geotreo) and step off the plane already online.
+If you run out of data, top up in the carrier's app or at a street payment terminal. If your phone supports eSIM, you can buy one before you fly and step off the plane already online.
 
 ## Money
 
@@ -155,7 +155,7 @@ Be careful with strangers and new "friends" who keep pushing you toward one part
 
 In the morning, have breakfast in Sololaki, then coffee on the balcony at [Cafe Dante](https://geotreo.app/en/place/cafe-dante/). From there, walk through Liberty Square into the Old Town.
 
-In the afternoon, climb up to Narikala Fortress on foot or take the cable car from Rike Park. Then head down to the Abanotubani sulfur baths and walk to the waterfall in Leghvtakhevi Gorge.
+In the afternoon, head up to Narikala Fortress on foot or by cable car from Rike Park (the upper fortress walls are closed for restoration, but the cable car and viewpoints are open). Then walk down to the Abanotubani sulfur baths and the waterfall in Leghvtakhevi Gorge.
 
 Toward evening, if you've got energy left, go up Mtatsminda for sunset. Then stroll across the Bridge of Peace and have dinner with khinkali and Georgian wine.
 
@@ -170,25 +170,25 @@ Winter in Georgia stays mild in the lowlands and snowy in the mountains. Tbilisi
 | Destination | Best for | 2026/27 ski pass (foreign / citizen) |
 | --- | --- | --- |
 | Gudauri (2.5 h from Tbilisi) | Skiing, snowboarding, freeride, apres-ski | 120 ₾ / 90 ₾ per day |
-| Borjomi and Bakuriani (2-3 h) | Families, beginners, sulfur pools, spas and Kukushka train | 100 ₾ / 75 ₾ per day |
+| Borjomi and Bakuriani (2-3 h) | Families, beginners, sulfur pools and spas | 100 ₾ / 75 ₾ per day |
 | Tbilisi and Mtskheta | Baths, food, museums, holiday lights, no snow | no skiing |
 | Kakheti (2-2.5 h) | Fireside wine, spa hotels, snowy Caucasus views | no skiing |
 | Svaneti: Mestia (7-8 h or flight) | Dramatic peaks, Hatsvali and Tetnuldi | 100 ₾ / 70 ₾ per day |
 | Ajara: Batumi and Goderdzi | Mild sea with zero crowds + deep mountain powder | 70 ₾ / 50 ₾ per day |
 
-Every spot is grouped by region in the guide: [Gudauri, Kazbegi and Mtskheta](https://geotreo.app/en/region/mtskheta-mtianeti/), [Borjomi, Bakuriani and Vardzia](https://geotreo.app/en/region/samtskhe-javakheti/), [Kakheti](https://geotreo.app/en/region/kakheti/), [Svaneti](https://geotreo.app/en/region/svaneti/) and [Ajara with Goderdzi](https://geotreo.app/en/region/adjara/). One unified Multicard (5 ₾) works across all four state-run resorts, and a 7-day multi-resort pass runs around 630 ₾.
+Every spot is grouped by region in the guide: [Gudauri, Kazbegi and Mtskheta](https://geotreo.app/en/region/mtskheta-mtianeti/), [Borjomi, Bakuriani and Vardzia](https://geotreo.app/en/region/samtskhe-javakheti/), [Kakheti](https://geotreo.app/en/region/kakheti/), [Svaneti](https://geotreo.app/en/region/svaneti/) and [Ajara with Goderdzi](https://geotreo.app/en/region/adjara/). One unified Multicard (5 ₾) works across all four state-run resorts, and a 7-day multi-resort pass costs 630 ₾ for foreigners and 470 ₾ for citizens and residents.
 
 ### Ready-made winter itineraries
 
 3-4 days without skis: spend two days in [Tbilisi](https://geotreo.app/en/region/tbilisi/) with the [Abanotubani Sulfur Baths](https://geotreo.app/en/place/abanotubani/) and half a day in [Mtskheta](https://geotreo.app/en/place/mtskheta/), then add a day in [Kakheti](https://geotreo.app/en/region/kakheti/) (Sighnaghi and cozy tastings) or head to [Borjomi](https://geotreo.app/en/place/borjomi/) for the [open-air forest sulfur pools](https://geotreo.app/en/place/borjomi-sulfur-pools/).
 
-5 days for families or beginners: 2 days in Tbilisi, then 3 days splitting Borjomi and Bakuriani. Walk the park and soak in the forest sulfur pools in Borjomi, then ride up to Bakuriani on the relaunched [Kukushka narrow-gauge train](https://geotreo.app/en/place/kukushka-train/) (20 ₾ ticket, times on railway.ge) through snowy woods and over Eiffel Bridge. Waiting up top: gentle beginner slopes, Didveli's alpine coaster and warm spa hotels.
+5 days for families or beginners: 2 days in Tbilisi, then 3 days splitting Borjomi and Bakuriani. Walk the park and soak in the forest sulfur pools in Borjomi, then ride the Kukushka narrow-gauge train up to Bakuriani through snowy woods: it is back since December 25, 2026, daily at 11:00, about 2.5 hours, 30 ₾ (10 ₾ for Georgian citizens). A marshrutka is faster: 45 minutes, 3 ₾. Waiting up top: gentle beginner slopes, Didveli's alpine coaster and warm spa hotels.
 
 5-7 days to ski: 1-2 days in Tbilisi, followed by 3-4 days in [New Gudauri](https://geotreo.app/en/place/new-gudauri-gondola/). Even if someone in your group doesn't ski, ride the scenic [Gudauri-Kobi gondola](https://geotreo.app/en/place/kobi-gudauri-gondola/) and head over to Kazbegi when the pass is open. Flying into [Kutaisi (Imereti)](https://geotreo.app/en/region/imereti/)? Pair [Prometheus Cave](https://geotreo.app/en/place/prometheus-cave/) (+14°C year-round) and [Tskaltubo](https://geotreo.app/en/place/tskaltubo-sanatoriums/) thermal baths with Batumi or [Goderdzi](https://geotreo.app/en/place/goderdzi-resort/).
 
 ### Winter roads, mountain passes and tires
 
-From Dec 1 to Mar 1, mountain highways (Gudauri and Kazbegi, Bakuriani, Mestia, Gombori) legally require winter tires with the 3PMSF snowflake symbol on all four wheels, at least 3 mm of tread and under 10 years old. Plain M+S markings and 4WD do not exempt you: the fine is 100 ₾ and police will turn you back. If renting a car, inspect the tires and ask for chains in the trunk.
+From Dec 1 to Mar 1, mountain highways (Gudauri and Kazbegi, Bakuriani, Mestia, Gombori) legally require winter tires with the 3PMSF snowflake symbol on all four wheels, at least 3 mm of tread and under 10 years old. Plain M+S markings and all-wheel drive do not exempt you: the fine is 100 ₾ and police will turn you back. If renting a car, inspect the tires and ask for chains in the trunk.
 
 The Gudauri-Kobi stretch of the Georgian Military Road frequently closes in winter for snow and avalanches (the Kvesheti-Kobi bypass tunnel is still under construction). Check live road status every morning on the Roads Department site [georoad.ge](https://georoad.ge/). The road up to Gudauri stays open far more often than the pass onward to Kazbegi, so always pack a buffer day if visiting Stepantsminda in winter.
 
@@ -204,7 +204,7 @@ On Jan 1, Jan 2 and Jan 7 many small cafes, markets and family wineries close or
 
 Older buildings in Tbilisi, Borjomi and the regions lack central heating: before booking an apartment or guesthouse, verify it has gas radiators or a "karma" wall heater rather than just an AC unit.
 
-In December and January dusk hits around 17:30, so start mountain drives and intercity trips early. Carry cash in lari for small guesthouses, marshrutkas and village cafes, and pack rubber flip-flops, a big towel and a warm hat for Borjomi's sulfur pools. Also remember: mandatory entry travel insurance alone does not cover skiing, so add [ski coverage to your policy](https://tourist.100doc.ge/en?ref=geotreo).
+In December and January dusk hits around 17:30, so start mountain drives and intercity trips early. Carry cash in lari for small guesthouses, marshrutkas and village cafes, and pack rubber flip-flops, a big towel and a warm hat for Borjomi's sulfur pools. Also remember: mandatory entry travel insurance alone does not cover skiing, so add ski coverage to your policy.
 
 ## Ski resorts
 
@@ -255,11 +255,11 @@ By the lower gondola station there are cheap cafes with khinkali, hot dogs and t
 
 ### What else to keep in mind
 
-Change money in Tbilisi: the rate in Gudauri is noticeably worse. Bring sunscreen and sunglasses, because the mountain sun is strong even in the freezing cold. Before hitting the slopes, make sure your [travel insurance covers skiing and snowboarding](https://tourist.100doc.ge/en?ref=geotreo).
+Change money in Tbilisi: the rate in Gudauri is noticeably worse. Bring sunscreen and sunglasses, because the mountain sun is strong even in the freezing cold. Before hitting the slopes, make sure your travel insurance covers skiing and snowboarding.
 
 ### Other resorts
 
-Bakuriani is calm and family-friendly, great for beginners. Goderdzi is the closest to Batumi (120 km via Khulo, the snowiest resort for freeriding; if you don't have a car, the team at [@excursions\_batumi](https://www.instagram.com/excursions_batumi?knvt=Z3p6b3V4dnBibnNp) runs day trips and private 4x4s from Batumi). Svaneti, near Mestia (the Hatsvali and Tetnuldi resorts), has the best views, though it takes longer to get there.
+Bakuriani is calm and family-friendly, great for beginners. Goderdzi is the closest to Batumi (120 km via Khulo, the snowiest resort for freeriding; if you don't have a car, the team at [@excursions\_batumi](https://www.instagram.com/excursions_batumi) runs day trips and private 4x4s from Batumi). Svaneti, near Mestia (the Hatsvali and Tetnuldi resorts), has the best views, though it takes longer to get there.
 
 Prices change with the season, so check the map and the carriers' websites before you go.
 

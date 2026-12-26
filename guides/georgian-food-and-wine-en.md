@@ -4,6 +4,10 @@
 
 Churchkhela, pelamushi, saperavi and more: what they are and where to find them in Georgia.
 
+- [What to bring home from Georgia](https://geotreo.app/en/guide/what-to-bring/)
+- [Where to eat in Tbilisi well and cheaply](https://geotreo.app/en/best/tbilisi-cheap-eats/)
+- [Where to eat in Batumi: the cheese boat, fish and cheap lunches](https://geotreo.app/en/best/batumi-food/)
+
 ## Sweets
 
 ### Churchkhela
