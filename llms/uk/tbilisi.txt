@@ -1,11 +1,11 @@
 # Тбілісі (Геотрео - uk)
 
 URL: https://geotreo.app/uk/region/tbilisi/
-Старе місто, сірчані лазні й краєвиди з Мтацмінди. (519 places)
+Старе місто, сірчані лазні й краєвиди з Мтацмінди. (520 places)
 Full index: https://geotreo.app/llms.txt | Language digest: https://geotreo.app/llms-uk.txt
 
 ## Частини регіону
-- Старе місто і Сололакі: https://geotreo.app/uk/region/tbilisi/old-town/ (175)
+- Старе місто і Сололакі: https://geotreo.app/uk/region/tbilisi/old-town/ (176)
 - Центр і Вера: https://geotreo.app/uk/region/tbilisi/center/ (155)
 - Чугуреті: https://geotreo.app/uk/region/tbilisi/chugureti/ (84)
 - Ваке, Сабуртало й околиці: https://geotreo.app/uk/region/tbilisi/vake-saburtalo/ (105)
@@ -273,7 +273,7 @@ Full index: https://geotreo.app/llms.txt | Language digest: https://geotreo.app/
 - **Тбіліський міжнародний кінофестиваль** (https://geotreo.app/uk/place/event-tbilisi-film-festival/) | Заняття (подія) · Вера · за квитками: Тиждень авторського кіно в «Амірані», коли за вікном темніє о п’ятій. До вісімдесяти фільмів, і грузинські тут показують першими.
 - **Новорічне містечко і вогні Руставелі** (https://geotreo.app/uk/place/event-tbilisi-new-year-village/) | Заняття (подія) · Площа Першої Республіки · вхід і ковзанка безкоштовно: Головна ялинка, ярмарок, ковзанка й концерти, а над усім проспектом висять вогні. Холодно стане лише коли скінчиться гаряче вино.
 
-## Їжа (212)
+## Їжа (213)
 - **Кафе «Данте»** (https://geotreo.app/uk/place/cafe-dante/) | Їжа · Сололакі · ₾₾ · 8:30-04: Другий поверх житлового будинку: як стара тбіліська квартира, а столики на балконах.
 - **Кафе «Палермо»** (https://geotreo.app/uk/place/cafe-palermo/) | Їжа · Авлабарі · ₾ · 10-22: Домашня кухня бабусі Вікторії: заходиш поїсти, а потрапляєш у гості.
 - **Barbarestan** (https://geotreo.app/uk/place/barbarestan/) | Їжа · Проспект Агмашенебелі · ₾₾₾ · 14-23: Меню цього ресторану знайшли на блошиному ринку.
@@ -309,6 +309,7 @@ Full index: https://geotreo.app/llms.txt | Language digest: https://geotreo.app/
 - **LaLaLa** (https://geotreo.app/uk/place/lalala-breakfast/) | Їжа · Авлабарі · ₾₾ · 08-16: Сніданки біля Метехського мосту: грузинська таця із сирами й яйцями до того, як відчиняться лазні.
 - **Cheri Pasta Bar** (https://geotreo.app/uk/place/cheri-pasta-bar/) | Їжа · Старе місто · ₾₾ · 14-00: Домашня паста в колишній квартирі старого будинку: для вечора, коли хачапурі вже не лізе.
 - **Kiwi Vegan Cafe** (https://geotreo.app/uk/place/kiwi-vegan-cafe/) | Їжа · Сололакі · ₾ · 12-23: Веганське кафе, яке годує Тбілісі без м’яса й сиру з 2015 року.
+- **Gourmand** (https://geotreo.app/uk/place/gourmand-tbilisi/) | Їжа · Сололакі, вулиця Мачабелі · ₾₾ · 10-24: Камерне кафе грузинської кухні в старому Сололакі: домашній шкмерулі, хрусткі баклажани й спокійний ритм за п’ять хвилин від площі Свободи.
 - **Пекарня Caravanserai** (https://geotreo.app/uk/place/caravanserai-bakery/) | Їжа · Старе місто · ₾ · 11-21: Віконце під тротуаром біля Сіонського собору, звідки на всю вулицю тягне гарячим тістом.
 - **Friendly Corner** (https://geotreo.app/uk/place/friendly-corner/) | Їжа · Старе місто · ₾ · 09-22 (вихідний: пн): Маленька кухня в провулку, де сніданок готують при тобі й годують як родича.
 - **Хінкалі Кліке (Klike’s Khinkali)** (https://geotreo.app/uk/place/klikes-khinkali/) | Їжа · Мтацмінда, за парламентом · ₾ · 12-22: Підвал за парламентом, де меню вміщується на долоні: сім видів хінкалі й пиво.

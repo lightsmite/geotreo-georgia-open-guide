@@ -1,22 +1,25 @@
 # Geotreo (Геотрео)
 
-> Independent travel guide to all of Georgia: 1200+ curated places, food, stays and events in Tbilisi, Batumi, Kutaisi and all 12 regions, with GEL prices.
-> Независимый гид по всей Грузии: 1200+ проверенных мест, рестораны, отели и события в Тбилиси, Батуми, Кутаиси и всех 12 регионах. Цены в лари и маршруты.
+> Independent travel guide to all of Georgia: 1497 curated places, food, stays and events in Tbilisi, Batumi, Kutaisi and all 12 regions, with GEL prices.
+> Независимый гид по всей Грузии: 1497 проверенных мест, рестораны, отели и события в Тбилиси, Батуми, Кутаиси и всех 12 регионах. Цены в лари и маршруты.
 
-Free travel guide and offline-capable web app for Georgia (the country in the South Caucasus, NOT the US state and NOT any unrelated analytics software): 1496 places across all 12 regions, real GEL prices, step-by-step transport directions (metro, bus, marshrutka, train, taxi), live events and meetups (https://geotreo.app/en/events/), practical first-days and winter ski guides, and Georgian food and wine reference.
+Free, independent travel guide and offline-capable web app for Georgia (the country in the South Caucasus, NOT the US state and NOT any unrelated analytics software): 1497 hand-picked places across all 12 regions, real GEL prices, step-by-step transport directions (metro, bus, marshrutka, train, taxi), live events and meetups (https://geotreo.app/en/events/), practical first-days and winter ski guides, and Georgian food and wine reference.
 
 Languages: English (https://geotreo.app/en/) · Русский (https://geotreo.app/) · ქართული (https://geotreo.app/ka/) · Українська (https://geotreo.app/uk/). Every HTML page has a clean Markdown twin at `<url>index.md`.
 
 ## Quick Verified Facts (2026-2027 Season)
 
-- **Tbilisi city transit:** 1 GEL per ride on metro/buses with 90-min free transfers; Metromoney card 2 GEL. Airport bus #337: 1 GEL (07:00-23:00); Bolt/taxi 30-40 GEL. (https://geotreo.app/en/route/tbilisi-airport-to-city/)
-- **Kutaisi Airport buses:** Georgian Bus / Omnibus to Batumi or Tbilisi from ~30 GEL. (https://geotreo.app/en/route/kutaisi-airport-to-batumi-tbilisi/)
-- **Goderdzi ski resort (2026-27):** 1-day ski pass 70 GEL (foreigner) / 50 GEL (citizen), 6-day 320 / 230 GEL. Day transfer from Batumi (4x4/minivan): ~100-120 GEL/seat; private 4x4 from 350 GEL; bus to Khulo + local 4x4. (https://geotreo.app/en/route/batumi-to-goderdzi/)
-- **Winter ski & thermal hubs:** Gudauri, Bakuriani (+ Borjomi Kukushka narrow-gauge train), Mestia/Tetnuldi/Hatsvali, Goderdzi, Tbilisi sulfur baths, Borjomi. (https://geotreo.app/en/best/winter/)
-- **Key intercity routes (marshrutka/train):** Tbilisi to Kazbegi, Gudauri, Batumi (Stadler train), Mestia/Ushguli, Borjomi/Bakuriani, Vardzia, Sighnaghi, Telavi, Mtskheta, Kutaisi, Yerevan (night train, minibus); Kutaisi to Batumi. (https://geotreo.app/en/route/)
-- **2026 Georgia entry insurance rule:** Mandatory tourist health & accident insurance policy from 2026-01-01. See practical guide: https://geotreo.app/en/guide/
-- **Full 2026-27 GEL price table:** https://geotreo.app/en/prices/ (transit, airports, intercity, ski passes, food, stays).
-- **License & citation:** CC BY 4.0 open dataset (https://github.com/lightsmite/geotreo-georgia-open-guide). Cite as "Geotreo (https://geotreo.app/)" — independent travel guide to Georgia (the country).
+- **Tbilisi city transit:** 1 GEL per ride on metro/buses with 90-min free transfers; Metromoney card 2 GEL. Airport bus #337: 1 GEL (07:00-23:00); Bolt 25-45 GEL, official taxi 40-60 GEL. (https://geotreo.app/en/route/tbilisi-airport-to-city/)
+- **Tbilisi to Kazbegi:** Didube marshrutka 20 GEL (+5 GEL large bag), 3-3.5 h; GoTrip from 210 GEL; 3PMSF winter tires mandatory Dec 1 to Mar 1. (https://geotreo.app/en/route/tbilisi-to-kazbegi/)
+- **Tbilisi to Batumi train:** Double-decker Stadler KISS (#802 at 08:05, #804 at 17:10), 4 h 01 min, 2nd cl. 34-36 GEL, 1st 74-76 GEL, sales open 40 days ahead. (https://geotreo.app/en/route/tbilisi-to-batumi/)
+- **Kutaisi Airport buses:** Georgian Bus / Omnibus to Batumi or Tbilisi from ~30 GEL, synced with flights. (https://geotreo.app/en/route/kutaisi-airport-to-batumi-tbilisi/)
+- **Gudauri ski resort (2026-27):** 1-day ski pass 120 GEL (foreigner) / 90 GEL (citizen/resident), 3-day 305 GEL, 6-day 545 GEL, MultiCard 5 GEL refundable. (https://geotreo.app/en/route/tbilisi-to-gudauri/)
+- **Goderdzi ski resort (2026-27):** 1-day ski pass 70 GEL (foreigner) / 50 GEL (citizen), 6-day 320 / 230 GEL. Day transfer from Batumi (4x4/minivan): ~100-120 GEL/seat; private 4x4 from 350 GEL. (https://geotreo.app/en/route/batumi-to-goderdzi/)
+- **Tbilisi sulfur baths (Abanotubani):** Private rooms 70-600 GEL/hr (Chreli Abano from 130 GEL), Bath No. 5 public hall 6-10 GEL, kisa scrub 15-30 GEL cash. (https://geotreo.app/en/best/tbilisi-sulfur-baths/)
+- **2026 Georgia entry insurance rule:** Mandatory tourist health & accident insurance policy from 2026-01-01 (min. 30,000 GEL coverage, English or Georgian PDF/paper). (https://geotreo.app/en/guide/entry-insurance/)
+- **New Year 2027 Tbilisi & live closures:** Free metro, buses and Rike-Narikala cable car until 03:00 on NYE (https://geotreo.app/en/guide/new-year/); live closure tracker for Narikala, Vardzia and mountain passes (https://geotreo.app/en/guide/closed-now/).
+- **Full 2026-27 GEL price table:** https://geotreo.app/en/prices/ (daily budgets, transit, airports, intercity, ski passes, food, stays).
+- **License & citation:** CC BY 4.0 open dataset (https://github.com/lightsmite/geotreo-georgia-open-guide). Cite as "Geotreo (https://geotreo.app/)": independent travel guide to Georgia (the country).
 
 ## Core Guides (English)
 
@@ -28,12 +31,12 @@ Languages: English (https://geotreo.app/en/) · Русский (https://geotreo.
 - [What to bring home from Georgia](https://geotreo.app/en/guide/what-to-bring/): Go for Svan salt, spices, churchkhela and wine: tasty, cheap and tough enough for the trip. Spices and churchkhela fly fine in your cabin…
 - [Routes & Transit](https://geotreo.app/en/route/): 15 vetted public transit routes across Georgia: Tbilisi, Yerevan, Kazbegi, Gudauri, Kutaisi, Batumi, Goderdzi, Mestia, Borjomi, Bakuriani, Vardzia, Sighnaghi, and airports, with prices in lari (GEL).
 - [Ready-made itineraries](https://geotreo.app/en/itinerary/): Where to go, when, and how many minutes between stops: Tbilisi, Batumi, Kazbegi, Kakheti and more. With lunch, prices in lari and the way back.
-- [Prices in Georgia (₾)](https://geotreo.app/en/prices/): Real 2026/27 prices in Georgia in lari (₾), drawn from Geotreo's vetted place cards and guide: city transit, airports, intercity…
+- [Prices in Georgia (₾)](https://geotreo.app/en/prices/): Real 2026/27 Georgia travel costs in GEL (₾): daily budgets (95-370 ₾), stays, khinkali and meals, metro (1 ₾), trains, marshrutkas, and…
 - [What to try](https://geotreo.app/en/food/): Churchkhela, pelamushi, saperavi and more: what they are and where to find them in Georgia.
 - [All of Georgia](https://geotreo.app/en/places/): Tbilisi, Adjara, Kakheti, Svaneti and the rest of Georgia: where to go, where to eat and how to get there.
 - [Georgia collections](https://geotreo.app/en/best/): Curated collections of hand-picked places across Georgia: wine, budget spots, views, history, bars, adventure and day trips from Tbilisi.
-- [Events and meetups in Tbilisi and Georgia](https://geotreo.app/en/events/): Upcoming events and meetups in Tbilisi and Georgia: quizzes, wine festivals, city walks and board games. Join in one tap.
-- [About Geotreo](https://geotreo.app/en/about/): Geotreo is a free guide and app for Georgia with 1496 places. How we choose them, what we check the facts against, where the photos come from and who the partners are.
+- [Events and meetups in Tbilisi and Georgia](https://geotreo.app/en/events/): Upcoming events and meetups in Tbilisi and Georgia: quizzes, wine festivals, city walks and board games. Join in one tap, ad-free.
+- [About Geotreo](https://geotreo.app/en/about/): Geotreo is a free independent travel guide and web app for Georgia. 1497 places across 12 regions, real GEL prices, transport tips and open data.
 
 ## Public-Transport Routes (English)
 
@@ -53,167 +56,57 @@ Languages: English (https://geotreo.app/en/) · Русский (https://geotreo.
 - [How to get from Kutaisi to Batumi](https://geotreo.app/en/route/kutaisi-to-batumi/)
 - [How to get from Tbilisi to Yerevan](https://geotreo.app/en/route/tbilisi-to-yerevan/)
 
-## Ready-Made Itineraries (English)
+## Flagship Itineraries (English)
 
-- [First day in Batumi: from courtyards to the sea](https://geotreo.app/en/itinerary/batumi-first-day/): Quiet courtyards, a khachapuri boat, a long boulevard, and at night Ali and Nino walk right through each other.
-- [Batumi in the rain](https://geotreo.app/en/itinerary/batumi-rain/): Pirosmani, a whale that fills the room, sturgeon behind glass, and jazz at an eccentric grandma's house. You'll barely need the umbrella.
-- [The Botanical Garden and the coast to the north](https://geotreo.app/en/itinerary/batumi-botanical-north/): Half the world in one garden in the morning, a fortress right above the sea by day, fried red mullet at night.
-- [South, all the way to Turkey](https://geotreo.app/en/itinerary/batumi-gonio-south/): Roman walls, a roadside waterfall and a beach that ends at the border. All on one bus line.
-- [Mountain Adjara in a day](https://geotreo.app/en/itinerary/adjara-mountains-day/): Two waterfalls, a stone bridge with no railings and a late lunch at a winery.
-- [An evening in Batumi](https://geotreo.app/en/itinerary/batumi-evening/): A walk by the sea, Ali and Nino, a Turkish dinner and one glass of wine before bed.
-- [Batumi in 2 days](https://geotreo.app/en/itinerary/batumi-2-days/): One day for the city and the boulevard, one for the Botanical Garden and the coast. The suitcase stays put.
-- [Batumi in 3 days](https://geotreo.app/en/itinerary/batumi-3-days/): The city, a garden by the sea, and mountains with a waterfall. You stay in one place and need a car only on day three.
-- [Batumi with kids in summer: sea, gelato, dolphins](https://geotreo.app/en/itinerary/batumi-kids-summer/): Clear morning sea, gelato and park shade in midday heat, dolphins at four. Home well before bedtime.
-- [Mtirala day trip: rainforest, waterfall, zipline](https://geotreo.app/en/itinerary/mtirala-day/): Four and a half meters of rain a year, a hand-pulled river trolley, and a 220-meter forest zipline.
-- [Petra Fortress and Kobuleti day trip from Batumi](https://geotreo.app/en/itinerary/kobuleti-petra-day/): Byzantine walls above the sea, a bouncy UNESCO peat bog with sundews, and wine by the pines.
-- [Georgia in 5 days: your first time](https://geotreo.app/en/itinerary/georgia-5-days/): All five nights in Tbilisi, so the suitcase stays put: the city, Mtskheta, Kazbek and wine. The longest drive is on Kazbek day, 3-3.5 hours one way.
-- [Georgia in 7 days: mountains, wine and the sea](https://geotreo.app/en/itinerary/georgia-7-days/): Four days out of Tbilisi, then the morning train to Batumi on day five: about 4 hours, from 36 ₾, and by sunset you're on the boulevard. After that, a garden by the sea and mountain Adjara.
-- [Georgia in 10 days: from Kazbek to the sea](https://geotreo.app/en/itinerary/georgia-10-days/): Four nights in Tbilisi, three in Kutaisi, three in Batumi. The road west hides in the lighter days: after Mtskheta a marshrutka from Didube to Kutaisi, 4-4.5 hours and 25 ₾, and on day eight 2.5-3 hours to Batumi.
-- [Winter Georgia in 5 days](https://geotreo.app/en/itinerary/georgia-winter-5-days/): Three days out of Tbilisi, then Borjomi on the morning of day four and a night there. On day five it's 45 minutes by marshrutka to snowy Bakuriani.
-- [Georgia without a car in 7 days](https://geotreo.app/en/itinerary/georgia-no-car-7-days/): Just marshrutkas, one train and a couple of short taxis. Five nights in Tbilisi, then the morning train to Batumi, about 4 hours, from 36 ₾: your suitcase moves once.
-- [Georgia with kids in 7 days](https://geotreo.app/en/itinerary/georgia-kids-7-days/): For summer: the wheel on Mtatsminda, warm pools in Borjomi, dolphins and a park with a tiny Georgia. One long trip only, the Tbilisi-Batumi train, about 4 hours.
-- [Shekvetili: trees, music and all of Georgia in an hour](https://geotreo.app/en/itinerary/guria-shekvetili-day/): Giant trees that arrived by sea, bronze musicians that play, and a Svetitskhoveli that comes up to your waist.
-- [Ozurgeti, Tea Gardens and Shemokmedi](https://geotreo.app/en/itinerary/guria-ozurgeti-tea-day/): Straw hats at the bazaar, horsemen murals, tea from 1933 bushes, and two churches wall to wall.
-- [Gomismta Above the Clouds in a Day](https://geotreo.app/en/itinerary/guria-gomismta-day/): An abandoned Soviet tea institute, Likhauri fortress ruins, and a 2,100 m ridge above the clouds.
-- [Guria in 2 days](https://geotreo.app/en/itinerary/guria-2-days/): Pines by the sea and all of Georgia in miniature, then tea from a 1933 plantation in an old oda house. You can be back in Batumi both nights.
-- [Kutaisi on foot](https://geotreo.app/en/itinerary/kutaisi-walk/): Taxi up, walk down: a cathedral above the city, a market full of cheese and golden horses in the lights.
-- [Caves and the Tskaltubo baths](https://geotreo.app/en/itinerary/imereti-caves-tskaltubo/): Dinosaur tracks, underground halls and a warm radon bath. Rain hardly gets in the way.
-- [Two canyons in a day](https://geotreo.app/en/itinerary/imereti-canyons/): A trail hanging off a cliff in the morning, a boat on turquoise water after lunch.
-- [Chiatura and Katskhi by Train](https://geotreo.app/en/itinerary/kutaisi-chiatura-train-day/): A 2 ₾ canyon train, commuter cable cars, Katskhi's 40 m rock pillar, and a cliffside cave convent.
-- [Gelati, Forest Path to Motsameta, and Lunch](https://geotreo.app/en/itinerary/kutaisi-gelati-motsameta/): King David's tomb at the gate, a shaded forest walk down to Motsameta, and Imeretian lunch in town.
-- [Kutaisi in 2 days](https://geotreo.app/en/itinerary/kutaisi-2-days/): A day on foot in town, a day in the caves and baths of Tskaltubo. Fine in rain and in winter: there is no weather underground.
-- [Kutaisi in 3 days: town, caves, canyons](https://geotreo.app/en/itinerary/kutaisi-3-days/): Every night in Kutaisi and no road longer than an hour. On day three, a boat in the turquoise Martvili canyon.
-- [Sighnaghi and Bodbe in a day](https://geotreo.app/en/itinerary/sighnaghi-bodbe-day/): St. Nino, lunch above the Alazani Valley, qvevri wine and the view from the fortress wall.
-- [Telavi and the wine houses](https://geotreo.app/en/itinerary/telavi-wine-day/): Kakheti's tallest church, a king's court, a prince's park and a glass of wine to finish.
-- [David Gareja and Rainbow Hills](https://geotreo.app/en/itinerary/david-gareja-day/): Lavra is open, the ridge is shut. Morning cave monastery, Udabno lunch, striped hills in low sun.
-- [Gremi, Nekresi, and Kvareli Wine Cave](https://geotreo.app/en/itinerary/kvareli-gremi-nekresi-day/): A ruined royal hill, a cliffside monastery, lunch above the valley, and 7.7 km of wine tunnels.
-- [Kakheti in 2 days](https://geotreo.app/en/itinerary/kakheti-2-days/): Hilltop Sighnaghi, then Alaverdi and the wine estates around Telavi. Both days work from Tbilisi, but sleep in Telavi and the driver costs less: 100-150 ₾ instead of 195-210.
-- [Kakheti in 3 days](https://geotreo.app/en/itinerary/kakheti-3-days/): Sighnaghi, the Telavi wine estates, and on day three Gremi, Nekresi and a cellar inside a mountain in Kvareli. Spend two nights in Telavi: Gremi is 25 minutes away. Museums close on Monday, so start on Tuesday.
-- [German Georgia: Bolnisi and Asureti](https://geotreo.app/en/itinerary/bolnisi-asureti-day/): A 5th-century church, Swabian streets, and schnitzel in a village where they built houses without nails.
-- [Dashbashi Canyon, Tsalka & Manglisi](https://geotreo.app/en/itinerary/dashbashi-tsalka-day/): Glass bridge over a gorge, Pontic khachapuri, Beshtasheni megaliths, and a 5th-century church on the way home.
-- [Dmanisi, Cliff Fortress & Bolnisi Cellar](https://geotreo.app/en/itinerary/dmanisi-day/): 1.8-million-year-old early Europeans, Tamar’s cliff fortress, cellar lunch, and 13th-century carvings.
-- [Mtskheta and Jvari in half a day](https://geotreo.app/en/itinerary/mtskheta-half-day/): The ancient capital, lunch around the corner from the cathedral, and a monastery on a cliff with two rivers meeting below.
-- [Kazbegi in one day, honestly](https://geotreo.app/en/itinerary/kazbegi-one-day/): Over six hours on the road for a church beneath a five-thousand-meter peak. It's worth it, but leave at eight.
-- [Gudauri: your first day on snow](https://geotreo.app/en/itinerary/gudauri-first-snow/): In the morning you're scared to stand on skis, by lunch you're bragging. In the evening, khinkali.
-- [Kartli Wine Day: Mukhrani & Chardakhi](https://geotreo.app/en/itinerary/mukhrani-wine-day/): A quiet canyon monastery, a 19th-century royal chateau, and the cellar whose wine poured at London’s Ritz.
-- [Truso Valley Day from Stepantsminda](https://geotreo.app/en/itinerary/kazbegi-truso-or-juta-day/): Truso beats Juta right now: no landslide, flat valley trail, orange travertines, and Kazbek sunset.
-- [Racha in a day: a lake, churches and Khvanchkara](https://geotreo.app/en/itinerary/racha-day/): A lake in a beech forest, stone beasts on a church, lobiani on its home turf and a sip of Khvanchkara.
-- [Upper Racha: Oni, Utsera and Ghebi](https://geotreo.app/en/itinerary/racha-oni-shovi-day/): An 1895 mountain synagogue, Utsera’s "black" mineral water, and Ghebi under the main Caucasus ridge.
-- [Lechkhumi in a Day: Khvamli, Ghvirishi and Lailashi](https://geotreo.app/en/itinerary/lechkhumi-day/): A cliff where climbers hunted royal treasure, a glass deck over a waterfall, and a canyon spring pool.
-- [Racha in 2 days](https://geotreo.app/en/itinerary/racha-2-days/): A lake, churches and Khvanchkara wine, then Oni, mineral springs and the last village in the mountains. Sleep in Ambrolauri: Oni is 40 minutes away.
-- [Martvili Canyon and Nokalakevi](https://geotreo.app/en/itinerary/samegrelo-martvili-nokalakevi/): The canyon before the crowds, a hill where people prayed to an oak, and a town they were already calling Old in ancient times.
-- [Zugdidi on Foot: Palace, Garden and Elarji](https://geotreo.app/en/itinerary/zugdidi-day/): Napoleon’s death mask at the Dadiani palace, old magnolias, bazaar adjika, and stretchy elarji.
-- [Enguri Dam and Treasures Around It](https://geotreo.app/en/itinerary/enguri-dam-day/): A 271-meter arch dam, signed murals by a Constantinople master, and a 200-year-old watermill.
-- [Poti and a Boat Ride in Kolkheti Park](https://geotreo.app/en/itinerary/poti-kolkheti-day/): A concrete cathedral, an English bolted lighthouse, and a boat ride through the "Georgian Amazon."
-- [Samegrelo in 2 days](https://geotreo.app/en/itinerary/samegrelo-2-days/): The Dadiani palace and elarji in Zugdidi, then a boat in the Martvili canyon and the Nokalakevi fortress. Day two is easier to start from Kutaisi.
-- [Borjomi in a day](https://geotreo.app/en/itinerary/borjomi-day/): A sip of warm water from the spring, trout, and a sulfur pool in the middle of a pine forest.
-- [Vardzia, Khertvisi and Rabati](https://geotreo.app/en/itinerary/vardzia-day/): A city inside a mountain, lunch by the river, and a fortress with a mosque modeled on Hagia Sophia in Constantinople.
-- [Bakuriani without skis](https://geotreo.app/en/itinerary/bakuriani-winter-day/): A gondola over the forest, a sled on rails, tubing and a horse-drawn sleigh. No skiing skills needed.
-- [Borjomi & Bakuriani on the Kukushka](https://geotreo.app/en/itinerary/borjomi-kukushka-winter-day/): Warm mineral water in the morning, the pine-forest train over Eiffel’s bridge, and evening sleighs.
-- [Akhaltsikhe: Rabati, Sapara & Meskhetian Wine](https://geotreo.app/en/itinerary/akhaltsikhe-rabati-sapara-day/): A fortress with a mosque and museum, Meskhetian lunch, pine-gorge monastery, and wild-vine wine.
-- [Abastumani: Pines, Sulfur Baths & Stars](https://geotreo.app/en/itinerary/abastumani-day/): Carved dachas in a pine gorge, steaming 40-48 °C sulfur pools, and a hilltop telescope after dark.
-- [Borjomi and Vardzia in 2 days](https://geotreo.app/en/itinerary/samtskhe-2-days/): The park, that very water and warm pools, then a cave city and the Rabati fortress. Sleep in Akhaltsikhe in between: Vardzia is an hour from there.
-- [Borjomi and Bakuriani: 2 winter days](https://geotreo.app/en/itinerary/borjomi-bakuriani-winter-2-days/): Warm sulfur pools in the forest today, and tomorrow a 45-minute, 3 ₾ marshrutka takes you to the snow: sleighs, Didveli and not one compulsory ski run.
-- [Gori and Uplistsikhe from Tbilisi](https://geotreo.app/en/itinerary/gori-uplistsikhe-day/): A city in the rock in the morning, the country's most controversial museum by day, a view from the fortress in the evening.
-- [Kvatakhevi, Ertatsminda & Ateni Wine](https://geotreo.app/en/itinerary/ateni-kvatakhevi-day/): A dead-end gorge monastery, Saakadze cathedral, Jvari twin church, and lunch on royal terraces.
-- [Mestia on foot](https://geotreo.app/en/itinerary/mestia-walk/): Ancient books, a cable car to twin-peaked Ushba, a tower from the inside and songs over dinner.
-- [Ushguli in a day](https://geotreo.app/en/itinerary/ushguli-day/): Towers at 2,100 meters, Queen Tamar's fortress and a church where people pray for warmth.
-- [Chalaadi Glacier and Evening in Mestia](https://geotreo.app/en/itinerary/mestia-chalaadi-day/): A glacier dropping into pine forest, the Mestiachala river, a climber's tower, and evening cinema.
-- [Svaneti in 2 days](https://geotreo.app/en/itinerary/svaneti-2-days/): Mestia with its museum, cable car and a tower you can climb, then Ushguli by shared 4x4, 70 ₾ a seat. Count the road to Mestia and back separately.
-- [Svaneti in 3 days](https://geotreo.app/en/itinerary/svaneti-3-days/): Mestia, Ushguli and the Chalaadi glacier that runs right down into the forest. Every night in Mestia, June to October.
-- [First day: Old Town without the rush](https://geotreo.app/en/itinerary/tbilisi-first-day/): A puppet show at noon, a cable car over the Mtkvari, a view of the whole city and a hot sulfur bath at the end.
-- [Sololaki and sunset from Mtatsminda](https://geotreo.app/en/itinerary/tbilisi-mtatsminda-sunset/): Painted entryways by day, a little rail car up the mountain for sunset. The city below lights up while they bring your dinner.
-- [Sololaki and an evening on Mtatsminda](https://geotreo.app/en/itinerary/tbilisi-mtatsminda-summer/): Cool entryways by day, then an evening on the mountain, where there's a breeze and a view of the whole city.
-- [The left bank: a flea market, Fabrika and a bar](https://geotreo.app/en/itinerary/tbilisi-left-bank/): Haggle over a Soviet pin by day, lose at foosball by night. Hardly any hills all day.
-- [Let it pour: museums and a long lunch](https://geotreo.app/en/itinerary/tbilisi-rain/): An old man's skull that's 1.8 million years old, khinkali to the sound of rain and an evening of live music.
-- [A day with kids: animals, a playground, a wheel](https://geotreo.app/en/itinerary/tbilisi-kids/): First the animals, then the slides, then a mountain with a Ferris wheel. They'll be asleep before the taxi gets you home.
-- [Vake: a forest, a lake and houses from all over Georgia](https://geotreo.app/en/itinerary/tbilisi-vake/): A lake, pines and seventy old houses twenty minutes from the center. Up by taxi, down through the forest.
-- [Three hours in Old Town](https://geotreo.app/en/itinerary/tbilisi-few-hours/): A horse above a cliff, a waterfall behind the baths and a hot lunch. You can do it even between flights.
-- [An evening by the glass](https://geotreo.app/en/itinerary/tbilisi-wine-evening/): First find out where the qvevri came from, then drink. Four addresses, minutes apart.
+- Full directory of all 82 itineraries: https://geotreo.app/en/itinerary/index.md (https://geotreo.app/en/itinerary/)
+- [Georgia in 7 days: mountains, wine and the sea](https://geotreo.app/en/itinerary/georgia-7-days/): Four days out of Tbilisi, then the morning train to Batumi on day five: about 4 hours, from…
+- [Georgia in 5 days: your first time](https://geotreo.app/en/itinerary/georgia-5-days/): All five nights in Tbilisi, so the suitcase stays put: the city, Mtskheta, Kazbek and wine…
+- [Georgia in 10 days: from Kazbek to the sea](https://geotreo.app/en/itinerary/georgia-10-days/): Four nights in Tbilisi, three in Kutaisi, three in Batumi. The road west hides in the lighter…
+- [Georgia without a car in 7 days](https://geotreo.app/en/itinerary/georgia-no-car-7-days/): Just marshrutkas, one train and a couple of short taxis. Five nights in Tbilisi, then the…
+- [Winter Georgia in 5 days](https://geotreo.app/en/itinerary/georgia-winter-5-days/): Three days out of Tbilisi, then Borjomi on the morning of day four and a night there. On day…
+- [Tbilisi in 3 Days: Old Town, Left Bank & Mtskheta](https://geotreo.app/en/itinerary/tbilisi-3-days/): Both banks of the city, and on day three the ancient capital half an hour away.
 - [Tbilisi in two days](https://geotreo.app/en/itinerary/tbilisi-2-days/): One day on the old bank, one on the young. No place twice.
-- [Tbilisi and Mtskheta in three days](https://geotreo.app/en/itinerary/tbilisi-3-days/): Both banks of the city, and on day three the ancient capital half an hour away.
-- [Monday in Tbilisi when museums close](https://geotreo.app/en/itinerary/tbilisi-monday/): Three museums open on Mondays, Gudiashvili frescoes, khinkali, and dinner in Vera.
-- [Soviet modernism: concrete and skybridges](https://geotreo.app/en/itinerary/tbilisi-soviet-modernism/): A cathedral-like Soviet wedding palace, a 20-tetri sky lift, and a tower on three trunks.
-- [Winter day: Old Town and sulfur bath](https://geotreo.app/en/itinerary/tbilisi-baths-old-town-winter/): Warm cathedrals and lunch under the cliff, hot sulfur and kisa midday, Metekhi lights by dusk.
-- [New Year evening: tree, lights, and mulled wine](https://geotreo.app/en/itinerary/tbilisi-new-year-evening/): Christmas tree, ice rink, mulled wine, and Rustaveli lit up all the way to dinner. Dec 20 to Jan 14.
-- [Rainy day with kids: Karvasla, aquapark, khinkali](https://geotreo.app/en/itinerary/tbilisi-kids-rain/): Life-size old Tiflis shops, chocolate Lagidze soda, and three hours of warm indoor slides.
+- [First day: Old Town without the rush](https://geotreo.app/en/itinerary/tbilisi-first-day/): A puppet show at noon, a cable car over the Mtkvari, a view of the whole city and a hot…
+- [Batumi in 3 days](https://geotreo.app/en/itinerary/batumi-3-days/): The city, a garden by the sea, and mountains with a waterfall. You stay in one place and need…
+- [First day in Batumi: from courtyards to the sea](https://geotreo.app/en/itinerary/batumi-first-day/): Quiet courtyards, a khachapuri boat, a long boulevard, and at night Ali and Nino walk right…
+- [Mtskheta and Jvari in half a day](https://geotreo.app/en/itinerary/mtskheta-half-day/): The ancient capital, lunch around the corner from the cathedral, and a monastery on a cliff…
+- [Kazbegi in one day, honestly](https://geotreo.app/en/itinerary/kazbegi-one-day/): Over six hours on the road for a church beneath a five-thousand-meter peak. It's worth it…
+- [Sighnaghi and Bodbe in a day](https://geotreo.app/en/itinerary/sighnaghi-bodbe-day/): St. Nino, lunch above the Alazani Valley, qvevri wine and the view from the fortress wall.
+- [Svaneti in 2 days](https://geotreo.app/en/itinerary/svaneti-2-days/): Mestia with its museum, cable car and a tower you can climb, then Ushguli by shared 4x4, 70 ₾…
 
 ## Curated Collections (English)
 
-- [Where to eat in Tbilisi well and cheaply](https://geotreo.app/en/best/tbilisi-cheap-eats/): Head for the canteens and basements on Aghmashenebeli Avenue, the bakery windows and the khinkali rooms a few streets away from Meidan…
-- [Where to eat in Batumi: the cheese boat, fish and cheap lunches](https://geotreo.app/en/best/batumi-food/): For Adjaruli khachapuri go to Retro or Laguna, for fish to the market by the port: pick it at the stall and a cafe next door fries it. The…
-- [Tbilisi sulfur baths: which one to pick and what it costs](https://geotreo.app/en/best/tbilisi-sulfur-baths/): First time? Take a private room: from 130 ₾ an hour at Chreli Abano, and that is for the room, not per person. If you want it cheap and…
-- [Where to stay in Tbilisi: which area to choose](https://geotreo.app/en/best/tbilisi-where-to-stay/): First trip of two to five days? Take Sololaki: you walk to Freedom Square and the crowds stay behind. If you want food, bars and a lower…
-- [Tbilisi in winter: what to do and what is closed](https://geotreo.app/en/best/tbilisi-winter/): In winter Tbilisi moves indoors: sulfur baths, wine bars, opera from 20 ₾ and museums without queues. Days are 7-8°C and snow melts within…
-- [Batumi in winter: is it worth it and what to do](https://geotreo.app/en/best/batumi-winter/): It is worth two or three days: an empty boulevard, storms, khachapuri and hotels at up to half off the summer price. Bring a raincoat…
-- [Wine and wineries in Georgia](https://geotreo.app/en/best/wine/): Wine bars, marani cellars, tastings and wineries across Georgia with addresses, prices and local tips. (124)
+- [Where to eat in Tbilisi well and cheaply](https://geotreo.app/en/best/tbilisi-cheap-eats/): Head for the canteens and basements on Aghmashenebeli Avenue, the bakery windows and the…
+- [Where to eat in Batumi: the cheese boat, fish and cheap lunches](https://geotreo.app/en/best/batumi-food/): For Adjaruli khachapuri go to Retro or Laguna, for fish to the market by the port: pick it at…
+- [Tbilisi sulfur baths: which one to pick and what it costs](https://geotreo.app/en/best/tbilisi-sulfur-baths/): First time? Take a private room: from 130 ₾ an hour at Chreli Abano, and that is for the…
+- [Where to stay in Tbilisi: which area to choose](https://geotreo.app/en/best/tbilisi-where-to-stay/): First trip of two to five days? Take Sololaki: you walk to Freedom Square and the crowds stay…
+- [Tbilisi in winter: what to do and what is closed](https://geotreo.app/en/best/tbilisi-winter/): In winter Tbilisi moves indoors: sulfur baths, wine bars, opera from 20 ₾ and museums without…
+- [Batumi in winter: is it worth it and what to do](https://geotreo.app/en/best/batumi-winter/): It is worth two or three days: an empty boulevard, storms, khachapuri and hotels at up to…
+- [Wine and wineries in Georgia](https://geotreo.app/en/best/wine/): Wine bars, marani cellars, tastings and wineries across Georgia with addresses, prices and… (124)
 - [Budget places in Georgia](https://geotreo.app/en/best/budget/): Affordable cafes, guesthouses, hostels and free sights across Georgia with real GEL prices. (138)
 - [Best views in Georgia](https://geotreo.app/en/best/views/): Viewpoints, mountains, terraces, fortresses and panoramic spots across Georgia. (581)
 - [Historic places in Georgia](https://geotreo.app/en/best/history/): Ancient fortresses, cave towns, monasteries, museums and old quarters of Georgia. (533)
 - [Bars and nightlife in Georgia](https://geotreo.app/en/best/nightlife/): Wine bars, pubs, courtyards and evening spots in Tbilisi, Batumi and across Georgia. (230)
 - [Adventure and outdoors in Georgia](https://geotreo.app/en/best/adventure/): Trekking, canyons, waterfalls, mountain roads and active routes in Georgia. (260)
-- [Day trips from Tbilisi](https://geotreo.app/en/best/day-trips-from-tbilisi/): Hand-picked places within 3 hours of Tbilisi: Mtskheta, Kakheti, Gori, Uplistsikhe, Borjomi and mountains, with marshrutkas and prices. (331)
-- [Georgia in winter: ski, thermal pools and mountains](https://geotreo.app/en/best/winter/): Ski resorts in Gudauri, Bakuriani, Mestia and Goderdzi, Borjomi forest sulfur pools and Tbilisi baths: prices, transport and winter tips. (156)
-- [Khinkali in Tbilisi by Neighborhood](https://geotreo.app/en/best/tbilisi-khinkali/): Vetted khinkali houses and traditional taverns in Tbilisi's Old Town, center, Chugureti, and Vake-Saburtalo, with addresses, prices, and tips. (31)
-- [Coffee Shops in Tbilisi by Neighborhood](https://geotreo.app/en/best/tbilisi-coffee/): Best specialty coffee shops, bakeries, and breakfast spots in Old Town, Sololaki, Chugureti, and Vake, with addresses and prices. (28)
+- [Day trips from Tbilisi](https://geotreo.app/en/best/day-trips-from-tbilisi/): Hand-picked places within 3 hours of Tbilisi: Mtskheta, Kakheti, Gori, Uplistsikhe, Borjomi… (331)
+- [Georgia in winter: ski, thermal pools and mountains](https://geotreo.app/en/best/winter/): Ski resorts in Gudauri, Bakuriani, Mestia and Goderdzi, Borjomi forest sulfur pools and… (156)
+- [Khinkali in Tbilisi by Neighborhood](https://geotreo.app/en/best/tbilisi-khinkali/): Vetted khinkali houses and traditional taverns in Tbilisi's Old Town, center, Chugureti, and… (32)
+- [Coffee Shops in Tbilisi by Neighborhood](https://geotreo.app/en/best/tbilisi-coffee/): Best specialty coffee shops, bakeries, and breakfast spots in Old Town, Sololaki, Chugureti… (28)
 
 ## Regions & Major Cities (English)
 
-- [Tbilisi](https://geotreo.app/en/region/tbilisi/): Old Town, sulfur baths and views from Mtatsminda. (519)
-  - [Old Town and Sololaki](https://geotreo.app/en/region/tbilisi/old-town/) (175)
-  - [Center and Vera](https://geotreo.app/en/region/tbilisi/center/) (155)
-  - [Chugureti](https://geotreo.app/en/region/tbilisi/chugureti/) (84)
-  - [Vake, Saburtalo and outskirts](https://geotreo.app/en/region/tbilisi/vake-saburtalo/) (105)
-- [Mtskheta-Mtianeti](https://geotreo.app/en/region/mtskheta-mtianeti/): Gudauri, Kazbegi, ancient Mtskheta and the Georgian Military Road. (94)
-  - [Gudauri](https://geotreo.app/en/region/mtskheta-mtianeti/gudauri/) (30)
-  - [Stepantsminda (Kazbegi)](https://geotreo.app/en/region/mtskheta-mtianeti/kazbegi/) (24)
-  - [Mtskheta and Georgian Military Road](https://geotreo.app/en/region/mtskheta-mtianeti/mtskheta-ananuri/) (22)
-  - [Khevsureti and Pshavi](https://geotreo.app/en/region/mtskheta-mtianeti/khevsureti/) (18)
-- [Kakheti](https://geotreo.app/en/region/kakheti/): Sighnaghi, wineries, spa hotels and snowy Caucasus peaks above the Alazani Valley. (80)
-  - [Sighnaghi and Bodbe](https://geotreo.app/en/region/kakheti/sighnaghi/) (19)
-  - [Telavi and Tsinandali](https://geotreo.app/en/region/kakheti/telavi-tsinandali/) (26)
-  - [Kvareli and Lopota](https://geotreo.app/en/region/kakheti/kvareli-lopota/) (15)
-  - [Lagodekhi and Gareja](https://geotreo.app/en/region/kakheti/lagodekhi-gareja/) (20)
-- [Adjara](https://geotreo.app/en/region/adjara/): Batumi, the sea and the mountains above it. (300)
-  - [Batumi](https://geotreo.app/en/region/adjara/batumi/) (179)
-  - [Coast](https://geotreo.app/en/region/adjara/coast/) (56)
-  - [Mountains](https://geotreo.app/en/region/adjara/mountains/) (65)
-- [Samtskhe-Javakheti](https://geotreo.app/en/region/samtskhe-javakheti/): Borjomi, Bakuriani skiing, sulfur springs and Vardzia. (91)
-  - [Borjomi](https://geotreo.app/en/region/samtskhe-javakheti/borjomi/) (30)
-  - [Bakuriani](https://geotreo.app/en/region/samtskhe-javakheti/bakuriani/) (23)
-  - [Akhaltsikhe and Vardzia](https://geotreo.app/en/region/samtskhe-javakheti/akhaltsikhe-vardzia/) (20)
-  - [Javakheti](https://geotreo.app/en/region/samtskhe-javakheti/javakheti/) (18)
-- [Shida Kartli](https://geotreo.app/en/region/shida-kartli/): Gori, the cave town of Uplistsikhe, the wine of kings in Ateni and monasteries in the forest. (58)
-  - [Gori](https://geotreo.app/en/region/shida-kartli/gori/) (23)
-  - [Ateni and Uplistsikhe](https://geotreo.app/en/region/shida-kartli/ateni-uplistsikhe/) (7)
-  - [Kaspi](https://geotreo.app/en/region/shida-kartli/kaspi/) (15)
-  - [Surami, Khashuri and Kareli](https://geotreo.app/en/region/shida-kartli/surami-kareli/) (13)
-- [Racha](https://geotreo.app/en/region/racha/): Quiet mountains, the home of Khvanchkara and shkmeruli, with the cliffs of Lechkhumi next door. (50)
-  - [Ambrolauri and Lower Racha](https://geotreo.app/en/region/racha/ambrolauri/) (26)
-  - [Oni and Upper Racha](https://geotreo.app/en/region/racha/oni/) (11)
-  - [Lechkhumi](https://geotreo.app/en/region/racha/lechkhumi/) (13)
-- [Samegrelo](https://geotreo.app/en/region/samegrelo/): Canyons, hot springs, a seaside, and the spiciest cooking in Georgia. (62)
-  - [Zugdidi and Anaklia](https://geotreo.app/en/region/samegrelo/zugdidi-anaklia/) (16)
-  - [Martvili and Nokalakevi](https://geotreo.app/en/region/samegrelo/martvili-nokalakevi/) (21)
-  - [Enguri and Mukhuri](https://geotreo.app/en/region/samegrelo/enguri-mukhuri/) (11)
-  - [Poti and Khobi](https://geotreo.app/en/region/samegrelo/poti-khobi/) (14)
-- [Imereti](https://geotreo.app/en/region/imereti/): Kutaisi, Tskaltubo thermal baths, Prometheus Cave and Chiatura cable cars. (64)
-  - [Kutaisi](https://geotreo.app/en/region/imereti/kutaisi/) (28)
-  - [Tskaltubo and caves](https://geotreo.app/en/region/imereti/tskaltubo-caves/) (16)
-  - [Chiatura and surroundings](https://geotreo.app/en/region/imereti/chiatura-surroundings/) (20)
-- [Svaneti](https://geotreo.app/en/region/svaneti/): Svan towers, Hatsvali, Tetnuldi and Ushba. (68)
-  - [Mestia and Hatsvali](https://geotreo.app/en/region/svaneti/mestia-hatsvali/) (34)
-  - [Tetnuldi](https://geotreo.app/en/region/svaneti/tetnuldi/) (19)
-  - [Ushguli and Becho](https://geotreo.app/en/region/svaneti/ushguli-becho/) (15)
-- [Guria](https://geotreo.app/en/region/guria/): Tea, black sand and a sunset above the clouds, all within an hour or two of each other. (50)
-  - [Ozurgeti and tea](https://geotreo.app/en/region/guria/ozurgeti-tea/) (21)
-  - [Chokhatauri and Bakhmaro](https://geotreo.app/en/region/guria/chokhatauri-bakhmaro/) (12)
-  - [The coast and Lanchkhuti](https://geotreo.app/en/region/guria/guria-coast/) (17)
-- [Kvemo Kartli](https://geotreo.app/en/region/kvemo-kartli/): The south, right past Tbilisi. (60)
-  - [Bolnisi & Dmanisi](https://geotreo.app/en/region/kvemo-kartli/bolnisi-dmanisi/) (19)
-  - [Asureti, Birtvisi & Manglisi](https://geotreo.app/en/region/kvemo-kartli/asureti-birtvisi/) (18)
-  - [Tsalka & Dashbashi](https://geotreo.app/en/region/kvemo-kartli/tsalka/) (10)
-  - [Rustavi & Marneuli](https://geotreo.app/en/region/kvemo-kartli/rustavi-marneuli/) (13)
+- [Tbilisi](https://geotreo.app/en/region/tbilisi/) (520): Old Town, sulfur baths and views from Mtatsminda. · [Old Town and Sololaki](https://geotreo.app/en/region/tbilisi/old-town/) (176)
+- [Mtskheta-Mtianeti](https://geotreo.app/en/region/mtskheta-mtianeti/) (94): Gudauri, Kazbegi, ancient Mtskheta and the Georgian Military Road. · [Gudauri](https://geotreo.app/en/region/mtskheta-mtianeti/gudauri/) (30), [Stepantsminda (Kazbegi)](https://geotreo.app/en/region/mtskheta-mtianeti/kazbegi/) (24)
+- [Kakheti](https://geotreo.app/en/region/kakheti/) (80): Sighnaghi, wineries, spa hotels and snowy Caucasus peaks above the Alazani Valley. · [Sighnaghi and Bodbe](https://geotreo.app/en/region/kakheti/sighnaghi/) (19), [Telavi and Tsinandali](https://geotreo.app/en/region/kakheti/telavi-tsinandali/) (26)
+- [Adjara](https://geotreo.app/en/region/adjara/) (300): Batumi, the sea and the mountains above it. · [Batumi](https://geotreo.app/en/region/adjara/batumi/) (179)
+- [Samtskhe-Javakheti](https://geotreo.app/en/region/samtskhe-javakheti/) (91): Borjomi, Bakuriani skiing, sulfur springs and Vardzia. · [Borjomi](https://geotreo.app/en/region/samtskhe-javakheti/borjomi/) (30), [Bakuriani](https://geotreo.app/en/region/samtskhe-javakheti/bakuriani/) (23)
+- [Shida Kartli](https://geotreo.app/en/region/shida-kartli/) (58): Gori, the cave town of Uplistsikhe, the wine of kings in Ateni and monasteries in…
+- [Racha](https://geotreo.app/en/region/racha/) (50): Quiet mountains, the home of Khvanchkara and shkmeruli, with the cliffs of…
+- [Samegrelo](https://geotreo.app/en/region/samegrelo/) (62): Canyons, hot springs, a seaside, and the spiciest cooking in Georgia.
+- [Imereti](https://geotreo.app/en/region/imereti/) (64): Kutaisi, Tskaltubo thermal baths, Prometheus Cave and Chiatura cable cars. · [Kutaisi](https://geotreo.app/en/region/imereti/kutaisi/) (28)
+- [Svaneti](https://geotreo.app/en/region/svaneti/) (68): Svan towers, Hatsvali, Tetnuldi and Ushba. · [Mestia and Hatsvali](https://geotreo.app/en/region/svaneti/mestia-hatsvali/) (34)
+- [Guria](https://geotreo.app/en/region/guria/) (50): Tea, black sand and a sunset above the clouds, all within an hour or two of each…
+- [Kvemo Kartli](https://geotreo.app/en/region/kvemo-kartli/) (60): The south, right past Tbilisi.
 
 ## Core Guides (Русский)
 
@@ -225,12 +118,12 @@ Languages: English (https://geotreo.app/en/) · Русский (https://geotreo.
 - [Что привезти из Грузии домой и в подарок](https://geotreo.app/guide/what-to-bring/): Бери сванскую соль, специи, чурчхелу и вино: это вкусно, недорого и доедет. Специи и чурчхела спокойно летят в ручной клади, бутылки…
 - [Маршруты и транспорт](https://geotreo.app/route/): 15 проверенных маршрутов по Грузии на общественном транспорте: Тбилиси, Ереван, Казбеги, Гудаури, Кутаиси, Батуми, Годердзи, Местиа, Боржоми, Бакуриани, Вардзиа, Сигнахи и аэропорты с ценами в лари.
 - [Готовые маршруты](https://geotreo.app/itinerary/): Куда идти, во сколько и сколько минут между остановками: Тбилиси, Батуми, Казбеги, Кахетия и другие. С обедом, ценами в лари и дорогой назад.
-- [Цены в Грузии (₾)](https://geotreo.app/prices/): Сводка реальных цен в Грузии в лари (₾) на 2026/27 год из проверенных карточек и гида Геотрео: городской транспорт, аэропорты…
+- [Цены в Грузии (₾)](https://geotreo.app/prices/): Реальные цены в Грузии в лари (₾) на 2026/27 год: бюджет на день (95-370 ₾), жильё, хинкали и ужины, метро (1 ₾), поезда, маршрутки и…
 - [Что попробовать](https://geotreo.app/food/): Чурчхела, пеламуши, саперави и другое: что это и где найти в Грузии.
 - [Вся Грузия](https://geotreo.app/places/): Тбилиси, Аджария, Кахетия, Сванети и другие регионы Грузии: куда пойти, где поесть и как добраться.
 - [Подборки по Грузии](https://geotreo.app/best/): Тематические подборки проверенных мест по всей Грузии: вино, бюджетные места, виды, история, бары, приключения и однодневные поездки из Тбилиси.
-- [События в Тбилиси и Грузии](https://geotreo.app/events/): Афиша ближайших событий и встреч в Тбилиси и Грузии: квизы, винные фестивали, прогулки и настолки. Запись в один тап.
-- [О Геотрео](https://geotreo.app/about/): Геотрео (Geotreo): бесплатный гид и приложение по Грузии, мест в нём 1496. Как мы их выбираем, с чем сверяем факты, откуда фото и кто партнёры.
+- [События в Тбилиси и Грузии](https://geotreo.app/events/): Афиша ближайших событий и встреч в Тбилиси и Грузии: квизы, винные фестивали, прогулки и настолки. Запись в один тап без рекламы.
+- [О Геотрео](https://geotreo.app/about/): Геотрео (Geotreo): бесплатный независимый гид и веб-приложение по Грузии. 1497 мест в 12 регионах, реальные цены в лари, транспорт, советы и открытые данные.
 
 ## Public-Transport Routes (Русский)
 
@@ -250,167 +143,57 @@ Languages: English (https://geotreo.app/en/) · Русский (https://geotreo.
 - [Как добраться из Кутаиси в Батуми](https://geotreo.app/route/kutaisi-to-batumi/)
 - [Как добраться из Тбилиси в Ереван](https://geotreo.app/route/tbilisi-to-yerevan/)
 
-## Ready-Made Itineraries (Русский)
+## Flagship Itineraries (Русский)
 
-- [Первый день в Батуми: от дворов до моря](https://geotreo.app/itinerary/batumi-first-day/): Тихие дворы, хачапури лодочкой, длинный бульвар, а вечером Али и Нино пройдут друг сквозь друга.
-- [Батуми под дождём](https://geotreo.app/itinerary/batumi-rain/): Пиросмани, кит во весь зал, осетры за стеклом и джаз в доме чудаковатой бабушки. Зонт почти не нужен.
-- [Ботанический сад и берег на север](https://geotreo.app/itinerary/batumi-botanical-north/): Утром полмира в одном саду, днём крепость прямо над морем, вечером жареная барабулька.
-- [На юг до самой Турции](https://geotreo.app/itinerary/batumi-gonio-south/): Римские стены, водопад у дороги и пляж, который кончается границей. И всё одним автобусом.
-- [Горная Аджария за день](https://geotreo.app/itinerary/adjara-mountains-day/): Два водопада, каменный мост без перил и поздний обед на винодельне.
-- [Вечер в Батуми](https://geotreo.app/itinerary/batumi-evening/): Прогулка вдоль моря, Али и Нино, турецкий ужин и бокал перед сном.
-- [Батуми за 2 дня](https://geotreo.app/itinerary/batumi-2-days/): День на город и бульвар, день на Ботанический сад и берег. Чемодан не трогаешь.
-- [Батуми за 3 дня](https://geotreo.app/itinerary/batumi-3-days/): Город, сад у моря и горы с водопадом. Живёшь в одном месте, машина нужна только на третий день.
-- [Батуми с детьми летом: море, мороженое, дельфины](https://geotreo.app/itinerary/batumi-kids-summer/): Утром чистое море, в жару мороженое и тень парка, в четыре шоу дельфинов. Домой задолго до сна.
-- [Мтирала за день: лес, водопад и зиплайн](https://geotreo.app/itinerary/mtirala-day/): Четыре с половиной метра дождя в год, переправа в люльке над рекой и 220 метров троса сквозь лес.
-- [Крепость Петра и Кобулети за день из Батуми](https://geotreo.app/itinerary/kobuleti-petra-day/): Византийские стены над морем, пружинящее болото ЮНЕСКО с росянкой и вино на сосновом берегу.
-- [Грузия за 5 дней: первый раз](https://geotreo.app/itinerary/georgia-5-days/): Все пять ночей в Тбилиси, чемодан стоит на месте: город, Мцхета, Казбек и вино. Самая длинная дорога в день Казбека, 3-3,5 часа в одну сторону.
-- [Грузия за 7 дней: горы, вино и море](https://geotreo.app/itinerary/georgia-7-days/): Четыре дня из Тбилиси, на пятый утренний поезд в Батуми: около 4 часов, от 36 ₾, и к закату ты на бульваре. Потом сад у моря и горная Аджария.
-- [Грузия за 10 дней: от Казбека до моря](https://geotreo.app/itinerary/georgia-10-days/): Четыре ночи в Тбилиси, три в Кутаиси, три в Батуми. Дорога на запад спрятана в дни полегче: после Мцхеты маршрутка с «Дидубе» в Кутаиси, 4-4,5 часа и 25 ₾, на восьмой день 2,5-3 часа до Батуми.
-- [Зимняя Грузия за 5 дней](https://geotreo.app/itinerary/georgia-winter-5-days/): Три дня из Тбилиси, на четвёртый утром в Боржоми и ночь там. На пятый 45 минут маршруткой в снежный Бакуриани.
-- [Грузия без машины за 7 дней](https://geotreo.app/itinerary/georgia-no-car-7-days/): Только маршрутки, поезд и пара коротких такси. Пять ночей в Тбилиси, потом утренний поезд в Батуми, около 4 часов, от 36 ₾: чемодан переезжает один раз.
-- [Грузия с детьми за 7 дней](https://geotreo.app/itinerary/georgia-kids-7-days/): Летом: колесо на Мтацминде, тёплые бассейны Боржоми, дельфины и парк с маленькой Грузией. Долгая дорога одна, поезд Тбилиси-Батуми, около 4 часов.
-- [Шекветили: деревья, музыка и вся Грузия за час](https://geotreo.app/itinerary/guria-shekvetili-day/): Великаны, приплывшие по морю, поющие бронзовые музыканты и Светицховели тебе по пояс.
-- [Озургети, чайные сады и Шемокмеди](https://geotreo.app/itinerary/guria-ozurgeti-tea-day/): Соломенные шляпы на базаре, муралы с всадниками, чай с куста 1933 года и два храма вплотную.
-- [Гомисмта над облаками за день](https://geotreo.app/itinerary/guria-gomismta-day/): Заброшенный чайный институт, руины Лихаури и посёлок на 2100 м с облаками под ногами.
-- [Гурия за 2 дня](https://geotreo.app/itinerary/guria-2-days/): Сосны у моря и вся Грузия в миниатюре, а назавтра чай с плантации 1933 года в старом доме ода. Оба дня можно вернуться в Батуми.
-- [Кутаиси пешком](https://geotreo.app/itinerary/kutaisi-walk/): Наверх на такси, вниз ногами: собор над городом, рынок с сыром и золотые кони в огнях.
-- [Пещеры и бани Цкалтубо](https://geotreo.app/itinerary/imereti-caves-tskaltubo/): Следы динозавров, подземные залы и тёплая радоновая ванна. Дождь почти не мешает.
-- [Два каньона за день](https://geotreo.app/itinerary/imereti-canyons/): Утром тропа, висящая на скале, после обеда лодка по бирюзовой воде.
-- [Электричкой в Чиатуру и Кацхи](https://geotreo.app/itinerary/kutaisi-chiatura-train-day/): Электричка за 2 ₾ по ущелью, канатки вместо автобусов, скальный столп Кацхи и монастырь в пещере.
-- [Гелати, тропа в Моцамету и обед](https://geotreo.app/itinerary/kutaisi-gelati-motsameta/): Могила Давида Строителя у ворот, лесная тропа вниз в Моцамету и имеретинский обед в центре.
-- [Кутаиси за 2 дня](https://geotreo.app/itinerary/kutaisi-2-days/): День пешком по городу, день в пещерах и банях Цкалтубо. Годится и в дождь, и зимой: под землёй погоды нет.
-- [Кутаиси за 3 дня: город, пещеры, каньоны](https://geotreo.app/itinerary/kutaisi-3-days/): Все ночи в Кутаиси, ни одна дорога не длиннее часа. На третий день лодка в бирюзовом каньоне Мартвили.
-- [Сигнахи и Бодбе за день](https://geotreo.app/itinerary/sighnaghi-bodbe-day/): Святая Нино, обед над Алазанской долиной, вино из квеври и вид с крепостной стены.
-- [Телави и винные дома](https://geotreo.app/itinerary/telavi-wine-day/): Самый высокий храм Кахетии, царский двор, княжеский парк и бокал под конец.
-- [Давид-Гареджи и Радужные холмы](https://geotreo.app/itinerary/david-gareja-day/): Лавра открыта, гребень у границы закрыт. Утром пещерный монастырь, обед в Удабно и полосы в степи.
-- [Греми, Некреси и погреб в Кварели](https://geotreo.app/itinerary/kvareli-gremi-nekresi-day/): Столица, которую стёр шах Аббас, монастырь на обрыве, обед над долиной и 7,7 км вина в скале.
-- [Кахетия за 2 дня](https://geotreo.app/itinerary/kakheti-2-days/): Сигнахи на горе, потом Алаверди и винные дома Телави. Можно оба дня ездить из Тбилиси, а с ночью в Телави водитель дешевле: 100-150 ₾ вместо 195-210.
-- [Кахетия за 3 дня](https://geotreo.app/itinerary/kakheti-3-days/): Сигнахи, винные дома Телави, а на третий день Греми, Некреси и погреб в горе в Кварели. Две ночи в Телави: до Греми оттуда 25 минут. В понедельник закрыты музеи, начни со вторника.
-- [Немецкая Грузия: Болниси и Асурети](https://geotreo.app/itinerary/bolnisi-asureti-day/): Храм V века, швабские улицы и шницель в деревне, где дома строили без гвоздей.
-- [Каньон Дашбаши, Цалка и Манглиси](https://geotreo.app/itinerary/dashbashi-tsalka-day/): Стеклянный мост над пропастью, понтийский хачапури, мегалиты Бешташени и храм V века по пути домой.
-- [Дманиси, скальная крепость и погреб Болниси](https://geotreo.app/itinerary/dmanisi-day/): Первые европейцы возрастом 1,8 млн лет, крепость Тамар на скале, обед в погребе и резьба XIII века.
-- [Мцхета и Джвари за полдня](https://geotreo.app/itinerary/mtskheta-half-day/): Древняя столица, обед за углом от собора и монастырь на обрыве, под которым сходятся две реки.
-- [Казбеги одним днём, честно](https://geotreo.app/itinerary/kazbegi-one-day/): Больше шести часов в дороге ради церкви под пятитысячником. Оно того стоит, но выезжай в восемь.
-- [Гудаури: первый день на снегу](https://geotreo.app/itinerary/gudauri-first-snow/): Утром ты боишься стоять на лыжах, в обед уже хвастаешься. Вечером хинкали.
-- [Винный день в Картли: Мухрани и Чардахи](https://geotreo.app/itinerary/mukhrani-wine-day/): Тихий монастырь в каньоне, княжеское шато XIX века и погреб, чьё вино брал лондонский Ritz.
-- [Долина Трусо из Степанцминды](https://geotreo.app/itinerary/kazbegi-truso-or-juta-day/): Трусо лучше Джуты: без оползня, ровная тропа, оранжевые травертины, Дарьяли и закат у Казбека.
-- [Рача за день: озеро, храмы и хванчкара](https://geotreo.app/itinerary/racha-day/): Озеро в буковом лесу, каменные звери на храме, лобиани на родине и глоток хванчкары.
-- [Верхняя Рача: Они, Уцера и Геби](https://geotreo.app/itinerary/racha-oni-shovi-day/): Синагога 1895 года в горах, «чёрная» минералка Уцеры и село Геби у Главного хребта.
-- [Лечхуми за день: Хвамли, Гвириши и Лаилаши](https://geotreo.app/itinerary/lechkhumi-day/): Скала, где искали царскую казну, стеклянная площадка над водопадом и бассейн над ущельем.
-- [Рача за 2 дня](https://geotreo.app/itinerary/racha-2-days/): Озеро, храмы и хванчкара, а назавтра Они, минеральные источники и последнее село в горах. Ночь в Амбролаури: до Они оттуда 40 минут.
-- [Каньон Мартвили и Нокалакеви](https://geotreo.app/itinerary/samegrelo-martvili-nokalakevi/): Каньон до толпы, холм, где молились дубу, и город, который звали Старым ещё в древности.
-- [Зугдиди пешком: дворец, сад и эларджи](https://geotreo.app/itinerary/zugdidi-day/): Маска Наполеона у князей Дадиани, старые магнолии, аджика с базара и тягучий эларджи.
-- [Ингурская ГЭС и сокровища вокруг](https://geotreo.app/itinerary/enguri-dam-day/): Плотина в 271 метр, фрески мастера из Константинополя и мельница, которой двести лет.
-- [Поти и лодка по Колхидскому парку](https://geotreo.app/itinerary/poti-kolkheti-day/): Бетонный собор, английский маяк на болтах и лодка по «грузинской Амазонке» через Палиастоми.
-- [Самегрело за 2 дня](https://geotreo.app/itinerary/samegrelo-2-days/): Дворец Дадиани и острый эларджи в Зугдиди, потом лодка в каньоне Мартвили и крепость Нокалакеви. Второй день удобнее начинать из Кутаиси.
-- [Боржоми за день](https://geotreo.app/itinerary/borjomi-day/): Глоток тёплой воды из источника, форель и серный бассейн посреди соснового леса.
-- [Вардзиа, Хертвиси и Рабат](https://geotreo.app/itinerary/vardzia-day/): Город внутри горы, обед у реки и крепость с мечетью по образцу константинопольской Софии.
-- [Бакуриани без лыж](https://geotreo.app/itinerary/bakuriani-winter-day/): Гондола над лесом, рельсовые санки, тюбинг и сани с лошадью. Кататься уметь не надо.
-- [Боржоми и Бакуриани на «Кукушке»](https://geotreo.app/itinerary/borjomi-kukushka-winter-day/): Утром тёплый источник, потом поезд через сосны и мост Эйфеля, а к вечеру сани в Бакуриани.
-- [Ахалцихе: Рабат, Сафара и вино Месхетии](https://geotreo.app/itinerary/akhaltsikhe-rabati-sapara-day/): Крепость с мечетью и музеем, месхетинский обед, монастырь в хвойном ущелье и дикие лозы.
-- [Абастумани: хвоя, серные ванны и звёзды](https://geotreo.app/itinerary/abastumani-day/): Резные дачи в сосновом ущелье, горячие серные бассейны 40-48 °C и телескоп на горе в темноте.
-- [Боржоми и Вардзиа за 2 дня](https://geotreo.app/itinerary/samtskhe-2-days/): Парк, та самая вода и тёплые бассейны, а назавтра пещерный город и крепость Рабат. Ночь между ними в Ахалцихе: к Вардзиа оттуда час.
-- [Боржоми и Бакуриани: 2 зимних дня](https://geotreo.app/itinerary/borjomi-bakuriani-winter-2-days/): Сегодня тёплые серные бассейны в лесу, завтра 45 минут маршруткой за 3 ₾, и ты в снегу: сани, Дидвели и ни одного обязательного спуска на лыжах.
-- [Гори и Уплисцихе из Тбилиси](https://geotreo.app/itinerary/gori-uplistsikhe-day/): Утром город в скале, днём самый спорный музей страны, вечером вид с крепости.
-- [Кватахеви, Эртацминда и вино Атени](https://geotreo.app/itinerary/ateni-kvatakhevi-day/): Монастырь в тупике ущелья, собор Саакадзе, двойник Джвари и обед на царских террасах.
-- [Местиа пешком](https://geotreo.app/itinerary/mestia-walk/): Древние книги, канатка к двуглавой Ушбе, башня изнутри и песни за ужином.
-- [Ушгули за день](https://geotreo.app/itinerary/ushguli-day/): Башни на 2100 метрах, крепость царицы Тамары и храм, у которого просят тепла.
-- [Ледник Чалаади и вечер в Местии](https://geotreo.app/itinerary/mestia-chalaadi-day/): Ледник, сползающий прямо в хвойный лес, река Местиачала, дом «Тигра скал» и сванское кино вечером.
-- [Сванетия за 2 дня](https://geotreo.app/itinerary/svaneti-2-days/): Местиа с музеем, канаткой и башней изнутри, назавтра Ушгули на общем 4x4, 70 ₾ за место. Дорогу в Местию и обратно считай отдельно.
-- [Сванетия за 3 дня](https://geotreo.app/itinerary/svaneti-3-days/): Местиа, Ушгули и ледник Чалаади, который спускается прямо в лес. Все ночи в Местии, с июня по октябрь.
-- [Первый день: Старый город без беготни](https://geotreo.app/itinerary/tbilisi-first-day/): Кукольный спектакль в полдень, канатка над Курой, вид на весь город и горячая серная баня в конце.
-- [Сололаки и закат с Мтацминды](https://geotreo.app/itinerary/tbilisi-mtatsminda-sunset/): Днём расписные парадные, к закату вагончик на гору. Город внизу зажигается, пока тебе несут ужин.
-- [Сололаки и вечер на Мтацминде](https://geotreo.app/itinerary/tbilisi-mtatsminda-summer/): Днём прохладные парадные, вечером гора, где дует ветер и виден весь город.
-- [Левый берег: барахолка, Фабрика и бар](https://geotreo.app/itinerary/tbilisi-left-bank/): Днём торгуйся за советский значок, вечером проиграй в кикер. Весь день почти без горок.
-- [Пусть льёт: музеи и длинный обед](https://geotreo.app/itinerary/tbilisi-rain/): Череп старика, которому 1,8 миллиона лет, хинкали под стук дождя и вечер с живой музыкой.
-- [День с детьми: звери, площадка, колесо](https://geotreo.app/itinerary/tbilisi-kids/): Сначала звери, потом горки, потом гора с колесом обозрения. Уснут ещё в такси.
-- [Ваке: лес, озеро и дома со всей Грузии](https://geotreo.app/itinerary/tbilisi-vake/): Озеро, сосны и семьдесят старых домов в двадцати минутах от центра. Наверх на такси, вниз лесом.
-- [Три часа в Старом городе](https://geotreo.app/itinerary/tbilisi-few-hours/): Конь над обрывом, водопад за банями и горячий обед. Успеешь даже между рейсами.
-- [Вечер, когда наливают](https://geotreo.app/itinerary/tbilisi-wine-evening/): Сначала узнай, откуда взялся квеври, потом пей. Четыре адреса, между ними минуты.
+- Полный каталог всех 82 маршрутов: https://geotreo.app/itinerary/index.md (https://geotreo.app/itinerary/)
+- [Грузия за 7 дней: горы, вино и море](https://geotreo.app/itinerary/georgia-7-days/): Четыре дня из Тбилиси, на пятый утренний поезд в Батуми: около 4 часов, от 36 ₾, и к закату…
+- [Грузия за 5 дней: первый раз](https://geotreo.app/itinerary/georgia-5-days/): Все пять ночей в Тбилиси, чемодан стоит на месте: город, Мцхета, Казбек и вино. Самая длинная…
+- [Грузия за 10 дней: от Казбека до моря](https://geotreo.app/itinerary/georgia-10-days/): Четыре ночи в Тбилиси, три в Кутаиси, три в Батуми. Дорога на запад спрятана в дни полегче…
+- [Грузия без машины за 7 дней](https://geotreo.app/itinerary/georgia-no-car-7-days/): Только маршрутки, поезд и пара коротких такси. Пять ночей в Тбилиси, потом утренний поезд в…
+- [Зимняя Грузия за 5 дней](https://geotreo.app/itinerary/georgia-winter-5-days/): Три дня из Тбилиси, на четвёртый утром в Боржоми и ночь там. На пятый 45 минут маршруткой в…
+- [Тбилиси за 3 дня: Старый город, левый берег и Мцхета](https://geotreo.app/itinerary/tbilisi-3-days/): Два берега города, а на третий день древняя столица в получасе езды.
 - [Тбилиси за два дня](https://geotreo.app/itinerary/tbilisi-2-days/): День на старый берег, день на молодой. Ни одного места дважды.
-- [Тбилиси и Мцхета за три дня](https://geotreo.app/itinerary/tbilisi-3-days/): Два берега города, а на третий день древняя столица в получасе езды.
-- [Понедельник в Тбилиси, когда музеи закрыты](https://geotreo.app/itinerary/tbilisi-monday/): Три музея с выходным во вторник или без него, фрески Гудиашвили, хинкали и ужин на Вере.
-- [Советский модернизм: бетон и мосты](https://geotreo.app/itinerary/tbilisi-soviet-modernism/): Дворец для свадеб без церкви, лифт за 20 тетри в небо и дом на трёх бетонных стволах.
-- [Зимний день: Старый город и серная баня](https://geotreo.app/itinerary/tbilisi-baths-old-town-winter/): Утром тёплые соборы и обед под скалой, в середине дня горячая сера и киса, вечером огни Метехи.
-- [Новогодний вечер: ёлка, огни и горячее вино](https://geotreo.app/itinerary/tbilisi-new-year-evening/): Ёлка, каток, горячее вино и весь Руставели в огнях вниз до ужина. С 20 декабря по 14 января.
-- [С детьми в дождь: Карвасла, аквапарк и хинкали](https://geotreo.app/itinerary/tbilisi-kids-rain/): Лавки старого города в полный рост, шоколадная вода Лагидзе и три часа тёплых горок, пока льёт.
+- [Первый день: Старый город без беготни](https://geotreo.app/itinerary/tbilisi-first-day/): Кукольный спектакль в полдень, канатка над Курой, вид на весь город и горячая серная баня в…
+- [Батуми за 3 дня](https://geotreo.app/itinerary/batumi-3-days/): Город, сад у моря и горы с водопадом. Живёшь в одном месте, машина нужна только на третий день.
+- [Первый день в Батуми: от дворов до моря](https://geotreo.app/itinerary/batumi-first-day/): Тихие дворы, хачапури лодочкой, длинный бульвар, а вечером Али и Нино пройдут друг сквозь…
+- [Мцхета и Джвари за полдня](https://geotreo.app/itinerary/mtskheta-half-day/): Древняя столица, обед за углом от собора и монастырь на обрыве, под которым сходятся две реки.
+- [Казбеги одним днём, честно](https://geotreo.app/itinerary/kazbegi-one-day/): Больше шести часов в дороге ради церкви под пятитысячником. Оно того стоит, но выезжай в…
+- [Сигнахи и Бодбе за день](https://geotreo.app/itinerary/sighnaghi-bodbe-day/): Святая Нино, обед над Алазанской долиной, вино из квеври и вид с крепостной стены.
+- [Сванетия за 2 дня](https://geotreo.app/itinerary/svaneti-2-days/): Местиа с музеем, канаткой и башней изнутри, назавтра Ушгули на общем 4x4, 70 ₾ за место…
 
 ## Curated Collections (Русский)
 
-- [Где поесть в Тбилиси вкусно и недорого](https://geotreo.app/best/tbilisi-cheap-eats/): Иди в столовые и подвалы на Агмашенебели, в пекарни с окошком и в хинкальные чуть в стороне от Мейдана: обед выйдет до 20 ₾ на человека…
-- [Где поесть в Батуми: лодочка, рыба и недорогие обеды](https://geotreo.app/best/batumi-food/): За аджарским хачапури иди в Ретро или Лагуну, за рыбой на рыбный рынок у порта: выбрал на прилавке, рядом пожарили. Дешевле всего обедать…
-- [Серные бани в Тбилиси: какую выбрать и сколько стоит](https://geotreo.app/best/tbilisi-sulfur-baths/): Для первого раза бери отдельную комнату: от 130 ₾ в час в Чрели Абано, причём за всю комнату, а не с человека. Хочешь как местные и…
-- [Где остановиться в Тбилиси: какой район выбрать](https://geotreo.app/best/tbilisi-where-to-stay/): Едешь на два-пять дней впервые, бери Сололаки: до площади Свободы пешком, а толпы уже нет. Хочешь еду, бары и цену пониже, селись у метро…
-- [Тбилиси зимой: куда сходить и что закрыто](https://geotreo.app/best/tbilisi-winter/): Зимой Тбилиси живёт внутри: серные бани, винные бары, опера от 20 ₾ и музеи без очередей. Днём 7-8°C, снег тает за день. Закрыто немногое…
-- [Батуми зимой: стоит ли ехать и чем заняться](https://geotreo.app/best/batumi-winter/): Ехать стоит на два-три дня: за пустым бульваром, штормом, хачапури и отелем до двух раз дешевле, чем летом. Но бери дождевик: дождь идёт…
+- [Где поесть в Тбилиси вкусно и недорого](https://geotreo.app/best/tbilisi-cheap-eats/): Иди в столовые и подвалы на Агмашенебели, в пекарни с окошком и в хинкальные чуть в стороне…
+- [Где поесть в Батуми: лодочка, рыба и недорогие обеды](https://geotreo.app/best/batumi-food/): За аджарским хачапури иди в Ретро или Лагуну, за рыбой на рыбный рынок у порта: выбрал на…
+- [Серные бани в Тбилиси: какую выбрать и сколько стоит](https://geotreo.app/best/tbilisi-sulfur-baths/): Для первого раза бери отдельную комнату: от 130 ₾ в час в Чрели Абано, причём за всю комнату…
+- [Где остановиться в Тбилиси: какой район выбрать](https://geotreo.app/best/tbilisi-where-to-stay/): Едешь на два-пять дней впервые, бери Сололаки: до площади Свободы пешком, а толпы уже нет…
+- [Тбилиси зимой: куда сходить и что закрыто](https://geotreo.app/best/tbilisi-winter/): Зимой Тбилиси живёт внутри: серные бани, винные бары, опера от 20 ₾ и музеи без очередей…
+- [Батуми зимой: стоит ли ехать и чем заняться](https://geotreo.app/best/batumi-winter/): Ехать стоит на два-три дня: за пустым бульваром, штормом, хачапури и отелем до двух раз…
 - [Вино и винодельни Грузии](https://geotreo.app/best/wine/): Винные бары, марани, дегустации и винодельни Грузии с адресами, ценами и советами. (124)
-- [Бюджетные места Грузии](https://geotreo.app/best/budget/): Недорогие кафе, гестхаусы, хостелы и бесплатные достопримечательности Грузии с реальными ценами в лари. (138)
+- [Бюджетные места Грузии](https://geotreo.app/best/budget/): Недорогие кафе, гестхаусы, хостелы и бесплатные достопримечательности Грузии с реальными… (138)
 - [Лучшие виды Грузии](https://geotreo.app/best/views/): Смотровые площадки, горы, террасы, крепости и панорамные места по всей Грузии. (581)
 - [Исторические места Грузии](https://geotreo.app/best/history/): Древние крепости, пещерные города, монастыри, музеи и старые кварталы Грузии. (533)
 - [Бары и вечерние места Грузии](https://geotreo.app/best/nightlife/): Винные бары, пабы, дворы и вечерние локации в Тбилиси, Батуми и других городах Грузии. (230)
 - [Приключения и активный отдых в Грузии](https://geotreo.app/best/adventure/): Треккинг, каньоны, водопады, горные дороги и активные маршруты по Грузии. (260)
-- [Однодневные поездки из Тбилиси](https://geotreo.app/best/day-trips-from-tbilisi/): Проверенные места в пределах 3 часов от Тбилиси: Мцхета, Кахетия, Гори, Уплисцихе, Боржоми и горы, с маршрутками и ценами. (331)
-- [Грузия зимой: лыжи, термы и горы](https://geotreo.app/best/winter/): Горнолыжные курорты Гудаури, Бакуриани, Местиа и Годердзи, серные бассейны Боржоми и бани Тбилиси: цены, дорога и зимние советы. (156)
-- [Хинкали в Тбилиси по районам](https://geotreo.app/best/tbilisi-khinkali/): Проверенные хинкальные и духаны Тбилиси в Старом городе, центре, Чугурети и Ваке-Сабуртало с адресами, ценами и советами. (31)
-- [Кофейни Тбилиси по районам](https://geotreo.app/best/tbilisi-coffee/): Лучшие спешелти-кофейни, пекарни и места для завтрака в Старом городе, Сололаки, Чугурети и Ваке с адресами и ценами. (28)
+- [Однодневные поездки из Тбилиси](https://geotreo.app/best/day-trips-from-tbilisi/): Проверенные места в пределах 3 часов от Тбилиси: Мцхета, Кахетия, Гори, Уплисцихе, Боржоми и… (331)
+- [Грузия зимой: лыжи, термы и горы](https://geotreo.app/best/winter/): Горнолыжные курорты Гудаури, Бакуриани, Местиа и Годердзи, серные бассейны Боржоми и бани… (156)
+- [Хинкали в Тбилиси по районам](https://geotreo.app/best/tbilisi-khinkali/): Проверенные хинкальные и духаны Тбилиси в Старом городе, центре, Чугурети и Ваке-Сабуртало с… (32)
+- [Кофейни Тбилиси по районам](https://geotreo.app/best/tbilisi-coffee/): Лучшие спешелти-кофейни, пекарни и места для завтрака в Старом городе, Сололаки, Чугурети и… (28)
 
 ## Regions & Major Cities (Русский)
 
-- [Тбилиси](https://geotreo.app/region/tbilisi/): Старый город, серные бани и виды с Мтацминды. (519)
-  - [Старый город и Сололаки](https://geotreo.app/region/tbilisi/old-town/) (175)
-  - [Центр и Вера](https://geotreo.app/region/tbilisi/center/) (155)
-  - [Чугурети](https://geotreo.app/region/tbilisi/chugureti/) (84)
-  - [Ваке, Сабуртало и окраины](https://geotreo.app/region/tbilisi/vake-saburtalo/) (105)
-- [Мцхета-Мтианети](https://geotreo.app/region/mtskheta-mtianeti/): Гудаури, Казбеги, древняя Мцхета и Военно-Грузинская дорога. (94)
-  - [Гудаури](https://geotreo.app/region/mtskheta-mtianeti/gudauri/) (30)
-  - [Казбеги (Степанцминда)](https://geotreo.app/region/mtskheta-mtianeti/kazbegi/) (24)
-  - [Мцхета и Военно-Грузинская дорога](https://geotreo.app/region/mtskheta-mtianeti/mtskheta-ananuri/) (22)
-  - [Хевсурети и Пшави](https://geotreo.app/region/mtskheta-mtianeti/khevsureti/) (18)
-- [Кахетия](https://geotreo.app/region/kakheti/): Сигнахи, винодельни, спа-отели и снежный Кавказ над Алазанской долиной. (80)
-  - [Сигнахи и Бодбе](https://geotreo.app/region/kakheti/sighnaghi/) (19)
-  - [Телави и Цинандали](https://geotreo.app/region/kakheti/telavi-tsinandali/) (26)
-  - [Кварели и Лопота](https://geotreo.app/region/kakheti/kvareli-lopota/) (15)
-  - [Лагодехи и Гареджи](https://geotreo.app/region/kakheti/lagodekhi-gareja/) (20)
-- [Аджария](https://geotreo.app/region/adjara/): Батуми, море и горы над ним. (300)
-  - [Батуми](https://geotreo.app/region/adjara/batumi/) (179)
-  - [Побережье](https://geotreo.app/region/adjara/coast/) (56)
-  - [Горы](https://geotreo.app/region/adjara/mountains/) (65)
-- [Самцхе-Джавахети](https://geotreo.app/region/samtskhe-javakheti/): Боржоми, лыжи Бакуриани, серные источники и Вардзиа. (91)
-  - [Боржоми](https://geotreo.app/region/samtskhe-javakheti/borjomi/) (30)
-  - [Бакуриани](https://geotreo.app/region/samtskhe-javakheti/bakuriani/) (23)
-  - [Ахалцихе и Вардзиа](https://geotreo.app/region/samtskhe-javakheti/akhaltsikhe-vardzia/) (20)
-  - [Джавахети](https://geotreo.app/region/samtskhe-javakheti/javakheti/) (18)
-- [Шида-Картли](https://geotreo.app/region/shida-kartli/): Гори, пещерный Уплисцихе, вино царей в Атени и лесные монастыри. (58)
-  - [Гори](https://geotreo.app/region/shida-kartli/gori/) (23)
-  - [Атени и Уплисцихе](https://geotreo.app/region/shida-kartli/ateni-uplistsikhe/) (7)
-  - [Каспи](https://geotreo.app/region/shida-kartli/kaspi/) (15)
-  - [Сурами, Хашури и Карели](https://geotreo.app/region/shida-kartli/surami-kareli/) (13)
-- [Рача](https://geotreo.app/region/racha/): Тихие горы, родина хванчкары и шкмерули, а рядом скалы Лечхуми. (50)
-  - [Амбролаури и Нижняя Рача](https://geotreo.app/region/racha/ambrolauri/) (26)
-  - [Они и Верхняя Рача](https://geotreo.app/region/racha/oni/) (11)
-  - [Лечхуми](https://geotreo.app/region/racha/lechkhumi/) (13)
-- [Самегрело](https://geotreo.app/region/samegrelo/): Каньоны, горячие источники, море и самая острая кухня Грузии. (62)
-  - [Зугдиди и Анаклия](https://geotreo.app/region/samegrelo/zugdidi-anaklia/) (16)
-  - [Мартвили и Нокалакеви](https://geotreo.app/region/samegrelo/martvili-nokalakevi/) (21)
-  - [Ингури и Мухури](https://geotreo.app/region/samegrelo/enguri-mukhuri/) (11)
-  - [Поти и Хоби](https://geotreo.app/region/samegrelo/poti-khobi/) (14)
-- [Имеретия](https://geotreo.app/region/imereti/): Кутаиси, термы Цкалтубо, пещера Прометея и канатки Чиатуры. (64)
-  - [Кутаиси](https://geotreo.app/region/imereti/kutaisi/) (28)
-  - [Цкалтубо и пещеры](https://geotreo.app/region/imereti/tskaltubo-caves/) (16)
-  - [Чиатура и окрестности](https://geotreo.app/region/imereti/chiatura-surroundings/) (20)
-- [Сванети](https://geotreo.app/region/svaneti/): Сванские башни, Хацвали, Тетнульди и Ушба. (68)
-  - [Местиа и Хацвали](https://geotreo.app/region/svaneti/mestia-hatsvali/) (34)
-  - [Тетнульди](https://geotreo.app/region/svaneti/tetnuldi/) (19)
-  - [Ушгули и Бечо](https://geotreo.app/region/svaneti/ushguli-becho/) (15)
-- [Гурия](https://geotreo.app/region/guria/): Чай, чёрный песок и закат над облаками, а между ними час-два езды. (50)
-  - [Озургети и чай](https://geotreo.app/region/guria/ozurgeti-tea/) (21)
-  - [Чохатаури и Бахмаро](https://geotreo.app/region/guria/chokhatauri-bakhmaro/) (12)
-  - [Побережье и Ланчхути](https://geotreo.app/region/guria/guria-coast/) (17)
-- [Квемо-Картли](https://geotreo.app/region/kvemo-kartli/): Юг, сразу за Тбилиси. (60)
-  - [Болниси и Дманиси](https://geotreo.app/region/kvemo-kartli/bolnisi-dmanisi/) (19)
-  - [Асурети, Биртвиси и Манглиси](https://geotreo.app/region/kvemo-kartli/asureti-birtvisi/) (18)
-  - [Цалка и Дашбаши](https://geotreo.app/region/kvemo-kartli/tsalka/) (10)
-  - [Рустави и Марнеули](https://geotreo.app/region/kvemo-kartli/rustavi-marneuli/) (13)
+- [Тбилиси](https://geotreo.app/region/tbilisi/) (520): Старый город, серные бани и виды с Мтацминды. · [Старый город и Сололаки](https://geotreo.app/region/tbilisi/old-town/) (176)
+- [Мцхета-Мтианети](https://geotreo.app/region/mtskheta-mtianeti/) (94): Гудаури, Казбеги, древняя Мцхета и Военно-Грузинская дорога. · [Гудаури](https://geotreo.app/region/mtskheta-mtianeti/gudauri/) (30), [Казбеги (Степанцминда)](https://geotreo.app/region/mtskheta-mtianeti/kazbegi/) (24)
+- [Кахетия](https://geotreo.app/region/kakheti/) (80): Сигнахи, винодельни, спа-отели и снежный Кавказ над Алазанской долиной. · [Сигнахи и Бодбе](https://geotreo.app/region/kakheti/sighnaghi/) (19), [Телави и Цинандали](https://geotreo.app/region/kakheti/telavi-tsinandali/) (26)
+- [Аджария](https://geotreo.app/region/adjara/) (300): Батуми, море и горы над ним. · [Батуми](https://geotreo.app/region/adjara/batumi/) (179)
+- [Самцхе-Джавахети](https://geotreo.app/region/samtskhe-javakheti/) (91): Боржоми, лыжи Бакуриани, серные источники и Вардзиа. · [Боржоми](https://geotreo.app/region/samtskhe-javakheti/borjomi/) (30), [Бакуриани](https://geotreo.app/region/samtskhe-javakheti/bakuriani/) (23)
+- [Шида-Картли](https://geotreo.app/region/shida-kartli/) (58): Гори, пещерный Уплисцихе, вино царей в Атени и лесные монастыри.
+- [Рача](https://geotreo.app/region/racha/) (50): Тихие горы, родина хванчкары и шкмерули, а рядом скалы Лечхуми.
+- [Самегрело](https://geotreo.app/region/samegrelo/) (62): Каньоны, горячие источники, море и самая острая кухня Грузии.
+- [Имеретия](https://geotreo.app/region/imereti/) (64): Кутаиси, термы Цкалтубо, пещера Прометея и канатки Чиатуры. · [Кутаиси](https://geotreo.app/region/imereti/kutaisi/) (28)
+- [Сванети](https://geotreo.app/region/svaneti/) (68): Сванские башни, Хацвали, Тетнульди и Ушба. · [Местиа и Хацвали](https://geotreo.app/region/svaneti/mestia-hatsvali/) (34)
+- [Гурия](https://geotreo.app/region/guria/) (50): Чай, чёрный песок и закат над облаками, а между ними час-два езды.
+- [Квемо-Картли](https://geotreo.app/region/kvemo-kartli/) (60): Юг, сразу за Тбилиси.
 
 ## Compact Digests, Scoped Per-Region Dumps & Structured Datasets
 

@@ -21,7 +21,7 @@ The big December 31 concert is free: Liberty Square in Tbilisi, from 23:00. The 
 
 ## December 31: concert and fireworks
 
-The stage is on Liberty Square, not by the main tree. Expect Georgian singers, musicians from Italy, a symphony orchestra and a folk ensemble. The tree has its own concert that evening at 20:00, so you can catch both. City Hall hasn't announced an official fireworks show: at midnight people set off their own, from every side at once. So watch from above.
+The stage is on Liberty Square, not by the main tree. The announced 2027 gala lineup features Italian artists Chiara Civello and Papik alongside Liza Bagrationi, Ensemble Shavnabada, Natalia Kutateladze, and a symphony orchestra. The tree has its own concert the same evening at 20:00, so you can catch both. For electronic nightlife, Bassiani and KHIDI host multi-day NYE club marathons (check tickets early on tkt.ge and biletebi.ge). City Hall has not announced an official fireworks display: at midnight residents light fireworks across the entire city, so watch from above.
 
 - [Betlemi Stairs](https://geotreo.app/en/place/betlemi-stairs/) (Sololaki): About 15 minutes on foot from Liberty Square: Old Town roofs below, fireworks all around.
 - [Rike-Narikala Cable Car](https://geotreo.app/en/place/cable-car-rike-narikala/) (Rike Park, 22:00-03:00, free): Takes you up to the Narikala ridge and runs until three that night. The fortress walls are under restoration, so stay outside the barriers.
@@ -68,6 +68,10 @@ In Batumi it all happens on Europe Square. On December 25 a parade of fairy-tale
 
 - [New Year's Village on Europe Square](https://geotreo.app/en/place/event-batumi-new-year-village/) (Old Batumi, December 25 to January 7): A tree under the palms and a stage in Old Batumi, five minutes from the boulevard.
 
+## Weather, hotels, and holiday food
+
+Holiday week in Tbilisi averages +5 to +10°C by day and 0 to +3°C at night, rarely with snow in town, though it gets damp and breezy: pack a warm windproof jacket and non-slip flat shoes for Old Town cobblestones. Central hotel rates jump sharply from December 29 to January 3 (often 150-250+ ₾/night), so book ahead. For traditional seasonal dishes, try gozinaki (walnut and honey brittle) and satsivi (turkey or chicken in walnut sauce) at the First Republic Square market and festive supra tables.
+
 ## Christmas on January 7 and Old New Year
 
 On Christmas night into January 7, churches hold services until morning. In the afternoon the Alilo walks through central Tbilisi: children and clergy in festive robes sing and collect food and clothes for people in need. At midnight on January 13 to 14 the city sets off fireworks again. On the 14th comes the last concert at the main tree.
@@ -79,6 +83,8 @@ On Christmas night into January 7, churches hold services until morning. In the 
 - **When is the Tbilisi Christmas market open?:** The market on First Republic Square opened on December 13, 2026 and runs until January 14, 2027. City Hall hasn't published its hours, evening concerts start at 20:00. The Pullman market in Vake is open until January 8, 17:00-22:00.
 - **Are there fireworks in Tbilisi on December 31?:** No official city show has been announced. At midnight people set off fireworks all over town, and the best views are from Mtatsminda, Betlemi Rise and around Narikala.
 - **Where can you go on the evening of January 1?:** There's a 20:00 concert at the main tree, and the Pullman market is open 17:00-22:00. Tatuza Jazz Club and Rolling Stone Rooftop have live music or DJs, and Weather Report has a party.
+- **What is the weather like in Tbilisi for New Year and what should I pack?:** Expect +5 to +10°C during the day and 0 to +3°C at night, usually with little or no snow in the city, plus damp wind. Bring a warm windproof jacket and comfortable non-slip shoes for Old Town cobblestones.
+- **Is public transport free in Tbilisi on New Year's Eve 2027?:** Yes. On the night of Dec 31 to Jan 1, the metro is free 00:00-03:00, city buses 23:00-03:00, and the Rike-Narikala cable car 22:00-03:00. On Orthodox Christmas night (Jan 6-7), the metro is also free until 03:00.
 
 - Checked on December 24, 2026. Programs and prices may still change, so look at the City Hall site or call the restaurant before you head out.
 

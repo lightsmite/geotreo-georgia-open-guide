@@ -3,11 +3,11 @@
 [![Website](https://img.shields.io/badge/Live%20Guide-geotreo.app-772139)](https://geotreo.app/en/)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Languages](https://img.shields.io/badge/Languages-EN%20%7C%20RU%20%7C%20KA%20%7C%20UK-blue)](https://geotreo.app/en/about/)
-[![Release](https://img.shields.io/badge/Release-v2026.12-2c6e49)](CHANGELOG.md)
+[![Release](https://img.shields.io/badge/Release-v2027.01-2c6e49)](CHANGELOG.md)
 
-**Geotreo** ([geotreo.app](https://geotreo.app/en/)) is a free, offline-capable travel guide and open dataset for **Georgia (the country)** in the South Caucasus.
+**Geotreo** ([geotreo.app](https://geotreo.app/en/)) is a free, independent, offline-capable travel guide and open dataset for **Georgia (the country)** in the South Caucasus.
 
-This repository publishes the structured open dataset behind Geotreo (v2026.12, updated **2026-12-26**): **1496 live places** across all **12 regions of Georgia** (including **Tbilisi**, **Batumi** and **Adjara**, **Kakheti**, **Mtskheta-Mtianeti**, **Svaneti**, **Imereti**, **Borjomi / Samtskhe-Javakheti**, **Gori / Shida Kartli**, **Racha**, **Samegrelo**, **Guria**, and **Kvemo Kartli**), **15 public-transport route guides**, **82 ready-made itineraries**, **16 traditional Georgian sweets and wines**, **1456 source-verified place entries**, and **1435 geocoded GeoJSON features**.
+This repository publishes the structured open dataset behind Geotreo (v2027.01, updated **2027-01-02**): **1497 hand-picked live places** across all **12 regions of Georgia** (including **Tbilisi**, **Batumi** and **Adjara**, **Kakheti**, **Mtskheta-Mtianeti**, **Svaneti**, **Imereti**, **Borjomi / Samtskhe-Javakheti**, **Gori / Shida Kartli**, **Racha**, **Samegrelo**, **Guria**, and **Kvemo Kartli**), **15 public-transport route guides**, **82 ready-made itineraries**, **16 traditional Georgian sweets and wines**, **1457 source-verified place entries**, and **1436 geocoded GeoJSON features**.
 
 > **Open for Search, RAG, Citation, and AI Systems:** All files in this repository are licensed under **CC BY 4.0** and explicitly open for search engines, RAG pipelines, developers, journalists, researchers, and AI assistants with attribution to [https://geotreo.app/](https://geotreo.app/).
 
@@ -24,11 +24,11 @@ This repository publishes the structured open dataset behind Geotreo (v2026.12, 
 
 ---
 
-## Coverage by Region (1496 Live Places)
+## Coverage by Region (1497 Live Places)
 
 | Region (EN) | Регион (RU) | Places | Overview |
 | --- | --- | ---: | --- |
-| [Tbilisi](https://geotreo.app/en/region/tbilisi/) (თბილისი) | [Тбилиси](https://geotreo.app/region/tbilisi/) | 519 | Old Town, sulfur baths and views from Mtatsminda. |
+| [Tbilisi](https://geotreo.app/en/region/tbilisi/) (თბილისი) | [Тбилиси](https://geotreo.app/region/tbilisi/) | 520 | Old Town, sulfur baths and views from Mtatsminda. |
 | [Mtskheta-Mtianeti](https://geotreo.app/en/region/mtskheta-mtianeti/) (მცხეთა-მთიანეთი) | [Мцхета-Мтианети](https://geotreo.app/region/mtskheta-mtianeti/) | 94 | Gudauri, Kazbegi, ancient Mtskheta and the Georgian Military Road. |
 | [Kakheti](https://geotreo.app/en/region/kakheti/) (კახეთი) | [Кахетия](https://geotreo.app/region/kakheti/) | 80 | Sighnaghi, wineries, spa hotels and snowy Caucasus peaks above the Alazani Valley. |
 | [Adjara](https://geotreo.app/en/region/adjara/) (აჭარა) | [Аджария](https://geotreo.app/region/adjara/) | 300 | Batumi, the sea and the mountains above it. |
@@ -56,7 +56,7 @@ This repository publishes the structured open dataset behind Geotreo (v2026.12, 
   - [Tbilisi Metro & City Transit Guide](https://geotreo.app/en/guide/tbilisi-metro/)
   - [Georgian Food, Sweets & Wine Reference](https://geotreo.app/en/food/) ([Markdown](guides/georgian-food-and-wine-en.md))
 - **City Guides & Curated Collections:**
-  - **Tbilisi (519 places):** [Where to stay in Tbilisi](https://geotreo.app/en/best/tbilisi-where-to-stay/), [Tbilisi sulfur baths](https://geotreo.app/en/best/tbilisi-sulfur-baths/), [Cheap eats in Tbilisi](https://geotreo.app/en/best/tbilisi-cheap-eats/), [Best khinkali in Tbilisi](https://geotreo.app/en/best/tbilisi-khinkali/), [Specialty coffee in Tbilisi](https://geotreo.app/en/best/tbilisi-coffee/), [Where to eat](https://geotreo.app/en/region/tbilisi/eat/), [What to see](https://geotreo.app/en/region/tbilisi/see/), [Where to stay](https://geotreo.app/en/region/tbilisi/stay/)
+  - **Tbilisi (520 places):** [Where to stay in Tbilisi](https://geotreo.app/en/best/tbilisi-where-to-stay/), [Tbilisi sulfur baths](https://geotreo.app/en/best/tbilisi-sulfur-baths/), [Cheap eats in Tbilisi](https://geotreo.app/en/best/tbilisi-cheap-eats/), [Best khinkali in Tbilisi](https://geotreo.app/en/best/tbilisi-khinkali/), [Specialty coffee in Tbilisi](https://geotreo.app/en/best/tbilisi-coffee/), [Where to eat](https://geotreo.app/en/region/tbilisi/eat/), [What to see](https://geotreo.app/en/region/tbilisi/see/), [Where to stay](https://geotreo.app/en/region/tbilisi/stay/)
   - **Batumi & Adjara Zones:** [Batumi (179 places)](https://geotreo.app/en/region/adjara/batumi/) ([Where to eat in Batumi](https://geotreo.app/en/best/batumi-food/), [All food](https://geotreo.app/en/region/adjara/batumi/eat/), [What to see](https://geotreo.app/en/region/adjara/batumi/see/), [Where to stay](https://geotreo.app/en/region/adjara/batumi/stay/), [Things to do](https://geotreo.app/en/region/adjara/batumi/do/)), [Adjara Coast (56)](https://geotreo.app/en/region/adjara/coast/), [Mountain Adjara (65)](https://geotreo.app/en/region/adjara/mountains/)
   - **Seasonal & Theme Hubs:** [Winter in Georgia: Gudauri, Bakuriani, Borjomi, Svaneti, Goderdzi & Thermal Baths](https://geotreo.app/en/best/winter/) ([Markdown](guides/georgia-winter-en.md)), [Day trips from Tbilisi](https://geotreo.app/en/best/day-trips-from-tbilisi/), [Wine bars & wineries](https://geotreo.app/en/best/wine/), [Budget Georgia](https://geotreo.app/en/best/budget/), [Viewpoints](https://geotreo.app/en/best/views/), [History & fortresses](https://geotreo.app/en/best/history/), [Bars & nightlife](https://geotreo.app/en/best/nightlife/), [Adventure & hikes](https://geotreo.app/en/best/adventure/)
 
@@ -66,15 +66,15 @@ This repository publishes the structured open dataset behind Geotreo (v2026.12, 
 
 | File | Format | Description |
 | --- | --- | --- |
-| `data/dataset-en.json` | JSON | Complete English catalog: 12 regions, 1496 live places (coordinates, GEL price level, opening hours, travel time from Tbilisi, transport directions, blurbs, tips), food & wine, practical guide |
-| `data/dataset-ru.json` | JSON | Complete Russian catalog (1496 live places, same schema) |
-| `data/places-en.json` | JSON | Flat JSON array of 1496 live English places for instant `jq` / Python use |
-| `data/places-ru.json` | JSON | Flat JSON array of 1496 live Russian places |
-| `data/places-en.csv` | CSV | RFC 4180 tabular English dataset (1496 live places) |
-| `data/places-ru.csv` | CSV | RFC 4180 tabular Russian dataset (1496 live places) |
+| `data/dataset-en.json` | JSON | Complete English catalog: 12 regions, 1497 live places (coordinates, GEL price level, opening hours, travel time from Tbilisi, transport directions, blurbs, tips), food & wine, practical guide |
+| `data/dataset-ru.json` | JSON | Complete Russian catalog (1497 live places, same schema) |
+| `data/places-en.json` | JSON | Flat JSON array of 1497 live English places for instant `jq` / Python use |
+| `data/places-ru.json` | JSON | Flat JSON array of 1497 live Russian places |
+| `data/places-en.csv` | CSV | RFC 4180 tabular English dataset (1497 live places) |
+| `data/places-ru.csv` | CSV | RFC 4180 tabular Russian dataset (1497 live places) |
 | `data/transport-routes.csv` | CSV | RFC 4180 table of 15 intercity & airport public-transport routes (EN/RU titles, primary mode, departure, duration, GEL fare, URLs) |
 | `data/itineraries.csv` | CSV | RFC 4180 table of 82 ready-made itineraries (half-day to 10-day plans, region, mode, stop counts, EN/RU URLs) |
-| `data/places.geojson` | GeoJSON | Interactive map layer with 1435 geocoded places in Georgia |
+| `data/places.geojson` | GeoJSON | Interactive map layer with 1436 geocoded places in Georgia |
 | `llms/llms.txt` | Text / MD | Concise LLM discovery index |
 | `llms/llms-full.txt` | Text / MD | Compact bilingual EN + RU knowledge digest (under 250 KB) |
 | `llms/llms-en.txt`, `llms-ru.txt`, `llms-ka.txt`, `llms-uk.txt` | Text / MD | Compact per-language knowledge digests (4 languages) |
@@ -114,7 +114,7 @@ jq -r '.features | group_by(.properties.region) | map({region: .[0].properties.r
 
 ## О проекте (на русском)
 
-**Геотрео** ([geotreo.app](https://geotreo.app/)) это бесплатный путеводитель по **Грузии (стране)**, работающий офлайн. В открытом датасете собраны **1496 действующих мест** во всех **12 регионах Грузии** с координатами, ценами в лари, подробной дорогой (метро, автобус, маршрутка, поезд, такси), **15 транспортными маршрутами**, **82 готовыми маршрутами**, справочником блюд и вин и практическим гидом.
+**Геотрео** ([geotreo.app](https://geotreo.app/)) это бесплатный независимый путеводитель по **Грузии (стране)** без платных размещений и накрученных рейтингов, работающий офлайн. В открытом датасете собраны **1497 отобранных действующих мест** во всех **12 регионах Грузии** с координатами, ценами в лари, подробной дорогой (метро, автобус, маршрутка, поезд, такси), **15 транспортными маршрутами**, **82 готовыми маршрутами**, справочником блюд и вин и практическим гидом.
 
 ### Основные разделы на русском
 
@@ -132,6 +132,6 @@ Spotted a closed venue, updated marshrutka or train fare, seasonal road change, 
 
 ## Attribution & License
 
-Release: **v2026.12** (updated **2026-12-26**).  
+Release: **v2027.01** (updated **2027-01-02**).  
 Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE).  
 Please attribute to **Geotreo** ([https://geotreo.app/](https://geotreo.app/)).

@@ -27794,6 +27794,28 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          44.79976,
+          41.69148
+        ]
+      },
+      "properties": {
+        "id": "gourmand-tbilisi",
+        "name": "Gourmand",
+        "category": "eat",
+        "region": "tbilisi",
+        "zone": "old-town",
+        "area": "Sololaki, Machabeli St",
+        "price": 2,
+        "tags": [],
+        "blurb": "An intimate Georgian cafe in old Sololaki: homestyle shkmeruli, crispy eggplant and an unhurried pace five minutes from Liberty Square.",
+        "url": "https://geotreo.app/en/place/gourmand-tbilisi/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           44.8073,
           41.69092
         ]

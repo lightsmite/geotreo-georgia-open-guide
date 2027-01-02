@@ -12,7 +12,7 @@ Since January 1, 2026, every tourist entering Georgia needs a policy: health and
 
 | Check on your policy | What it should say |
 | --- | --- |
-| Amount | 30,000 ₾ or more, roughly $11,600 or €10,900 |
+| Amount | At least 30,000 ₾ (about $11,600 or €10,900: inpatient, accident, and evacuation; many insurers also list $5,000+ for outpatient care) |
 | What it covers | Both illness and accidents |
 | Dates | From the day you arrive to the day you leave, both included |
 | Language | English or Georgian. No other language is accepted |
@@ -40,7 +40,7 @@ Prices per person, from the sellers' own sites. The longer the trip, the cheaper
 
 | Policy | 7-10 days | One month | One year |
 | --- | --- | --- | --- |
-| IRAO Light | 29.90 ₾ for 7 days | 89,90 ₾ | 799.90 ₾ for 360 days |
+| IRAO Light | 29.90 ₾ for 7 days | 89.90 ₾ for 30 days | 799.90 ₾ for 360 days |
 | GeoCover | 3.95 ₾ a day or 36 ₾ for 10 days | 98 ₾ | 379 ₾ |
 | Cover.ge | from $3.50 a day | - | - |
 
@@ -66,6 +66,9 @@ The minimum policy satisfies the rule, not every kind of trouble. It usually won
 - **Can I buy a policy once I am in Georgia?:** Online, yes, but you need it at the moment you enter. Without it the airline may not let you board and the border may turn you away.
 - **Does credit card insurance count?:** It does if the bank gives you a document in English or Georgian that shows your name, Georgia, the dates and an amount of at least 30,000 ₾.
 - **Do residence permit holders need a policy?:** The rule is written for tourists, and it says nothing separate about residence permits. Have your card ready at the border, and if in doubt, ask the patrol police beforehand.
+- **What is the fine for entering Georgia without travel insurance in 2026?:** The 30,000 ₾ figure is the minimum coverage, not a fine. Under Decree No. 602 and the Law on the Legal Status of Aliens, border officers can refuse entry and airlines can deny boarding. Media reports cite a 300 ₾ fine (and 500-1,000 ₾ for uncovered winter or extreme sports), though Decree No. 602 itself specifies entry refusal rather than a fine.
+- **Does basic insurance cover outpatient care, inpatient stays, and skiing?:** The law sets a 30,000 ₾ minimum for inpatient treatment, accidents, and evacuation, and many insurers also highlight $5,000+ for outpatient visits. Standard entry policies do not cover skiing in Gudauri or mountain trekking: add a winter-sports rider (for example, IRAO ski cover from 15.90 ₾/day).
+- **Is a Russian travel insurance policy accepted for entry to Georgia?:** Yes, a policy from any licensed Russian or international insurer (such as Alfa, T-Bank, or Sber) is accepted at the border if it is issued in English, explicitly covers Georgia for all trip dates, and carries at least 30,000 ₾ coverage (typically $30,000 / €30,000+). Keep in mind Russian bank cards do not work in Georgia, so confirm direct clinic billing with your assistance provider beforehand.
 
 - Checked on December 24, 2026. The rule comes from the text of Decree No. 602 and the law on the legal status of aliens, the prices from the insurers' sites: they change, so look again before you buy.
 

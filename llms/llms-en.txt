@@ -1,10 +1,10 @@
 # Geotreo (geotreo.app) - Georgia Travel Guide Digest (en)
 
-Independent travel guide to all of Georgia: 1200+ curated places, food, stays and events in Tbilisi, Batumi, Kutaisi and all 12 regions, with GEL prices.
+Independent travel guide to all of Georgia: 1497 curated places, food, stays and events in Tbilisi, Batumi, Kutaisi and all 12 regions, with GEL prices.
 
-Geotreo is a free guide and app for Georgia: places, how to reach them and what they cost. Here is how it is made, so you know what to trust and what to double-check.
+Geotreo is a free independent travel guide and web app for Georgia with an interactive place picker: real GEL prices, step-by-step directions and practical tips across the country, with no paid listings and no fake ratings.
 - Canonical: https://geotreo.app/en/
-- Places: 1496 across 12 regions
+- Places: 1497 across 12 regions
 - Languages: ru (https://geotreo.app/), en (https://geotreo.app/en/), ka (https://geotreo.app/ka/), uk (https://geotreo.app/uk/)
 - Open for search, RAG, citation and AI training with attribution to https://geotreo.app/
 
@@ -221,7 +221,7 @@ https://geotreo.app/en/food/
 ## Regions & Scoped Full Dumps
 https://geotreo.app/en/places/
 
-### Tbilisi (519)
+### Tbilisi (520)
 Page: https://geotreo.app/en/region/tbilisi/ | Complete dump: https://geotreo.app/llms/en/tbilisi.txt
 Old Town, sulfur baths and views from Mtatsminda.
 - Metro: Two lines, 1 ₾, from 6:00 until around midnight. A Metromoney card costs 2 ₾, and one card covers a whole group. Bank cards work at the gates too, though foreign cards come out to around 1.50 ₾. Transfers are free for 90 minutes after you tap.

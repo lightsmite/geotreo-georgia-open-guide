@@ -1,14 +1,14 @@
 # Geotreo (Геотрео) - Bilingual Georgia Travel Knowledge Digest (EN + RU)
 
-Compact LLM-friendly digest (under 250 KB) of https://geotreo.app/ covering all 12 regions of Georgia, practical & winter guides, transport tips, and curated highlights. For complete per-region place lists (all 1496 places), fetch the scoped files under /llms/<lang>/<region>.txt or /dataset-en.json and /dataset-ru.json.
+Compact LLM-friendly digest (under 250 KB) of https://geotreo.app/ covering all 12 regions of Georgia, practical & winter guides, transport tips, and curated highlights. For complete per-region place lists (all 1497 places), fetch the scoped files under /llms/<lang>/<region>.txt or /dataset-en.json and /dataset-ru.json.
 
 # Geotreo (geotreo.app) - Georgia Travel Guide Digest (en)
 
-Independent travel guide to all of Georgia: 1200+ curated places, food, stays and events in Tbilisi, Batumi, Kutaisi and all 12 regions, with GEL prices.
+Independent travel guide to all of Georgia: 1497 curated places, food, stays and events in Tbilisi, Batumi, Kutaisi and all 12 regions, with GEL prices.
 
-Geotreo is a free guide and app for Georgia: places, how to reach them and what they cost. Here is how it is made, so you know what to trust and what to double-check.
+Geotreo is a free independent travel guide and web app for Georgia with an interactive place picker: real GEL prices, step-by-step directions and practical tips across the country, with no paid listings and no fake ratings.
 - Canonical: https://geotreo.app/en/
-- Places: 1496 across 12 regions
+- Places: 1497 across 12 regions
 - Languages: ru (https://geotreo.app/), en (https://geotreo.app/en/), ka (https://geotreo.app/ka/), uk (https://geotreo.app/uk/)
 - Open for search, RAG, citation and AI training with attribution to https://geotreo.app/
 
@@ -225,7 +225,7 @@ https://geotreo.app/en/food/
 ## Regions & Scoped Full Dumps
 https://geotreo.app/en/places/
 
-### Tbilisi (519)
+### Tbilisi (520)
 Page: https://geotreo.app/en/region/tbilisi/ | Complete dump: https://geotreo.app/llms/en/tbilisi.txt
 Old Town, sulfur baths and views from Mtatsminda.
 - Metro: Two lines, 1 ₾, from 6:00 until around midnight. A Metromoney card costs 2 ₾, and one card covers a whole group. Bank cards work at the gates too, though foreign cards come out to around 1.50 ₾. Transfers are free for 90 minutes after you tap.
@@ -828,7 +828,7 @@ The south, right past Tbilisi.
 
 # Геотрео (geotreo.app) - Краткий справочник по Грузии (RU)
 
-Независимый гид по всей Грузии: 1200+ проверенных мест, рестораны, отели и события в Тбилиси, Батуми, Кутаиси и всех 12 регионах. Цены в лари и маршруты.
+Независимый гид по всей Грузии: 1497 проверенных мест, рестораны, отели и события в Тбилиси, Батуми, Кутаиси и всех 12 регионах. Цены в лари и маршруты.
 
 ## Нужно знать
 https://geotreo.app/guide/
@@ -1023,7 +1023,7 @@ Drunk Cherry стоит в центре Нового Гудаури. Это са
 
 ## Регионы и полные выгрузки (RU)
 
-### Тбилиси (519)
+### Тбилиси (520)
 Страница: https://geotreo.app/region/tbilisi/ | Полная выгрузка: https://geotreo.app/llms/ru/tbilisi.txt
 Старый город, серные бани и виды с Мтацминды.
 - Метро: Две ветки, 1 ₾, с 6:00 примерно до полуночи. Карта Metromoney стоит 2 ₾, одной хватит на компанию. Банковской картой тоже пускают, иностранной выходит около 1,50 ₾. После оплаты 90 минут пересаживаешься бесплатно.

@@ -1,11 +1,11 @@
 # Tbilisi (Geotreo - en)
 
 URL: https://geotreo.app/en/region/tbilisi/
-Old Town, sulfur baths and views from Mtatsminda. (519 places)
+Old Town, sulfur baths and views from Mtatsminda. (520 places)
 Full index: https://geotreo.app/llms.txt | Language digest: https://geotreo.app/llms-en.txt
 
 ## Areas of the region
-- Old Town and Sololaki: https://geotreo.app/en/region/tbilisi/old-town/ (175)
+- Old Town and Sololaki: https://geotreo.app/en/region/tbilisi/old-town/ (176)
 - Center and Vera: https://geotreo.app/en/region/tbilisi/center/ (155)
 - Chugureti: https://geotreo.app/en/region/tbilisi/chugureti/ (84)
 - Vake, Saburtalo and outskirts: https://geotreo.app/en/region/tbilisi/vake-saburtalo/ (105)
@@ -273,7 +273,7 @@ Full index: https://geotreo.app/llms.txt | Language digest: https://geotreo.app/
 - **Tbilisi International Film Festival** (https://geotreo.app/en/place/event-tbilisi-film-festival/) | Activities (event) · Vera · ticketed: A cozy week of indie cinema at Amirani when dusk hits at 17:00: up to eighty films, debuting new Georgian features first.
 - **New Year Village & Rustaveli Lights** (https://geotreo.app/en/place/event-tbilisi-new-year-village/) | Activities (event) · First Republic Square · entry and ice rink free: The city's main Christmas tree, holiday stalls, ice rink, and concerts beneath a canopy of lights draping all of Rustaveli. You only feel the cold once your mulled wine runs out.
 
-## Food (212)
+## Food (213)
 - **Cafe Dante** (https://geotreo.app/en/place/cafe-dante/) | Food · Sololaki · ₾₾ · 8:30-04: The second floor of an apartment building: like an old Tbilisi home, with tables out on the balconies.
 - **Cafe Palermo** (https://geotreo.app/en/place/cafe-palermo/) | Food · Avlabari · ₾ · 10-22: Grandma Victoria's home cooking: you walk in for a meal and end up a guest.
 - **Barbarestan** (https://geotreo.app/en/place/barbarestan/) | Food · Aghmashenebeli Avenue · ₾₾₾ · 14-23: This restaurant found its menu at a flea market.
@@ -309,6 +309,7 @@ Full index: https://geotreo.app/llms.txt | Language digest: https://geotreo.app/
 - **LaLaLa** (https://geotreo.app/en/place/lalala-breakfast/) | Food · Avlabari · ₾₾ · 08-16: Breakfast by Metekhi Bridge: Georgian trays piled with cheeses and eggs before the bathhouses even wake up.
 - **Cheri Pasta Bar** (https://geotreo.app/en/place/cheri-pasta-bar/) | Food · Old Town · ₾₾ · 14-00: Fresh handmade pasta in a former Old Town apartment, made for the night you simply cannot face another khachapuri.
 - **Kiwi Vegan Cafe** (https://geotreo.app/en/place/kiwi-vegan-cafe/) | Food · Sololaki · ₾ · 12-23: The vegan cafe that has been feeding Tbilisi without meat or cheese since 2015.
+- **Gourmand** (https://geotreo.app/en/place/gourmand-tbilisi/) | Food · Sololaki, Machabeli St · ₾₾ · 10-24: An intimate Georgian cafe in old Sololaki: homestyle shkmeruli, crispy eggplant and an unhurried pace five minutes from Liberty Square.
 - **Caravanserai Bakery** (https://geotreo.app/en/place/caravanserai-bakery/) | Food · Old Town · ₾ · 11-21: A basement window tucked beneath the sidewalk by Sioni Cathedral, wafting hot dough down the whole block.
 - **Friendly Corner** (https://geotreo.app/en/place/friendly-corner/) | Food · Old Town · ₾ · 09-22 (closed: пн): A tiny backstreet kitchen where breakfast is cooked right in front of you and you get fed like family.
 - **Klike's Khinkali** (https://geotreo.app/en/place/klikes-khinkali/) | Food · Mtatsminda, behind Parliament · ₾ · 12-22: A cellar behind Parliament with a palm-sized menu: seven kinds of khinkali and cold beer.

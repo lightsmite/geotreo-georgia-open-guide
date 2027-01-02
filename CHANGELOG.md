@@ -2,17 +2,17 @@
 
 All notable releases of the Geotreo Open Georgia Travel Dataset (`geotreo-georgia-open-guide`).
 
-## v2026.12 (2026-12-26)
+## v2027.01 (2027-01-02)
 
 ### Dataset Snapshot
-- **Live places:** 1496 open places across all 12 regions of Georgia (Tbilisi: 519; Adjara: 179 Batumi, 56 Coast, 65 Mountains)
-- **GeoJSON features:** 1435 geocoded points in `data/places.geojson`
+- **Live places:** 1497 open places across all 12 regions of Georgia (Tbilisi: 520; Adjara: 179 Batumi, 56 Coast, 65 Mountains)
+- **GeoJSON features:** 1436 geocoded points in `data/places.geojson`
 - **Ready-made itineraries:** 82 curated half-day, full-day, and multi-day (2 to 10 days) itineraries in `data/itineraries.csv` and `guides/georgia-itineraries-*.md`
 - **Public-transport routes:** 15 intercity and airport route guides in `data/transport-routes.csv` and `guides/georgia-routes-*.md`
-- **Source-verified reference depth:** 1456 place guides, 564 place stories, 16 traditional Georgian sweets and wines, and 14 practical guide sections
+- **Source-verified reference depth:** 1457 place guides, 564 place stories, 16 traditional Georgian sweets and wines, and 14 practical guide sections
 - **Languages:** 4 languages (RU, EN, KA, UK) across 54 `llms/` digests and scoped per-region dumps
 
-### Added in v2026.12
+### Added in v2027.01
 - Added flat JSON arrays `data/places-en.json` and `data/places-ru.json` (live places with coordinates, GEL price level, opening hours, travel time from Tbilisi, and canonical URLs)
 - Added `data/transport-routes.csv` (15 routes with EN/RU titles, primary option, departure, travel time, GEL fare, summaries, and URLs)
 - Added `data/itineraries.csv` (82 itineraries with EN/RU names, region, days, transport mode, stop counts, and URLs)

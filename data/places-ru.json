@@ -29384,6 +29384,30 @@
     "google_maps": "https://www.google.com/maps/search/?api=1&query=Kiwi%20Vegan%20Cafe%2C%206%20Ivane%20Machabeli%20St%2C%20Tbilisi%2C%20Georgia"
   },
   {
+    "id": "gourmand-tbilisi",
+    "name": "Gourmand",
+    "category": "eat",
+    "region": "tbilisi",
+    "zone": "old-town",
+    "area": "Сололаки, улица Мачабели",
+    "lat": 41.69148,
+    "lng": 44.79976,
+    "coordinates": {
+      "lat": 41.69148,
+      "lng": 44.79976
+    },
+    "price": 2,
+    "hours": {
+      "d": "10-24"
+    },
+    "minutes_from_tbilisi": null,
+    "tags": [],
+    "blurb": "Камерное кафе грузинской кухни в старом Сололаки: домашний шкмерули, хрустящие баклажаны и спокойный темп в пяти минутах от площади Свободы.",
+    "tip": "Бери шкмерули (28 ₾), салат с хрустящими баклажанами (23 ₾) или пхали (19 ₾), на горячее ещё хвалят хинкали и хачапури по-аджарски (26 ₾). Есть столики на улице, карты принимают.",
+    "url": "https://geotreo.app/place/gourmand-tbilisi/",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Gourmand%2C%207%20Ivane%20Machabeli%20St%2C%20Tbilisi%2C%20Georgia"
+  },
+  {
     "id": "caravanserai-bakery",
     "name": "Пекарня Caravanserai",
     "category": "eat",

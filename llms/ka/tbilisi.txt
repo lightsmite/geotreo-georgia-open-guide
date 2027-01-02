@@ -1,11 +1,11 @@
 # თბილისი (გეოტრეო - ka)
 
 URL: https://geotreo.app/ka/region/tbilisi/
-ძველი თბილისი, გოგირდის აბანოები და ხედები მთაწმინდიდან. (519 places)
+ძველი თბილისი, გოგირდის აბანოები და ხედები მთაწმინდიდან. (520 places)
 Full index: https://geotreo.app/llms.txt | Language digest: https://geotreo.app/llms-ka.txt
 
 ## რეგიონის ნაწილები
-- ძველი თბილისი და სოლოლაკი: https://geotreo.app/ka/region/tbilisi/old-town/ (175)
+- ძველი თბილისი და სოლოლაკი: https://geotreo.app/ka/region/tbilisi/old-town/ (176)
 - ცენტრი და ვერა: https://geotreo.app/ka/region/tbilisi/center/ (155)
 - ჩუღურეთი: https://geotreo.app/ka/region/tbilisi/chugureti/ (84)
 - ვაკე, საბურთალო და შემოგარენი: https://geotreo.app/ka/region/tbilisi/vake-saburtalo/ (105)
@@ -273,7 +273,7 @@ Full index: https://geotreo.app/llms.txt | Language digest: https://geotreo.app/
 - **თბილისის საერთაშორისო კინოფესტივალი** (https://geotreo.app/ka/place/event-tbilisi-film-festival/) | აქტივობები (ღონისძიება) · ვერა · ბილეთებით: საავტორო კინოს კვირა „ამირანში“, როცა გარეთ ხუთზე ბნელდება. ოთხმოცამდე ფილმი, ქართულებს კი აქ პირველად აჩვენებენ.
 - **საახალწლო სოფელი და რუსთაველის ილუმინაციები** (https://geotreo.app/ka/place/event-tbilisi-new-year-village/) | აქტივობები (ღონისძიება) · პირველი რესპუბლიკის მოედანი · შესვლა და ყინულის მოედანი უფასოა: მთავარი ნაძვის ხე, ბაზრობა, ყინულის მოედანი და კონცერტები, მთელ გამზირზე კი განათებები ჰკიდია. მხოლოდ მაშინ შეგცივდება, როცა ცხელი ღვინო გათავდება.
 
-## კვება (212)
+## კვება (213)
 - **კაფე დანტე** (https://geotreo.app/ka/place/cafe-dante/) | კვება · სოლოლაკი · ₾₾ · 8:30-04: საცხოვრებელი სახლის მეორე სართული: ძველი თბილისური ბინასავითაა, მაგიდები კი აივნებზე დგას.
 - **კაფე პალერმო** (https://geotreo.app/ka/place/cafe-palermo/) | კვება · ავლაბარი · ₾ · 10-22: ბებია ვიქტორიას შინაური სამზარეულო: საჭმელად შედიხარ და სტუმრად ხვდები.
 - **ბარბარესთან** (https://geotreo.app/ka/place/barbarestan/) | კვება · აღმაშენებლის გამზირი · ₾₾₾ · 14-23: ამ რესტორნის მენიუ ძველმანების ბაზრობაზე იპოვეს.
@@ -309,6 +309,7 @@ Full index: https://geotreo.app/llms.txt | Language digest: https://geotreo.app/
 - **LaLaLa** (https://geotreo.app/ka/place/lalala-breakfast/) | კვება · ავლაბარი · ₾₾ · 08-16: საუზმე მეტეხის ხიდთან: ქართული ლანგარი ყველებითა და კვერცხით, სანამ აბანოები გაიღება.
 - **Cheri Pasta Bar** (https://geotreo.app/ka/place/cheri-pasta-bar/) | კვება · ძველი თბილისი · ₾₾ · 14-00: სახლის პასტა ძველი სახლის ყოფილ ბინაში: იმ საღამოსთვის, როცა ხაჭაპური უკვე აღარ გინდა.
 - **Kiwi Vegan Cafe** (https://geotreo.app/ka/place/kiwi-vegan-cafe/) | კვება · სოლოლაკი · ₾ · 12-23: ვეგანური კაფე, რომელიც თბილისს 2015 წლიდან ხორცისა და ყველის გარეშე აჭმევს.
+- **Gourmand** (https://geotreo.app/ka/place/gourmand-tbilisi/) | კვება · სოლოლაკი, მაჩაბლის ქუჩა · ₾₾ · 10-24: მყუდრო ქართული კაფე ძველ სოლოლაკში: შინაური შქმერული, ხრაშუნა ბადრიჯანი და მშვიდი ატმოსფერო თავისუფლების მოედნიდან ხუთ წუთში.
 - **საცხობი Caravanserai** (https://geotreo.app/ka/place/caravanserai-bakery/) | კვება · ძველი თბილისი · ₾ · 11-21: ფანჯარა ტროტუარს ქვემოთ სიონის ტაძართან, საიდანაც მთელ ქუჩაზე ცხელი ცომის სუნი დგას.
 - **Friendly Corner** (https://geotreo.app/ka/place/friendly-corner/) | კვება · ძველი თბილისი · ₾ · 09-22 (დაკეტილია: пн): პატარა სამზარეულო შესახვევში, სადაც საუზმეს შენ თვალწინ ამზადებენ და ნათესავივით გიმასპინძლდებიან.
 - **კლიკეს ხინკალი (Klike’s Khinkali)** (https://geotreo.app/ka/place/klikes-khinkali/) | კვება · მთაწმინდა, პარლამენტის უკან · ₾ · 12-22: სარდაფი პარლამენტის უკან, სადაც მენიუ ხელისგულზე ეტევა: შვიდი სახეობის ხინკალი და ლუდი.
